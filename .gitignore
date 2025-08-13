@@ -1,0 +1,13 @@
+# Ignorar archivos del sistema
+.DS_Store
+
+# Ignorar checkpoints de Jupyter
+.ipynb_checkpoints/
+
+# Ignorar entornos virtuales
+venv/
+__pycache__/
+*.pyc
+
+# Ignorar notebooks si ya no los usas
+*.ipynb
