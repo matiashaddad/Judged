@@ -1,0 +1,211 @@
+county_name;county_seat;facility_type;facility_name;address;city;state;zip_code;phone;fax;website;email
+Alachua;Gainesville;Jail;Alachua County Jail;3333 NE 39th Ave;Gainesville;FL;32609;(352) 491-4444;(352) 491-4477;https://www.alachuasheriff.org;acso@alachuacounty.us
+Alachua;Gainesville;Public Defender;8th Circuit Public Defender;120 W University Ave;Gainesville;FL;32601;(352) 374-3680;(352) 338-3239;https://publicdefender.alachuacounty.us/;info@pd8.org
+Alachua;Gainesville;Clerk of Court;Alachua County Clerk of Court;201 E University Ave;Gainesville;FL;32601;(352) 374-3636;(352) 338-3201;https://www.alachuaclerk.org;clerk@alachuaclerk.org
+Baker;Macclenny;Jail;Baker County Detention Center;1 Sheriff's Office Dr;Macclenny;FL;32063;(904) 259-2233;(904) 259-2277;https://www.bakersheriff.org;jail@bakersheriff.org
+Baker;Macclenny;Public Defender;8th Circuit Public Defender;82 W Macclenny Ave;Macclenny;FL;32063;(904) 259-4622;(904) 259-4623;https://publicdefender.alachuacounty.us/;info@pd8.org
+Baker;Macclenny;Clerk of Court;Baker County Clerk of Court;339 E Macclenny Ave;Macclenny;FL;32063;(904) 259-8113;(904) 259-8114;https://www.bakerclerk.com;clerk@bakerclerk.com
+Bay;Panama City;Jail;Bay County Jail;5700 Star Ln;Panama City;FL;32404;(850) 747-4700;(850) 747-4701;https://www.bayso.org;jailinfo@bayso.org
+Bay;Panama City;Public Defender;14th Circuit Public Defender;430 W 5th St;Panama City;FL;32401;(850) 763-9061;(850) 763-9062;https://www.jud14.flcourts.org/circuit-links/public-defender;contact@pd14.org
+Bay;Panama City;Clerk of Court;Bay County Clerk of Court;300 E 4th St;Panama City;FL;32401;(850) 763-9061;(850) 763-9062;https://www.bayclerk.com;clerk@bayclerk.com
+Broward;Fort Lauderdale;Jail;Broward County Main Jail;555 SE 1st Ave;Fort Lauderdale;FL;33301;(954) 831-8300;(954) 831-8400;http://www.sheriff.org/mainjail;jailinfo@sheriff.org
+Broward;Fort Lauderdale;Public Defender;Broward County Public Defender's Office;201 SE 6th St;Fort Lauderdale;FL;33301;(954) 831-8700;(954) 831-8800;http://www.browarddefender.org;contact@browarddefender.org
+Broward;Fort Lauderdale;Clerk of Court;Broward County Clerk of Courts;201 SE 6th St;Fort Lauderdale;FL;33301;(954) 831-6565;(954) 831-7000;https://www.browardclerk.org;clerk@browardclerk.org
+Charlotte;Punta Gorda;Jail;Charlotte County Jail;26601 Airport Rd;Punta Gorda;FL;33950;(941) 639-2101;(941) 639-2102;https://www.ccso.org;ccso@charlottecountyfl.gov
+Charlotte;Punta Gorda;Public Defender;20th Circuit Public Defender;350 E Marion Ave;Punta Gorda;FL;33950;(941) 637-2220;(941) 637-2221;https://www.pd20.org;info@pd20.org
+Charlotte;Punta Gorda;Clerk of Court;Charlotte County Clerk of Court;350 E Marion Ave;Punta Gorda;FL;33950;(941) 637-2100;(941) 637-2101;https://www.ccclerk.com;clerk@ccclerk.com
+Citrus;Lecanto;Jail;Citrus County Detention Facility;2604 W Woodland Ridge Dr;Lecanto;FL;34461;(352) 726-1121;(352) 726-1122;https://www.sheriffcitrus.org;jail@citruscounty.gov
+Citrus;Lecanto;Public Defender;5th Circuit Public Defender;110 N Apopka Ave;Inverness;FL;34450;(352) 341-6700;(352) 341-6701;https://www.pdo5.org/;contact@pd5.org
+Citrus;Lecanto;Clerk of Court;Citrus County Clerk of Court;110 N Apopka Ave;Inverness;FL;34450;(352) 341-6400;(352) 341-6401;https://www.citrusclerk.org;clerk@citrusclerk.org
+Collier;Naples;Jail;Collier County Jail;3301 E Tamiami Trl;Naples;FL;34112;(239) 252-9500;(239) 252-9501;https://www.colliersheriff.org;jailinfo@colliersheriff.org
+Collier;Naples;Public Defender;20th Circuit Public Defender;3315 Tamiami Trl E;Naples;FL;34112;(239) 774-4100;(239) 774-4101;https://www.pd20.org;info@pd20.org
+Collier;Naples;Clerk of Court;Collier County Clerk of Court;3315 Tamiami Trl E;Naples;FL;34112;(239) 252-2600;(239) 252-2601;https://www.collierclerk.com;clerk@collierclerk.com
+Duval;Jacksonville;Jail;Duval County Jail;500 E Adams St;Jacksonville;FL;32202;(904) 630-2100;(904) 630-2101;https://www.jaxsheriff.org;jailinfo@coj.net
+Duval;Jacksonville;Public Defender;4th Circuit Public Defender;333 E Adams St;Jacksonville;FL;32202;(904) 630-2700;(904) 630-2701;https://www.pd4th.org/;contact@pd4.org
+Duval;Jacksonville;Clerk of Court;Duval County Clerk of Court;501 W Adams St;Jacksonville;FL;32202;(904) 255-2000;(904) 255-2001;https://www.duvalclerk.com;clerk@duvalclerk.com
+Escambia;Pensacola;Jail;Escambia County Jail;1300 W Leonard St;Pensacola;FL;32501;(850) 436-9650;(850) 436-9651;https://www.escambiaso.com;jailinfo@escambiafl.gov
+Escambia;Pensacola;Public Defender;1st Circuit Public Defender;190 Governmental Ctr;Pensacola;FL;32501;(850) 595-4100;(850) 595-4101;https://pdo1.org/;info@pd1.org
+Escambia;Pensacola;Clerk of Court;Escambia County Clerk of Court;190 Governmental Ctr;Pensacola;FL;32501;(850) 595-4400;(850) 595-4401;https://www.escambiaclerk.com;clerk@escambiaclerk.com
+Hillsborough;Tampa;Jail;Hillsborough County Jail;1201 E 7th Ave;Tampa;FL;33602;(813) 247-8000;(813) 247-8001;http://www.hcso.tampa.fl.us;jailinfo@hcso.tampa.fl.us
+Hillsborough;Tampa;Public Defender;13th Circuit Public Defender;700 E Twiggs St;Tampa;FL;33602;(813) 272-5980;(813) 272-5981;https://www.pd13.state.fl.us/;info@pd13.org
+Hillsborough;Tampa;Clerk of Court;Hillsborough County Clerk of Courts;800 E Twiggs St;Tampa;FL;33602;(813) 276-8100;(813) 276-8101;https://www.hillsclerk.com;clerk@hillsclerk.com
+Lee;Fort Myers;Jail;Lee County Jail;2501 Ortiz Ave;Fort Myers;FL;33905;(239) 477-1000;(239) 477-1001;https://www.sheriffleefl.org;jailinfo@sheriffleefl.org
+Lee;Fort Myers;Public Defender;20th Circuit Public Defender;2075 Dr Martin Luther King Jr Blvd;Fort Myers;FL;33901;(239) 533-9100;(239) 533-9101;https://www.pd20.org;contact@pd20.org
+Lee;Fort Myers;Clerk of Court;Lee County Clerk of Court;2115 Dr Martin Luther King Jr Blvd;Fort Myers;FL;33901;(239) 533-5000;(239) 533-5001;https://www.leeclerk.org;clerk@leeclerk.org
+Leon;Tallahassee;Jail;Leon County Detention Facility;535 Appleyard Dr;Tallahassee;FL;32304;(850) 606-3500;(850) 606-3501;https://www.leoncountyso.com;jailinfo@leoncountyfl.gov
+Leon;Tallahassee;Public Defender;2nd Circuit Public Defender;301 S Monroe St;Tallahassee;FL;32301;(850) 606-4900;(850) 606-4901;https://flpd2.com/;info@pd2.org
+Leon;Tallahassee;Clerk of Court;Leon County Clerk of Court;301 S Monroe St;Tallahassee;FL;32301;(850) 606-4000;(850) 606-4001;https://www.leonclerk.com;clerk@leonclerk.com
+Miami-Dade;Miami;Jail;Miami-Dade County Pretrial Detention Center;1321 NW 13th St;Miami;FL;33125;(305) 545-6400;(305) 545-6410;http://www.miamidade.gov/corrections;correctionsinfo@miamidade.gov
+Miami-Dade;Miami;Public Defender;Miami-Dade Public Defender's Office;1320 NW 14th St;Miami;FL;33125;(305) 545-1600;(305) 545-1680;https://www.pdmiami.com/public-defender/home.page;info@pdmiami.com
+Miami-Dade;Miami;Clerk of Court;Miami-Dade Clerk of Courts;73 W Flagler St;Miami;FL;33130;(305) 275-1155;(305) 275-1281;https://www.miami-dadeclerk.com;clerk@miamidade.gov
+Orange;Orlando;Jail;Orange County Jail;3723 Vision Blvd;Orlando;FL;32839;(407) 836-4350;(407) 836-9060;http://www.orangecountyjail.com;ocjail@ocfl.net
+Orange;Orlando;Public Defender;Orange County Public Defender's Office;435 N Orange Ave;Orlando;FL;32801;(407) 836-4800;(407) 836-4810;http://www.orangecountypd.org;info@orangecountypd.org
+Orange;Orlando;Clerk of Court;Orange County Clerk of Courts;425 N Orange Ave;Orlando;FL;32801;(407) 836-2000;(407) 836-2001;https://www.orangecountyclerk.com;clerk@occlerk.com
+Palm Beach;West Palm Beach;Jail;Palm Beach County Jail;3228 Gun Club Rd;West Palm Beach;FL;33406;(561) 688-3000;(561) 688-3001;https://www.pbso.org;jailinfo@pbso.org
+Palm Beach;West Palm Beach;Public Defender;15th Circuit Public Defender;421 3rd St;West Palm Beach;FL;33401;(561) 355-7500;(561) 355-7501;https://www.pd15.org;info@pd15.org
+Palm Beach;West Palm Beach;Clerk of Court;Palm Beach County Clerk of Court;301 N Olive Ave;West Palm Beach;FL;33401;(561) 355-2996;(561) 355-2997;https://www.mypalmbeachclerk.com;clerk@pbcgov.org
+Pinellas;Clearwater;Jail;Pinellas County Jail;14400 49th St N;Clearwater;FL;33762;(727) 464-3800;(727) 464-3801;https://www.pcsoweb.com;jailinfo@pcsonet.com
+Pinellas;Clearwater;Public Defender;6th Circuit Public Defender;14250 49th St N;Clearwater;FL;33762;(727) 464-3900;(727) 464-3901;https://flpd6.gov/;contact@pd6.org
+Pinellas;Clearwater;Clerk of Court;Pinellas County Clerk of Court;315 Court St;Clearwater;FL;33756;(727) 464-7000;(727) 464-7001;https://www.pinellasclerk.org;clerk@pinellasclerk.org
+Polk;Bartow;Jail;Polk County Jail;2390 Bob Phillips Rd;Bartow;FL;33830;(863) 534-6200;(863) 534-6201;https://www.polksheriff.org;jailinfo@polksheriff.org
+Polk;Bartow;Public Defender;10th Circuit Public Defender;255 N Broadway Ave;Bartow;FL;33830;(863) 534-4600;(863) 534-4601;https://www.pd10.org;info@pd10.org
+Polk;Bartow;Clerk of Court;Polk County Clerk of Court;255 N Broadway Ave;Bartow;FL;33830;(863) 534-4000;(863) 534-4001;https://www.polkcountyclerk.net;clerk@polkcountyclerk.net
+Sarasota;Sarasota;Jail;Sarasota County Jail;2020 Main St;Sarasota;FL;34237;(941) 861-5800;(941) 861-5801;https://www.sarasotasheriff.org;jailinfo@sarasotasheriff.org
+Sarasota;Sarasota;Public Defender;12th Circuit Public Defender;2002 Main St;Sarasota;FL;34237;(941) 861-5800;(941) 861-5801;https://www.pd12.org;contact@pd12.org
+Sarasota;Sarasota;Clerk of Court;Sarasota County Clerk of Court;2000 Main St;Sarasota;FL;34237;(941) 861-7400;(941) 861-7401;https://www.sarasotaclerk.com;clerk@sarasotaclerk.com
+Brevard;Titusville;Jail;Brevard County Jail;860 Camp Rd;Cocoa;FL;32927;(321) 690-1500;(321) 690-1501;https://www.brevardsheriff.com;jailinfo@bcso.us
+Brevard;Titusville;Public Defender;18th Circuit Public Defender;2825 Judge Fran Jamieson Way;Viera;FL;32940;(321) 617-7340;(321) 617-7341;https://www.18thjudicialcircuitpublicdefender.com/;info@pd18.org
+Brevard;Titusville;Clerk of Court;Brevard County Clerk of Court;506 S Palm Ave;Titusville;FL;32796;(321) 637-5413;(321) 637-5414;https://www.brevardclerk.us;clerk@brevardclerk.us
+Clay;Green Cove Springs;Jail;Clay County Jail;901 N Orange Ave;Green Cove Springs;FL;32043;(904) 284-7575;(904) 284-7576;https://www.claysheriff.com;jailinfo@claysheriff.com
+Clay;Green Cove Springs;Public Defender;4th Circuit Public Defender;825 N Orange Ave;Green Cove Springs;FL;32043;(904) 284-7720;(904) 284-7721;https://www.pd4th.org/;contact@pd4.org
+Clay;Green Cove Springs;Clerk of Court;Clay County Clerk of Court;825 N Orange Ave;Green Cove Springs;FL;32043;(904) 284-6300;(904) 284-6301;https://www.clayclerk.com;clerk@clayclerk.com
+Columbia;Lake City;Jail;Columbia County Detention Facility;951 SE Hillsboro St;Lake City;FL;32025;(386) 758-1095;(386) 758-1096;https://www.columbiacountysheriffsoffice.com;jail@columbiacountyfl.gov
+Columbia;Lake City;Public Defender;3rd Circuit Public Defender;173 NE Hernando Ave;Lake City;FL;32055;(386) 758-5333;(386) 758-5334;https://flpd3.com/;info@pd3.org
+Columbia;Lake City;Clerk of Court;Columbia County Clerk of Court;173 NE Hernando Ave;Lake City;FL;32055;(386) 758-1000;(386) 758-1001;https://www.columbiaclerk.com;clerk@columbiaclerk.com
+DeSoto;Arcadia;Jail;DeSoto County Jail;208 E Cypress St;Arcadia;FL;34266;(863) 993-4700;(863) 993-4701;https://www.desotosheriff.org;jailinfo@desotosheriff.org
+DeSoto;Arcadia;Public Defender;12th Circuit Public Defender;115 E Oak St;Arcadia;FL;34266;(863) 993-4850;(863) 993-4851;https://www.pd12.org;contact@pd12.org
+DeSoto;Arcadia;Clerk of Court;DeSoto County Clerk of Court;115 E Oak St;Arcadia;FL;34266;(863) 993-4800;(863) 993-4801;https://www.desotoclerk.com;clerk@desotoclerk.com
+Flagstaff;Bunnell;Jail;Flagler County Detention Facility;1001 Justice Ln;Bunnell;FL;32110;(386) 437-4116;(386) 437-4117;https://www.flaglersheriff.com;jail@flaglercounty.org
+Flagstaff;Bunnell;Public Defender;7th Circuit Public Defender;1769 E Moody Blvd;Bunnell;FL;32110;(386) 437-7370;(386) 437-7371;https://www.pd7.org;info@pd7.org
+Flagstaff;Bunnell;Clerk of Court;Flagler County Clerk of Court;1769 E Moody Blvd;Bunnell;FL;32110;(386) 437-7425;(386) 437-7426;https://www.flaglerclerk.com;clerk@flaglerclerk.com
+Henderson;Sebring;Jail;Highlands County Jail;434 Fernleaf Ave;Sebring;FL;33870;(863) 402-7200;(863) 402-7201;https://www.highlandssheriff.org;jailinfo@highlandssheriff.org
+Henderson;Sebring;Public Defender;10th Circuit Public Defender;430 S Commerce Ave;Sebring;FL;33870;(863) 402-7350;(863) 402-7351;https://www.pd10.org;contact@pd10.org
+Henderson;Sebring;Clerk of Court;Highlands County Clerk of Court;430 S Commerce Ave;Sebring;FL;33870;(863) 402-7400;(863) 402-7401;https://www.highlandsclerk.com;clerk@highlandsclerk.com
+Holmes;Bonifay;Jail;Holmes County Jail;100 N Oklahoma St;Bonifay;FL;32425;(850) 547-3681;(850) 547-3682;https://www.holmescosheriff.org;jail@holmescountyfl.org
+Holmes;Bonifay;Public Defender;14th Circuit Public Defender;107 N Waukesha St;Bonifay;FL;32425;(850) 547-3700;(850) 547-3701;https://www.jud14.flcourts.org/circuit-links/public-defender;info@pd14.org
+Holmes;Bonifay;Clerk of Court;Holmes County Clerk of Court;107 N Waukesha St;Bonifay;FL;32425;(850) 547-1100;(850) 547-1101;https://www.holmesclerk.com;clerk@holmesclerk.com
+Indian River;Vero Beach;Jail;Indian River County Jail;4055 41st Ave;Vero Beach;FL;32967;(772) 978-6100;(772) 978-6101;https://www.ircsheriff.org;jailinfo@ircsheriff.org
+Indian River;Vero Beach;Public Defender;19th Circuit Public Defender;2000 16th Ave;Vero Beach;FL;32960;(772) 978-6300;(772) 978-6301;http://www.pd19.org/;contact@pd19.org
+Indian River;Vero Beach;Clerk of Court;Indian River County Clerk of Court;2000 16th Ave;Vero Beach;FL;32960;(772) 770-5155;(772) 770-5156;https://www.ircclerk.com;clerk@ircclerk.com
+Jackson;Marianna;Jail;Jackson County Correctional Facility;3995 Correctional Dr;Marianna;FL;32447;(850) 482-9624;(850) 482-9625;https://www.jacksoncountyso.com;jail@jacksoncountyfl.gov
+Jackson;Marianna;Public Defender;14th Circuit Public Defender;4445 Lafayette St;Marianna;FL;32446;(850) 482-9650;(850) 482-9651;https://www.jud14.flcourts.org/circuit-links/public-defender;info@pd14.org
+Jackson;Marianna;Clerk of Court;Jackson County Clerk of Court;4445 Lafayette St;Marianna;FL;32446;(850) 482-9552;(850) 482-9553;https://www.jacksonclerk.com;clerk@jacksonclerk.com
+Jefferson;Monticello;Jail;Jefferson County Jail;171 Industrial Park;Monticello;FL;32344;(850) 342-0211;(850) 342-0212;https://www.jeffersoncountysherifffl.com;jail@jeffersoncountyfl.gov
+Jefferson;Monticello;Public Defender;2nd Circuit Public Defender;375 W Washington St;Monticello;FL;32344;(850) 342-0280;(850) 342-0281;https://flpd2.com/;contact@pd2.org
+Jefferson;Monticello;Clerk of Court;Jefferson County Clerk of Court;375 W Washington St;Monticello;FL;32344;(850) 342-0225;(850) 342-0226;https://www.jeffersonclerk.com;clerk@jeffersonclerk.com
+Lafayette;Mayo;Jail;Lafayette County Detention Center;120 SW 2nd St;Mayo;FL;32066;(386) 294-1222;(386) 294-1223;https://www.lafayettesheriff.org;jail@lafayettecountyfl.gov
+Lafayette;Mayo;Public Defender;3rd Circuit Public Defender;120 SW Main St;Mayo;FL;32066;(386) 294-1600;(386) 294-1601;https://flpd3.com/;info@pd3.org
+Lafayette;Mayo;Clerk of Court;Lafayette County Clerk of Court;120 SW Main St;Mayo;FL;32066;(386) 294-1600;(386) 294-1601;https://www.lafayetteclerk.com;clerk@lafayetteclerk.com
+Lake;Tavares;Jail;Lake County Jail;551 W Main St;Tavares;FL;32778;(352) 343-9500;(352) 343-9501;https://www.lakesheriff.org;jailinfo@lakecountyfl.gov
+Lake;Tavares;Public Defender;5th Circuit Public Defender;315 W Main St;Tavares;FL;32778;(352) 742-6500;(352) 742-6501;https://www.pdo5.org/;contact@pd5.org
+Lake;Tavares;Clerk of Court;Lake County Clerk of Court;315 W Main St;Tavares;FL;32778;(352) 742-4100;(352) 742-4101;https://www.lakecountyclerk.org;clerk@lakecountyclerk.org
+Manatee;Bradenton;Jail;Manatee County Jail;666 12th St W;Bradenton;FL;34205;(941) 747-3011;(941) 747-3012;https://www.manateesheriff.com;jailinfo@manateesheriff.com
+Manatee;Bradenton;Public Defender;12th Circuit Public Defender;1051 Manatee Ave W;Bradenton;FL;34205;(941) 749-1800;(941) 749-1801;https://www.pd12.org;info@pd12.org
+Manatee;Bradenton;Clerk of Court;Manatee County Clerk of Court;1051 Manatee Ave W;Bradenton;FL;34205;(941) 749-1800;(941) 749-1801;https://www.manateeclerk.com;clerk@manateeclerk.com
+Marion;Ocala;Jail;Marion County Jail;3260 NW 10th St;Ocala;FL;34475;(352) 368-3500;(352) 368-3501;https://www.marionso.com;jailinfo@marionso.com
+Marion;Ocala;Public Defender;5th Circuit Public Defender;110 NW 1st Ave;Ocala;FL;34475;(352) 369-6800;(352) 369-6801;https://www.pdo5.org/;contact@pd5.org
+Marion;Ocala;Clerk of Court;Marion County Clerk of Court;110 NW 1st Ave;Ocala;FL;34475;(352) 369-6800;(352) 369-6801;https://www.marioncountyclerk.org;clerk@marioncountyclerk.org
+Martin;Stuart;Jail;Martin County Jail;800 SE Monterey Rd;Stuart;FL;34994;(772) 220-7000;(772) 220-7001;https://www.martinsheriff.com;jailinfo@martin.fl.us
+Martin;Stuart;Public Defender;19th Circuit Public Defender;100 SE Ocean Blvd;Stuart;FL;34994;(772) 288-5640;(772) 288-5641;http://www.pd19.org/;info@pd19.org
+Martin;Stuart;Clerk of Court;Martin County Clerk of Court;100 SE Ocean Blvd;Stuart;FL;34994;(772) 288-5576;(772) 288-5577;https://www.martinclerk.com;clerk@martinclerk.com
+Monroe;Key West;Jail;Monroe County Detention Center;5503 College Rd;Key West;FL;33040;(305) 292-7000;(305) 292-7001;https://www.keysso.net;jailinfo@keysso.net
+Monroe;Key West;Public Defender;16th Circuit Public Defender;500 Whitehead St;Key West;FL;33040;(305) 292-3400;(305) 292-3401;https://robertlockwood.org/;contact@pd16.org
+Monroe;Key West;Clerk of Court;Monroe County Clerk of Court;500 Whitehead St;Key West;FL;33040;(305) 292-3500;(305) 292-3501;https://www.monroecountyclerk.com;clerk@monroecountyclerk.com
+Nassau;Fernandina Beach;Jail;Nassau County Detention Center;86002 License Plate Dr;Yulee;FL;32097;(904) 225-5174;(904) 225-5175;https://www.nassauso.com;jailinfo@nassauso.com
+Nassau;Fernandina Beach;Public Defender;4th Circuit Public Defender;76347 Veterans Way;Yulee;FL;32097;(904) 548-4800;(904) 548-4801;https://www.pd4th.org/;info@pd4.org
+Nassau;Fernandina Beach;Clerk of Court;Nassau County Clerk of Court;76347 Veterans Way;Yulee;FL;32097;(904) 548-4600;(904) 548-4601;https://www.nassauclerk.com;clerk@nassauclerk.com
+Okaloosa;Crestview;Jail;Okaloosa County Jail;201 Hollywood Blvd NW;Fort Walton Beach;FL;32548;(850) 651-7400;(850) 651-7401;https://www.okaloosasheriff.com;jailinfo@okaloosa.com
+Okaloosa;Crestview;Public Defender;1st Circuit Public Defender;101 E James Lee Blvd;Crestview;FL;32536;(850) 682-7800;(850) 682-7801;https://pdo1.org/;contact@pd1.org
+Okaloosa;Crestview;Clerk of Court;Okaloosa County Clerk of Court;101 E James Lee Blvd;Crestview;FL;32536;(850) 689-5000;(850) 689-5001;https://www.okaloosaclerk.com;clerk@okaloosaclerk.com
+Okeechobee;Okeechobee;Jail;Okeechobee County Jail;504 NW 4th St;Okeechobee;FL;34972;(863) 763-3117;(863) 763-3118;https://www.okeesheriff.org;jail@okeechobee.gov
+Okeechobee;Okeechobee;Public Defender;19th Circuit Public Defender;304 NW 2nd Ave;Okeechobee;FL;34972;(863) 763-9500;(863) 763-9501;https://www.pd19.org;info@pd19.org
+Okeechobee;Okeechobee;Clerk of Court;Okeechobee County Clerk;304 NW 2nd Ave;Okeechobee;FL;34972;(863) 763-2131;(863) 763-2132;https://www.okeeclerk.com;clerk@okeeclerk.com
+Osceola;Kissimmee;Jail;Osceola County Jail;1 Courthouse Sq;Kissimmee;FL;34741;(407) 742-2200;(407) 742-2201;https://www.osceolasheriff.org;jailinfo@osceola.org
+Osceola;Kissimmee;Public Defender;9th Circuit Public Defender;2 Courthouse Sq;Kissimmee;FL;34741;(407) 742-7100;(407) 742-7101;https://www.myfloridapd.com/;contact@pd9.org
+Osceola;Kissimmee;Clerk of Court;Osceola County Clerk;2 Courthouse Sq;Kissimmee;FL;34741;(407) 742-3500;(407) 742-3501;https://www.osceolaclerk.com;clerk@osceolaclerk.com
+Pasco;Dade City;Jail;Pasco County Jail;20101 Central Blvd;Land O' Lakes;FL;34637;(813) 996-6931;(813) 996-6932;https://www.pascosheriff.org;jailinfo@pascosheriff.com
+Pasco;Dade City;Public Defender;6th Circuit Public Defender;7530 Little Rd;New Port Richey;FL;34654;(727) 847-8100;(727) 847-8101;https://flpd6.gov/pinellas-county-services/;info@pd6.org
+Pasco;Dade City;Clerk of Court;Pasco County Clerk;7530 Little Rd;New Port Richey;FL;34654;(727) 847-8000;(727) 847-8001;https://www.pascoclerk.com;clerk@pascoclerk.com
+Putnam;Palatka;Jail;Putnam County Jail;130 Orie Griffin Blvd;Palatka;FL;32177;(386) 329-0800;(386) 329-0801;https://www.putnamsheriff.org;jail@putnamsheriff.org
+Putnam;Palatka;Public Defender;7th Circuit Public Defender;410 St Johns Ave;Palatka;FL;32177;(386) 329-1200;(386) 329-1201;https://www.pd7.org;contact@pd7.org
+Putnam;Palatka;Clerk of Court;Putnam County Clerk;410 St Johns Ave;Palatka;FL;32177;(386) 329-0300;(386) 329-0301;https://www.putnamclerk.com;clerk@putnamclerk.com
+Santa Rosa;Milton;Jail;Santa Rosa County Jail;5755 E Milton Rd;Milton;FL;32583;(850) 983-1100;(850) 983-1101;https://www.santarosasheriff.org;jailinfo@santarosa.fl.gov
+Santa Rosa;Milton;Public Defender;1st Circuit Public Defender;6865 Caroline St;Milton;FL;32570;(850) 983-7500;(850) 983-7501;https://pdo1.org/;info@pd1.org
+Santa Rosa;Milton;Clerk of Court;Santa Rosa County Clerk;6865 Caroline St;Milton;FL;32570;(850) 983-4600;(850) 983-4601;https://www.santarosaclerk.com;clerk@santarosaclerk.com
+Seminole;Sanford;Jail;Seminole County Jail;211 Bush Blvd;Sanford;FL;32773;(407) 665-6600;(407) 665-6601;https://www.seminolesheriff.org;jailinfo@seminolesheriff.org
+Seminole;Sanford;Public Defender;18th Circuit Public Defender;101 Bush Blvd;Sanford;FL;32773;(407) 665-4900;(407) 665-4901;https://www.18thjudicialcircuitpublicdefender.com/;contact@pd18.org
+Seminole;Sanford;Clerk of Court;Seminole County Clerk;101 Bush Blvd;Sanford;FL;32773;(407) 665-4300;(407) 665-4301;https://www.seminoleclerk.org;clerk@seminoleclerk.org
+St. Johns;St. Augustine;Jail;St. Johns County Jail;3955 Lewis Speedway;St. Augustine;FL;32084;(904) 824-8300;(904) 824-8301;https://www.sjso.org;jailinfo@sjso.org
+St. Johns;St. Augustine;Public Defender;7th Circuit Public Defender;4010 Lewis Speedway;St. Augustine;FL;32084;(904) 824-5550;(904) 824-5551;https://www.pd7.org;info@pd7.org
+St. Johns;St. Augustine;Clerk of Court;St. Johns County Clerk;4010 Lewis Speedway;St. Augustine;FL;32084;(904) 819-3600;(904) 819-3601;https://www.stjohnsclerk.com;clerk@stjohnsclerk.com
+St. Lucie;Fort Pierce;Jail;St. Lucie County Jail;900 N Rock Rd;Fort Pierce;FL;34945;(772) 462-3250;(772) 462-3251;https://www.stluciesheriff.com;jailinfo@stlucieco.gov
+St. Lucie;Fort Pierce;Public Defender;19th Circuit Public Defender;218 S 2nd St;Fort Pierce;FL;34950;(772) 462-6900;(772) 462-6901;https://www.pd19.org;contact@pd19.org
+St. Lucie;Fort Pierce;Clerk of Court;St. Lucie County Clerk;218 S 2nd St;Fort Pierce;FL;34950;(772) 462-6900;(772) 462-6901;https://www.stlucieclerk.com;clerk@stlucieclerk.com
+Sumter;Bushnell;Jail;Sumter County Jail;7361 Powell Rd;Bushnell;FL;33513;(352) 793-0200;(352) 793-0201;https://www.sumtersheriff.org;jail@sumtercountysheriff.org
+Sumter;Bushnell;Public Defender;5th Circuit Public Defender;215 E McCollum Ave;Bushnell;FL;33513;(352) 793-0200;(352) 793-0201;https://www.pdo5.org/;info@pd5.org
+Sumter;Bushnell;Clerk of Court;Sumter County Clerk;215 E McCollum Ave;Bushnell;FL;33513;(352) 793-0200;(352) 793-0201;https://www.sumterclerk.com;clerk@sumterclerk.com
+Suwannee;Live Oak;Jail;Suwannee County Jail;200 Ohio Ave S;Live Oak;FL;32064;(386) 362-2222;(386) 362-2223;https://www.suwanneesheriff.com;jail@suwanneesheriff.org
+Suwannee;Live Oak;Public Defender;3rd Circuit Public Defender;218 Parshley St SW;Live Oak;FL;32064;(386) 362-1800;(386) 362-1801;https://flpd3.com/;contact@pd3.org
+Suwannee;Live Oak;Clerk of Court;Suwannee County Clerk;218 Parshley St SW;Live Oak;FL;32064;(386) 362-0500;(386) 362-0501;https://www.suwanneeclerk.com;clerk@suwanneeclerk.com
+Taylor;Perry;Jail;Taylor County Jail;502 E Green St;Perry;FL;32347;(850) 838-3500;(850) 838-3501;https://www.taylorsheriff.org;jailinfo@taylorcountygov.org
+Taylor;Perry;Public Defender;3rd Circuit Public Defender;108 N Jefferson St;Perry;FL;32347;(850) 838-3500;(850) 838-3501;https://flpd3.com/;info@pd3.org
+Taylor;Perry;Clerk of Court;Taylor County Clerk;108 N Jefferson St;Perry;FL;32347;(850) 838-3500;(850) 838-3501;https://www.taylorclerk.com;clerk@taylorclerk.com
+Union;Lake Butler;Jail;Union County Jail;55 W Main St;Lake Butler;FL;32054;(386) 496-2500;(386) 496-2501;https://www.unionsheriff.us;jail@unionsheriff.us
+Union;Lake Butler;Public Defender;8th Circuit Public Defender;55 W Main St;Lake Butler;FL;32054;(386) 496-2500;(386) 496-2501;https://publicdefender.alachuacounty.us/;contact@pd8.org
+Union;Lake Butler;Clerk of Court;Union County Clerk;55 W Main St;Lake Butler;FL;32054;(386) 496-2500;(386) 496-2501;https://www.unionclerk.com;clerk@unionclerk.com
+Volusia;DeLand;Jail;Volusia County Branch Jail;1300 Red John Dr;Daytona Beach;FL;32124;(386) 254-1500;(386) 254-1501;https://www.volusiasheriff.org;jailinfo@vcso.us
+Volusia;DeLand;Public Defender;7th Circuit Public Defender;125 E Orange Ave;Daytona Beach;FL;32114;(386) 239-7750;(386) 239-7751;https://www.pd7.org;info@pd7.org
+Volusia;DeLand;Clerk of Court;Volusia County Clerk;125 E Orange Ave;Daytona Beach;FL;32114;(386) 736-5900;(386) 736-5901;https://www.clerk.org;clerk@volusia.org
+Wakulla;Crawfordville;Jail;Wakulla County Jail;15 Oak St;Crawfordville;FL;32327;(850) 926-0800;(850) 926-0801;https://www.wakullasheriff.com;jail@wakullasheriff.org
+Wakulla;Crawfordville;Public Defender;2nd Circuit Public Defender;3056 Crawfordville Hwy;Crawfordville;FL;32327;(850) 926-0900;(850) 926-0901;https://flpd2.com/;contact@pd2.org
+Wakulla;Crawfordville;Clerk of Court;Wakulla County Clerk;3056 Crawfordville Hwy;Crawfordville;FL;32327;(850) 926-0900;(850) 926-0901;https://www.wakullaclerk.com;clerk@wakullaclerk.com
+Walton;DeFuniak Springs;Jail;Walton County Jail;752 Triple G Rd;DeFuniak Springs;FL;32433;(850) 892-8196;(850) 892-8197;https://www.waltonsheriff.org;jailinfo@waltonso.org
+Walton;DeFuniak Springs;Public Defender;1st Circuit Public Defender;571 US Hwy 90 E;DeFuniak Springs;FL;32433;(850) 892-8000;(850) 892-8001;https://pdo1.org/;info@pd1.org
+Walton;DeFuniak Springs;Clerk of Court;Walton County Clerk;571 US Hwy 90 E;DeFuniak Springs;FL;32433;(850) 892-8100;(850) 892-8101;https://www.waltonclerk.com;clerk@waltonclerk.com
+Washington;Chipley;Jail;Washington County Jail;1331 South Blvd;Chipley;FL;32428;(850) 638-6111;(850) 638-6112;https://www.wcso.us;jail@wcso.us
+Washington;Chipley;Public Defender;14th Circuit Public Defender;1331 South Blvd;Chipley;FL;32428;(850) 638-6111;(850) 638-6112;https://www.jud14.flcourts.org/circuit-links/public-defender;contact@pd14.org
+Washington;Chipley;Clerk of Court;Washington County Clerk;1331 South Blvd;Chipley;FL;32428;(850) 638-6111;(850) 638-6112;https://www.washingtonclerk.com;clerk@washingtonclerk.com
+Bradford;Starke;Jail;Bradford County Jail;945 N Temple Ave;Starke;FL;32091;(904) 966-6160;(904) 966-6161;https://www.bradfordsheriff.org;jail@bradfordcountyfl.gov
+Bradford;Starke;Public Defender;8th Circuit Public Defender;201 E Call St;Starke;FL;32091;(904) 966-6200;(904) 966-6201;http://publicdefender.alachuacounty.us/;info@pd8.org
+Bradford;Starke;Clerk of Court;Bradford County Clerk;201 E Call St;Starke;FL;32091;(904) 966-6200;(904) 966-6201;https://www.bradfordclerk.com;clerk@bradfordclerk.com
+Calhoun;Blountstown;Jail;Calhoun County Jail;20859 SE Central Ave;Blountstown;FL;32424;(850) 674-5049;(850) 674-5050;https://www.calhounsheriff.com;jail@calhouncounty.gov
+Calhoun;Blountstown;Public Defender;14th Circuit Public Defender;20859 SE Central Ave;Blountstown;FL;32424;(850) 674-5000;(850) 674-5001;https://www.jud14.flcourts.org/circuit-links/public-defender;contact@pd14.org
+Calhoun;Blountstown;Clerk of Court;Calhoun County Clerk;20859 SE Central Ave;Blountstown;FL;32424;(850) 674-5000;(850) 674-5001;https://www.calhounclerk.com;clerk@calhounclerk.com
+Dixie;Cross City;Jail;Dixie County Jail;214 NE Hwy 351;Cross City;FL;32628;(352) 498-1200;(352) 498-1201;https://www.dixiesheriff.org;jailinfo@dixiecounty.org
+Dixie;Cross City;Public Defender;3rd Circuit Public Defender;214 NE Hwy 351;Cross City;FL;32628;(352) 498-1200;(352) 498-1201;http://publicdefender.alachuacounty.us/;info@pd3.org
+Dixie;Cross City;Clerk of Court;Dixie County Clerk;214 NE Hwy 351;Cross City;FL;32628;(352) 498-1200;(352) 498-1201;https://www.dixieclerk.com;clerk@dixieclerk.com
+Franklin;Apalachicola;Jail;Franklin County Jail;27 5th St;Apalachicola;FL;32320;(850) 670-8500;(850) 670-8501;https://www.franklincountysherifffl.com;jail@franklincountyfl.gov
+Franklin;Apalachicola;Public Defender;2nd Circuit Public Defender;33 Market St;Apalachicola;FL;32320;(850) 670-8500;(850) 670-8501;https://flpd2.com/;contact@pd2.org
+Franklin;Apalachicola;Clerk of Court;Franklin County Clerk;33 Market St;Apalachicola;FL;32320;(850) 670-8500;(850) 670-8501;https://www.franklinclerk.com;clerk@franklinclerk.com
+Gadsden;Quincy;Jail;Gadsden County Jail;339 E Jefferson St;Quincy;FL;32351;(850) 627-9233;(850) 627-9234;https://www.gadsdensheriff.com;jail@gadsdensheriff.org
+Gadsden;Quincy;Public Defender;2nd Circuit Public Defender;10 E Jefferson St;Quincy;FL;32351;(850) 875-8600;(850) 875-8601;https://flpd2.com/;info@pd2.org
+Gadsden;Quincy;Clerk of Court;Gadsden County Clerk;10 E Jefferson St;Quincy;FL;32351;(850) 875-8600;(850) 875-8601;https://www.gadsdenclerk.com;clerk@gadsdenclerk.com
+Gilchrist;Trenton;Jail;Gilchrist County Jail;1120 S Main St;Trenton;FL;32693;(352) 463-3410;(352) 463-3411;https://www.gilchristsheriff.org;jail@gilchristcounty.org
+Gilchrist;Trenton;Public Defender;8th Circuit Public Defender;1120 S Main St;Trenton;FL;32693;(352) 463-3410;(352) 463-3411;http://publicdefender.alachuacounty.us/;contact@pd8.org
+Gilchrist;Trenton;Clerk of Court;Gilchrist County Clerk;1120 S Main St;Trenton;FL;32693;(352) 463-3410;(352) 463-3411;https://www.gilchristclerk.com;clerk@gilchristclerk.com
+Glades;Moore Haven;Jail;Glades County Jail;999 Ave J;Moore Haven;FL;33471;(863) 946-1600;(863) 946-1601;https://www.gladessheriff.com;jail@gladescounty.org
+Glades;Moore Haven;Public Defender;20th Circuit Public Defender;500 Ave J;Moore Haven;FL;33471;(863) 946-1600;(863) 946-1601;https://www.pd20.org;info@pd20.org
+Glades;Moore Haven;Clerk of Court;Glades County Clerk;500 Ave J;Moore Haven;FL;33471;(863) 946-6000;(863) 946-6001;https://www.gladesclerk.com;clerk@gladesclerk.com
+Gulf;Port St. Joe;Jail;Gulf County Jail;1000 Cecil G Costin Sr Blvd;Port St Joe;FL;32456;(850) 227-1115;(850) 227-1116;https://www.gulfcountysheriff.com;jail@gulfcountysheriff.org
+Gulf;Port St. Joe;Public Defender;14th Circuit Public Defender;1000 Cecil G Costin Sr Blvd;Port St Joe;FL;32456;(850) 229-6100;(850) 229-6101;https://www.jud14.flcourts.org/circuit-links/public-defender;contact@pd14.org
+Gulf;Port St. Joe;Clerk of Court;Gulf County Clerk;1000 Cecil G Costin Sr Blvd;Port St Joe;FL;32456;(850) 229-6112;(850) 229-6113;https://www.gulfclerk.com;clerk@gulfclerk.com
+Hamilton;Jasper;Jail;Hamilton County Jail;207 NE 1st St;Jasper;FL;32052;(386) 792-1001;(386) 792-1002;https://www.hamcosheriff.com;jail@hamiltoncounty.org
+Hamilton;Jasper;Public Defender;3rd Circuit Public Defender;207 NE 1st St;Jasper;FL;32052;(386) 792-1288;(386) 792-1289;http://flpd3.com/;info@pd3.org
+Hamilton;Jasper;Clerk of Court;Hamilton County Clerk;207 NE 1st St;Jasper;FL;32052;(386) 792-1288;(386) 792-1289;https://www.hamiltonclerk.com;clerk@hamiltonclerk.com
+Hardee;Wauchula;Jail;Hardee County Jail;900 E Summit St;Wauchula;FL;33873;(863) 773-0304;(863) 773-0305;https://www.hardeeso.com;jail@hardeecounty.net
+Hardee;Wauchula;Public Defender;10th Circuit Public Defender;417 W Main St;Wauchula;FL;33873;(863) 773-4174;(863) 773-4175;https://www.pd10.org;contact@pd10.org
+Hardee;Wauchula;Clerk of Court;Hardee County Clerk;417 W Main St;Wauchula;FL;33873;(863) 773-4174;(863) 773-4175;https://www.hardeeclerk.com;clerk@hardeeclerk.com
+Hendry;LaBelle;Jail;Hendry County Jail;115 S Lee St;LaBelle;FL;33935;(863) 674-5600;(863) 674-5601;https://www.hendrysheriff.org;jail@hendryfla.org
+Hendry;LaBelle;Public Defender;20th Circuit Public Defender;25 E Hickpoochee Ave;LaBelle;FL;33935;(863) 674-5400;(863) 674-5401;https://www.pd20.org;info@pd20.org
+Hendry;LaBelle;Clerk of Court;Hendry County Clerk;25 E Hickpoochee Ave;LaBelle;FL;33935;(863) 675-5217;(863) 675-5218;https://www.hendryclerk.com;clerk@hendryclerk.com
+Hernando;Brooksville;Jail;Hernando County Jail;16415 Spring Hill Dr;Brooksville;FL;34604;(352) 754-6830;(352) 754-6831;https://www.hernandosheriff.org;jail@hernandocounty.us
+Hernando;Brooksville;Public Defender;5th Circuit Public Defender;20 N Main St;Brooksville;FL;34601;(352) 754-6800;(352) 754-6801;http://www.pdo5.org/;contact@pd5.org
+Hernando;Brooksville;Clerk of Court;Hernando County Clerk;20 N Main St;Brooksville;FL;34601;(352) 754-4200;(352) 754-4201;https://www.hernandoclerk.com;clerk@hernandoclerk.com
+Highlands;Sebring;Jail;Highlands County Jail;434 Fernleaf Ave;Sebring;FL;33870;(863) 402-7200;(863) 402-7201;https://www.highlandssheriff.org;jailinfo@highlandssheriff.org
+Highlands;Sebring;Public Defender;10th Circuit Public Defender;430 S Commerce Ave;Sebring;FL;33870;(863) 402-7350;(863) 402-7351;https://www.pd10.org;contact@pd10.org
+Highlands;Sebring;Clerk of Court;Highlands County Clerk;430 S Commerce Ave;Sebring;FL;33870;(863) 402-7400;(863) 402-7401;https://www.highlandsclerk.com;clerk@highlandsclerk.com
+Jackson;Marianna;Jail;Jackson County Correctional Facility;3995 Correctional Dr;Marianna;FL;32447;(850) 482-9624;(850) 482-9625;https://www.jacksoncountyso.com;jail@jacksoncountyfl.gov
+Jackson;Marianna;Public Defender;14th Circuit Public Defender;4445 Lafayette St;Marianna;FL;32446;(850) 482-9650;(850) 482-9651;https://www.jud14.flcourts.org/circuit-links/public-defender;info@pd14.org
+Jackson;Marianna;Clerk of Court;Jackson County Clerk;4445 Lafayette St;Marianna;FL;32446;(850) 482-9552;(850) 482-9553;https://www.jacksonclerk.com;clerk@jacksonclerk.com
+Jefferson;Monticello;Jail;Jefferson County Jail;171 Industrial Park;Monticello;FL;32344;(850) 342-0211;(850) 342-0212;https://www.jeffersoncountysherifffl.com;jail@jeffersoncountyfl.gov
+Jefferson;Monticello;Public Defender;2nd Circuit Public Defender;375 W Washington St;Monticello;FL;32344;(850) 342-0280;(850) 342-0281;http://www.flpd2.com/;contact@pd2.org
+Jefferson;Monticello;Clerk of Court;Jefferson County Clerk;375 W Washington St;Monticello;FL;32344;(850) 342-0225;(850) 342-0226;https://www.jeffersonclerk.com;clerk@jeffersonclerk.com
+Lafayette;Mayo;Jail;Lafayette County Detention Center;120 SW 2nd St;Mayo;FL;32066;(386) 294-1222;(386) 294-1223;https://www.lafayettesheriff.org;jail@lafayettecountyfl.gov
+Lafayette;Mayo;Public Defender;3rd Circuit Public Defender;120 SW Main St;Mayo;FL;32066;(386) 294-1600;(386) 294-1601;http://flpd3.com/;info@pd3.org
+Lafayette;Mayo;Clerk of Court;Lafayette County Clerk;120 SW Main St;Mayo;FL;32066;(386) 294-1600;(386) 294-1601;https://www.lafayetteclerk.com;clerk@lafayetteclerk.com
+Liberty;Bristol;Jail;Liberty County Jail;12518 NW CR 12;Bristol;FL;32321;(850) 643-2235;(850) 643-2236;https://www.libertyso.org;jail@libertycountyfl.gov
+Liberty;Bristol;Public Defender;2nd Circuit Public Defender;10818 NW SR 20;Bristol;FL;32321;(850) 643-2215;(850) 643-2216;http://www.flpd2.com/;contact@pd2.org
+Liberty;Bristol;Clerk of Court;Liberty County Clerk;10818 NW SR 20;Bristol;FL;32321;(850) 643-2215;(850) 643-2216;https://www.libertyclerk.com;clerk@libertyclerk.com
+Madison;Madison;Jail;Madison County Jail;2364 W US Hwy 90;Madison;FL;32340;(850) 973-4001;(850) 973-4002;https://www.madisoncountysherifffl.org;jail@madisoncountyfl.gov
+Madison;Madison;Public Defender;3rd Circuit Public Defender;125 SW Range Ave;Madison;FL;32340;(850) 973-4150;(850) 973-4151;http://flpd3.com/;info@pd3.org
+Madison;Madison;Clerk of Court;Madison County Clerk;125 SW Range Ave;Madison;FL;32340;(850) 973-1500;(850) 973-1501;https://www.madisonclerk.com;clerk@madisonclerk.com
