@@ -4,6 +4,9 @@ SS25-Judged: Arrest Information & Legal Help Tool
 
 A simple and fast tool to help people in crisis navigate the aftermath of a loved one’s arrest, with clarity, speed, and empathy.
 
+Slide Deck Presentation Link:
+https://docs.google.com/presentation/d/153bpowM4C4RGGNIaIOjZk_Xe4Ia7fvNwRmLTZ23Ygow/edit?usp=sharing
+
 ⸻
 
 Project Structure
