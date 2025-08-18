@@ -1,0 +1,715 @@
+# Judged Master Questions for All Teams Organization
+# Version: 2025.08.14
+# Description: Single source of truth for all user-facing legal Q&A content
+
+MASTER_QUERY_101:
+  query_as_question: "What are our rights?"
+  query_as_statement: "Know my rights."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [10101, 10102, 10103, 10104]
+  county_change_answer: false
+  step_change_question_wording: true
+  step_change_answer: true
+  user_directed_to_third_party: false
+
+  query_id_stepped_10101:
+    corresponding_steps: ["arrest"]
+    corresponding_steps_priority_levels: [1]
+    tags_for_query:
+      - "constitutional rights"
+      - "legal rights"
+      - "arrest rights"
+      - "police rights"
+      - "rights during arrest"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_10102:
+    corresponding_steps: ["bail"]
+    corresponding_steps_priority_levels: [1]
+    tags_for_query:
+      - "constitutional rights"
+      - "legal rights"
+      - "bail rights"
+      - "rights after arrest"
+      - "jail rights"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_10103:
+    stepped_query_as_question: "What are our rights in court?"
+    stepped_query_as_statement: "Know my rights in court."
+    corresponding_steps: ["appear"]
+    corresponding_steps_priority_levels: [1]
+    tags_for_query:
+      - "constitutional rights"
+      - "rights in court"
+      - "courtroom rights"
+      - "defendant rights"
+      - "legal rights in court"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_10104:
+    stepped_query_as_question: "What are our rights during trial?"
+    stepped_query_as_statement: "Know your rights during trial."
+    corresponding_steps: ["prepare"]
+    corresponding_steps_priority_levels: [1]
+    tags_for_query:
+      - "constitutional rights"
+      - "trial rights"
+      - "rights during trial"
+      - "fair trial rights"
+      - "court proceedings rights"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_102:
+  query_as_question: "How do I find out where my family member is?"
+  query_as_statement: "Find where my family member is being held."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [10201]
+  county_change_answer: true
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: true
+
+  query_id_stepped_10201:
+    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [1, 1, 2, 3]
+    tags_for_query:
+      - "find inmate"
+      - "locate inmate"
+      - "where"
+      - "jail location"
+      - "custody information"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_103:
+  query_as_question: "How do I contact my family member in jail?"
+  query_as_statement: "Find where my family member is being held."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [10301, 10303]
+  county_change_answer: true
+  step_change_question_wording: true
+  step_change_answer: true
+  user_directed_to_third_party: true
+
+  query_id_stepped_10301:
+    corresponding_steps: ["arrest", "bail"]
+    corresponding_steps_priority_levels: [1, 1]
+    tags_for_query:
+      - "contact inmate"
+      - "call inmate"
+      - "message inmate"
+      - "visit inmate"
+      - "speak to inmate in jail"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_10303:
+    stepped_query_as_question: "How do I contact my family member during trial?"
+    stepped_query_as_statement: "Contact my family member during trial."
+    corresponding_steps: ["appear", "prepare"]
+    corresponding_steps_priority_levels: [2, 2]
+    tags_for_query:
+      - "contact inmate"
+      - "trial communication"
+      - "talk to family during trial"
+      - "speak to inmate during trial"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_104:
+  query_as_question: "Can I contact the jail where my family member is held?"
+  query_as_statement: "Contact the jail where my family member is held."
+  all_corresponding_steps: ["arrest"]
+  all_query_stepped_ids: [10401]
+  county_change_answer: true
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: true
+
+  query_id_stepped_10401:
+    corresponding_steps: ["arrest"]
+    corresponding_steps_priority_levels: [4]
+    tags_for_query:
+      - "jail contact"
+      - "call jail"
+      - "email jail"
+      - "speak to jail staff"
+      - "jail phone number"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_105:
+  query_as_question: "What is my family member charged with?"
+  query_as_statement: "Understand the charges."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [10501]
+  county_change_answer: true
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: true
+
+  query_id_stepped_10501:
+    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [1, 2, 3, 3]
+    tags_for_query:
+      - "criminal charges"
+      - "charges explained"
+      - "offense details"
+      - "case charges"
+      - "charges against defendant"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_106:
+  query_as_question: "Do I need a lawyer?"
+  query_as_statement: "Understand what a defense lawyer does."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [10601, 10602]
+  county_change_answer: false
+  step_change_question_wording: true
+  step_change_answer: true
+  user_directed_to_third_party: false
+
+  query_id_stepped_10601:
+    corresponding_steps: ["arrest"]
+    corresponding_steps_priority_levels: [1]
+    tags_for_query:
+      - "need a lawyer"
+      - "get a lawyer"
+      - "defense lawyer"
+      - "legal representation"
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_10602:
+    stepped_query_as_question: "When should I get a lawyer?"
+    stepped_query_as_statement: "Find out when you need a lawyer."
+    corresponding_steps: ["bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [1, 1, 1]
+    tags_for_query:
+      - "when to hire lawyer"
+      - "get legal representation"
+      - "retain lawyer early"
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_107:
+  query_as_question: "How do I find out if a public defender can be assigned to our case?"
+  query_as_statement: "Get in touch with the public defender's office."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [10701]
+  county_change_answer: true
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: true
+
+  query_id_stepped_10701:
+    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [1, 1, 1, 2]
+    tags_for_query:
+      - "public defender"
+      - "court-appointed lawyer"
+      - "free lawyer"
+      - "get public defender"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_108:
+  query_as_question: "How do we find a lawyer if we have limited financial means?"
+  query_as_statement: "Find legal help with limited financial means."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [10801]
+  county_change_answer: true
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: true
+
+  query_id_stepped_10801:
+    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [1, 1, 2, 2]
+    tags_for_query:
+      - "low cost legal help"
+      - "affordable lawyer"
+      - "pro bono lawyer"
+      - "legal aid services"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_109:
+  query_as_question: "How do I find a lawyer that we can afford?"
+  query_as_statement: "Find an affordable lawyer."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [10901]
+  county_change_answer: true
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: true
+
+  query_id_stepped_10901:
+    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [1, 1, 2, 2]
+    tags_for_query:
+      - "affordable lawyer"
+      - "low cost attorney"
+      - "budget lawyer"
+      - "find lawyer near me"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_110:
+  query_as_question: "How does bail work?"
+  query_as_statement: "Understand the bail process."
+  all_corresponding_steps: ["arrest", "bail", "appear"]
+  all_query_stepped_ids: [11001]
+  county_change_answer: false
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: false
+
+  query_id_stepped_11001:
+    corresponding_steps: ["arrest", "bail", "appear"]
+    corresponding_steps_priority_levels: [1, 2, 1]  # Note: Original had 4 values but only 3 steps
+    tags_for_query:
+      - "bail process explained"
+      - "posting bail"
+      - "bail system"
+      - "how bail works"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_111:
+  query_as_question: "What's the timeline before our trial?"
+  query_as_statement: "Understand the trial timeline."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [11101]
+  county_change_answer: false
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: false
+
+  query_id_stepped_11101:
+    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [2, 1, 3, 1]
+    tags_for_query:
+      - "trial timeline"
+      - "court process length"
+      - "how long until trial"
+      - "pre-trial steps"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_112:
+  query_as_question: "What happens after someone is arrested?"
+  query_as_statement: "Know what to expect after arrest."
+  all_corresponding_steps: ["arrest", "bail"]
+  all_query_stepped_ids: [11201]
+  county_change_answer: false
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: false
+
+  query_id_stepped_11201:
+    corresponding_steps: ["arrest", "bail"]
+    corresponding_steps_priority_levels: [1, 3]  # Note: Original had 4 values but only 2 steps
+    tags_for_query:
+      - "arrest process"
+      - "next steps after arrest"
+      - "arrest to court"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_113:
+  query_as_question: "What happens after someone is released on bail?"
+  query_as_statement: "Know what to expect after bail release."
+  all_corresponding_steps: ["arrest", "bail"]
+  all_query_stepped_ids: [11302]
+  county_change_answer: false
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: false
+
+  query_id_stepped_11302:
+    corresponding_steps: ["arrest", "bail"]
+    corresponding_steps_priority_levels: [1, 2]
+    tags_for_query:
+      - "bail release process"
+      - "next steps after bail"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_114:
+  query_as_question: "What happens at a first court appearance?"
+  query_as_statement: "Know what to expect at a first court appearance."
+  all_corresponding_steps: ["bail", "appear"]
+  all_query_stepped_ids: [11403]  # Note: ID inconsistency (should be 11403?)
+  county_change_answer: false
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: false
+
+  query_id_stepped_11403:
+    corresponding_steps: ["bail", "appear"]
+    corresponding_steps_priority_levels: [1, 1]
+    tags_for_query:
+      - "first court date"
+      - "arraignment"
+      - "trial schedule"
+      - "court case timeline"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_115:
+  query_as_question: "How do I get updates about our case?"
+  query_as_statement: "Keep track of trial updates."
+  all_corresponding_steps: ["bail", "appear", "prepare"]
+  all_query_stepped_ids: [11502, 11503, 11504]
+  county_change_answer: true
+  step_change_question_wording: false
+  step_change_answer: true
+  user_directed_to_third_party: true
+
+  query_id_stepped_11502:
+    corresponding_steps: ["bail"]
+    corresponding_steps_priority_levels: [2]
+    tags_for_query:
+      - "case updates"
+      - "trial updates"
+      - "court updates"
+      - "follow case"
+      - "case status"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_11503:
+    corresponding_steps: ["appear"]
+    corresponding_steps_priority_levels: [2]
+    tags_for_query:
+      - "case updates"
+      - "trial updates"
+      - "court updates"
+      - "follow case"
+      - "case status"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_11504:
+    corresponding_steps: ["prepare"]
+    corresponding_steps_priority_levels: [1]
+    tags_for_query:
+      - "case updates"
+      - "trial updates"
+      - "court updates"
+      - "follow case"
+      - "case status"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_116:
+  query_as_question: "What do we do if my family member does not fluently speak English?"
+  query_as_statement: "Find a language translator for court."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [11601, 11602, 11603, 11604]
+  county_change_answer: true
+  step_change_question_wording: false
+  step_change_answer: true
+  user_directed_to_third_party: true
+
+  query_id_stepped_11601:
+    corresponding_steps: ["arrest"]
+    corresponding_steps_priority_levels: [1]
+    tags_for_query:
+      - "translator"
+      - "interpreter"
+      - "non-English"
+      - "court interpreter"
+      - "jail interpreter"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_11602:
+    corresponding_steps: ["bail"]
+    corresponding_steps_priority_levels: [2]
+    tags_for_query:
+      - "translator"
+      - "interpreter"
+      - "non-English"
+      - "court interpreter"
+      - "jail interpreter"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_11603:
+    corresponding_steps: ["appear"]
+    corresponding_steps_priority_levels: [2]
+    tags_for_query:
+      - "translator"
+      - "interpreter"
+      - "non-English"
+      - "court interpreter"
+      - "jail interpreter"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_11604:
+    corresponding_steps: ["prepare"]
+    corresponding_steps_priority_levels: [1]
+    tags_for_query:
+      - "translator"
+      - "interpreter"
+      - "non-English"
+      - "court interpreter"
+      - "jail interpreter"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_117:
+  query_as_question: "What if my family member can't understand what's happening in court?"
+  query_as_statement: "Get additional help for family member in court."
+  all_corresponding_steps: ["appear", "prepare"]
+  all_query_stepped_ids: [11703, 11704]
+  county_change_answer: true
+  step_change_question_wording: false
+  step_change_answer: true
+  user_directed_to_third_party: true
+
+  query_id_stepped_11703:
+    corresponding_steps: ["appear"]
+    corresponding_steps_priority_levels: [4]
+    tags_for_query:
+      - "court interpreter"
+      - "understanding court"
+      - "legal interpreter"
+      - "court help"
+      - "learning disability"
+      - "cognitive issue"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_11704:
+    corresponding_steps: ["prepare"]
+    corresponding_steps_priority_levels: [4]
+    tags_for_query:
+      - "court interpreter"
+      - "understanding court"
+      - "legal interpreter"
+      - "court help"
+      - "learning disability"
+      - "cognitive issue"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_118:
+  query_as_question: "What are the possible outcomes for these charges?"
+  query_as_statement: "Know the possible outcomes for charges."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [11801]
+  county_change_answer: true
+  step_change_question_wording: false
+  step_change_answer: true
+  user_directed_to_third_party: false
+
+  query_id_stepped_11801:
+    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [1, 1, 2, 1]
+    tags_for_query:
+      - "case outcome"
+      - "possible sentences"
+      - "verdict possibilities"
+      - "charges outcome"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_119:
+  query_as_question: "How can I support my family member as they prepare for court?"
+  query_as_statement: "Support my family member preparing for court."
+  all_corresponding_steps: ["appear", "prepare"]
+  all_query_stepped_ids: [11903]
+  county_change_answer: false
+  step_change_question_wording: false
+  step_change_answer: true
+  user_directed_to_third_party: false
+
+  query_id_stepped_11903:
+    corresponding_steps: ["appear", "prepare"]
+    corresponding_steps_priority_levels: [3, 3]
+    tags_for_query:
+      - "support in court"
+      - "help family member court"
+      - "emotional support trial"
+      - "preparation help"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_201:
+  query_as_question: "Are there local organizations near me that can help our family?"
+  query_as_statement: "Get help from local organizations."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [20101, 20103]
+  county_change_answer: false
+  step_change_question_wording: false
+  step_change_answer: true
+  user_directed_to_third_party: true
+
+  query_id_stepped_20101:
+    corresponding_steps: ["arrest", "bail"]
+    corresponding_steps_priority_levels: [4, 4]
+    tags_for_query:
+      - "financial aid"
+      - "local assistance"
+      - "family support"
+      - "programs"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+  query_id_stepped_20103:
+    corresponding_steps: ["appear", "prepare"]
+    corresponding_steps_priority_levels: [4, 4]
+    tags_for_query:
+      - "financial aid"
+      - "local assistance"
+      - "family support"
+      - "programs"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_202:
+  query_as_question: "Can I come back to this page to get more information?"
+  query_as_statement: "Get a link to visit this site again."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [20201]
+  county_change_answer: false
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: false
+
+  query_id_stepped_20201:
+    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [4, 4, 4, 4]
+    tags_for_query:
+      - "return to page"
+      - "bookmark page"
+      - "save page"
+      - "link"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_203:
+  query_as_question: "How can I share this page with a family member?"
+  query_as_statement: "Share this page with a family member."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [20301]
+  county_change_answer: false
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: false
+
+  query_id_stepped_20301:
+    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [4, 4, 4, 4]
+    tags_for_query:
+      - "share page"
+      - "send page"
+      - "forward page"
+    source_links_offline: false
+    third_party_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_204:
+  query_as_question: "How do I know that your website is accurate and up-to-date?"
+  query_as_statement: "Understand how this website is kept accurate and up-to-date."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [20401]
+  county_change_answer: false
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: false
+
+  query_id_stepped_20401:
+    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [4, 4, 4, 4]
+    tags_for_query:
+      - "website accuracy"
+      - "legal info updates"
+      - "reliable information"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
+
+MASTER_QUERY_205:
+  query_as_question: "What other languages is your site offered in?"
+  query_as_statement: "See additional language options for this site."
+  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_query_stepped_ids: [20501]
+  county_change_answer: false
+  step_change_question_wording: false
+  step_change_answer: false
+  user_directed_to_third_party: false
+
+  query_id_stepped_20501:
+    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+    corresponding_steps_priority_levels: [4, 4, 4, 4]
+    tags_for_query:
+      - "website languages"
+      - "site translation"
+      - "language options"
+    source_links_offline: false
+    last_source_sites_online_check_date: "2025-01-01"
+    last_backend_change_date: "2025-01-01"
