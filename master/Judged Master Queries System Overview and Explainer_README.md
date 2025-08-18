@@ -1,16 +1,18 @@
-# Judged MASTER_QUERY System Overview
+# Judged Master Questions System Overview
 
-The corresponding resource contains the **MASTER_QUERY document**, which is the **single source of truth** for all user-facing legal Q&A content.
+The corresponding resource (`Judged Master Questions for All Teams Organization.yaml`) contains the **MASTER_QUERY document**, which is the **single source of truth** for all user-facing legal Q&A content.
 
 The data structure defines **questions, their variations, related steps, tags (search terms), and conditional logic** (e.g., county-specific answers, third-party links).
 
----
+* * * * *
 
 ## Core Concepts
 
 ### MASTER_QUERY_xxx
 Each entry (`MASTER_QUERY_101`, `MASTER_QUERY_102`, etc.) represents a **user query topic**.
 Within each, there may be multiple **stepped sub-queries** (`query_id_stepped_XXXXX`) for specific stages (e.g., arrest, bail, court appearance).
+
+* * * * *
 
 ### Steps (Process Stages)
 The legal process is broken into **three main stages**:
@@ -20,6 +22,8 @@ The legal process is broken into **three main stages**:
 3. **Prepare for Trial** → `["prepare"]`
 
 These values are stored in `corresponding_steps` and define where a query applies.
+
+* * * * *
 
 ### Priority Levels
 Each query has a **priority level** inside its step.
@@ -32,6 +36,7 @@ They tell the frontend how to **group and sort queries** when loading questions 
 - `02` → **Do this next**
 - `03` → **Good to Know**
 - `04` → **Frequently Asked**
+
 
 **Example:**
 ```json
@@ -46,12 +51,15 @@ They tell the frontend how to **group and sort queries** when loading questions 
 
 -   For **appear**, this query is in *Do this next*.
 
+* * * * *
 
 ### Tags (Search Terms)
 
 -   Keywords/synonyms that allow the frontend **search bar** to match user input with the correct queries.
 
 -   Example: `"rights in court"`, `"defendant rights"`, `"constitutional rights"`.
+
+* * * * *
 
 ### Conditional Flags
 
