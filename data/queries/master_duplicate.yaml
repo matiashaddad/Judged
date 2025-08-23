@@ -1,0 +1,247 @@
+# Judged Queries organized for DS Track
+
+queries:
+  - id: 101
+    question: "What are our rights?"
+    step: "arrest"
+    tags: ["constitutional rights", "legal rights", "arrest rights", "police rights", "rights during arrest"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.thelopezlawgroup.com/blog/what-are-your-rights-if-police-arrest-you-in-florida/"
+
+  - id: 102
+    question: "How can I post bail for someone?"
+    step: "bail"
+    tags: ["bail", "constitutional rights", "legal rights", "bail rights", "rights after arrest", "jail rights"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.omaralawgroup.com/blog/what-you-need-to-know-about-florida-bail-bonds/"
+      - "https://www.myfloridacfo.com/division/consumers/understanding-insurance/bail-bonds-overview"
+
+  - id: 103
+    question: "What are our rights in court?"
+    step: "appear"
+    tags: ["constitutional rights", "rights in court", "courtroom rights", "defendant rights", "legal rights in court"]
+    action: "show_links"
+    source_information_links:
+      - "https://judiciallearningcenter.org/home-page/student-center/the-role-of-the-federal-courts/the-constitution-and-rights/"
+
+  - id: 104
+    question: "What are our rights during trial?"
+    step: "prepare"
+    tags: ["constitutional rights", "trial rights", "rights during trial", "fair trial rights", "court proceedings rights"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.muscalaw.com/blog/understanding-your-constitutional-rights-defendant-florida-criminal-case"
+
+  - id: 105
+    question: "How do I find out where my family member is?"
+    step: ["arrest", "bail", "appear", "prepare"]
+    tags: ["find inmate", "locate inmate", "where", "jail location", "custody information"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.jud11.flcourts.org/Contact-Us-for-Court-Records"
+
+  - id: 106
+    question: "How do I contact my family member in jail?"
+    step: ["arrest", "bail"]
+    tags: ["contact inmate", "call inmate", "message inmate", "visit inmate", "speak to inmate in jail"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.fdc.myflorida.com/institutions/contact-an-inmate"
+
+  - id: 107
+    question: "How do I contact my family member during trial?"
+    step: ["appear", "prepare"]
+    tags: ["contact inmate", "trial communication", "talk to family during trial", "speak to inmate during trial"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.whalenlawoffice.com/blog/the-role-of-family-and-friends-in-a-criminal-case/"
+
+  - id: 108
+    question: "Can I contact the jail where my family member is held?"
+    step: ["arrest"]
+    tags: ["jail contact", "call jail", "email jail", "speak to jail staff", "jail phone number"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.fdc.myflorida.com/institutions/contact-an-inmate"
+
+  - id: 109
+    question: "What is my family member charged with?"
+    step: ["arrest", "bail", "appear", "prepare"]
+    tags: ["criminal charges", "charges explained", "offense details", "case charges", "charges against defendant"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.inmatesearchflorida.org/Florida_Department_of_Corrections.html"
+
+  - id: 110
+    question: "Do I need a lawyer?"
+    step: ["arrest"]
+    tags: ["need a lawyer", "get a lawyer", "defense lawyer", "legal representation"]
+    action: "show_links"
+    source_information_links:
+      - "https://help.flcourts.gov/Legal-Services-Resources"
+
+  - id: 111
+    question: "When should I get a lawyer?"
+    step: ["bail", "appear", "prepare"]
+    tags: ["when to hire lawyer", "get legal representation", "retain lawyer early"]
+    action: "show_links"
+    source_information_links:
+      - "https://help.flcourts.gov/Legal-Services-Resources"
+
+  - id: 112
+    question: "How do I find out if a public defender can be assigned to our case?"
+    step: ["arrest", "bail", "appear", "prepare"]
+    tags: ["public defender", "court-appointed lawyer", "free lawyer", "get public defender"]
+    action: "show_links"
+    source_information_links:
+      - "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0000-0099/0027/Sections/0027.40.html"
+      - "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0000-0099/0027/Sections/0027.51.html"
+      - "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0000-0099/0027/Sections/0027.52.html"
+
+  - id: 113
+    question: "How do we find a lawyer if we have limited financial means?"
+    step: ["arrest", "bail", "appear", "prepare"]
+    tags: ["low cost legal help", "affordable lawyer", "pro bono lawyer", "legal aid services"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.flpda.org/stopped-or-arrested--need-a-public-defender--read-the-facts-?"
+      - "https://www.pdmiami.com/public-defender/client-information/get-representation.page"
+      - "https://help.flcourts.gov/Legal-Services-Resources"
+
+  - id: 114
+    question: "How do I find a lawyer that we can afford?"
+    step: ["arrest", "bail", "appear", "prepare"]
+    tags: ["affordable lawyer", "low cost attorney", "budget lawyer", "find lawyer near me"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.floridabar.org/public/lrs/"
+      - "https://www.flpda.org/public-defender-offices"
+
+  - id: 115
+    question: "How does bail work?"
+    step: ["arrest", "bail", "appear"]
+    tags: ["bail process explained", "posting bail", "bail system", "how bail works"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.omaralawgroup.com/blog/what-you-need-to-know-about-florida-bail-bonds/"
+      - "https://www.myfloridacfo.com/division/consumers/understanding-insurance/bail-bonds-overview"
+
+  - id: 116
+    question: "What's the timeline before our trial?"
+    step: ["arrest", "bail", "appear", "prepare"]
+    tags: ["trial timeline", "court process length", "how long until trial", "pre-trial steps"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.floridabar.org/the-florida-bar-news/florida-supreme-court-reworks-speedy-trial-and-formal-charges-timeline/"
+
+  - id: 117
+    question: "What happens after someone is arrested?"
+    step: ["arrest", "bail"]
+    tags: ["arrest process", "next steps after arrest", "arrest to court"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.ajs.org/steps-in-a-florida-criminal-case-process-and-timeline/"
+
+  - id: 118
+    question: "What happens after someone is released on bail?"
+    step: ["arrest", "bail"]
+    tags: ["bail release process", "next steps after bail"]
+    action: "show_links"
+    source_information_links:
+      - "https://kaweckilaw.com/bail-and-bond-in-florida-understanding-your-rights-and-options/"
+
+  - id: 119
+    question: "What happens at a first court appearance?"
+    step: ["bail", "appear"]
+    tags: ["first court date", "arraignment", "trial schedule", "court case timeline"]
+    action: "show_links"
+    source_information_links:
+      - "https://floridarules.net/rule-3-130-first-appearance/"
+
+  - id: 120
+    question: "How do I get updates about our case?"
+    step: ["bail", "appear", "prepare"]
+    tags: ["case updates", "trial updates", "court updates", "follow case", "case status"]
+    action: "show_links"
+    source_information_links:
+      - "https://florida.staterecords.org/casesearch"
+
+  - id: 121
+    question: "What do we do if my family member does not fluently speak English?"
+    step: ["arrest", "bail", "appear", "prepare"]
+    tags: ["translator", "interpreter", "non-English", "court interpreter", "jail interpreter"]
+    action: "show_links"
+    source_information_links:
+      - "https://florida.public.law/statutes/fla._stat._90.606"
+
+  - id: 122
+    question: "What if my family member can't understand what's happening in court?"
+    step: ["arrest", "bail", "appear", "prepare"]
+    tags: ["court interpreter", "understanding court", "legal interpreter", "court help", "learning disability", "cognitive issue"]
+    action: "show_links"
+    source_information_links:
+      - "https://florida.public.law/statutes/fla._stat._90.606"
+      - "https://jud10.flcourts.org/court-interpreting"
+
+  - id: 123
+    question: "What are the possible outcomes for these charges?"
+    step: ["arrest", "bail", "appear", "prepare"]
+    tags: ["case outcome", "possible sentences", "verdict possibilities", "charges outcome"]
+    action: "show_links"
+    source_information_links:
+      - "https://legalclarity.org/florida-criminal-code-laws-penalties-and-sentencing-guidelines/"
+
+  - id: 124
+    question: "How can I support my family member as they prepare for court?"
+    step: ["appear", "prepare"]
+    tags: ["support in court", "help family member court", "emotional support trial", "preparation help"]
+    action: "show_links"
+    source_information_links:
+      - "https://help.flcourts.gov/Get-Started"
+      - "https://cainandherren.com/family-member-commits-a-crime/"
+      - "https://www.jeffreismanlaw.ca/family-support-facing-criminal-charges/"
+      - "https://www.easywebstar.com/how-families-can-cope-during-a-criminal-case/"
+
+  - id: 125
+    question: "Are there local organizations near me that can help our family?"
+    step: ["arrest", "bail", "appear", "prepare"]
+    tags: ["financial aid", "local assistance", "family support", "programs"]
+    action: "show_links"
+    source_information_links:
+      - "https://www.floridalegalaid.org/"
+      - "https://www.211.org/about-us"
+
+#  - id: 126
+#    question: "Can I come back to this page to get more information?"
+#    step: ["arrest", "bail", "appear", "prepare"]
+#    tags: ["return to page", "bookmark page", "save page", "link"]
+#    action: "show_links"
+#    source_information_links:
+#      -
+  
+#  - id: 127
+#    question: "How can I share this page with a family member?"
+#    step: ["arrest", "bail", "appear", "prepare"]
+#    tags: ["share page", "send page", "forward page"]
+#    action: "show_links"
+#    source_information_links:
+#      -
+
+#  - id: 128
+#    question: "How do I know that your website is accurate and up-to-date?"
+#    step: ["arrest", "bail", "appear", "prepare"]
+#    tags: ["website accuracy", "legal info updates", "reliable information"]
+#    action: "show_links"
+#    source_information_links:
+#      -
+
+#  - id: 129
+#    question: "What other languages is your site offered in?"
+#    step: ["arrest", "bail", "appear", "prepare"]
+#    tags: ["website languages", "site translation", "language options"]
+#    action: "show_links"
+#    source_information_links:
+#      -
+      
