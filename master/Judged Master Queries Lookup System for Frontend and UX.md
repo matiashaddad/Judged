@@ -1,6 +1,9 @@
 # Judged Master Queries Lookup System for Frontend and UX
+
 Version: 2025.08.26
+
 Description: Complementary Overview for Lookup Reference for UX and Frontend Teams
+
 Note: Please see bottom of document for preliminary reference dictionaries for faster front-end implementation
 
 ## ARREST & BAIL
