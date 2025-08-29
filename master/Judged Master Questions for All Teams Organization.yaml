@@ -155,19 +155,19 @@ MASTER_QUERY_104:
     last_source_sites_online_check_date: "2025-01-01"
     last_backend_change_date: "2025-01-01"
 
-MASTER_QUERY_105:
+MASTER_QUERY_105: ### UPDATED: 2025.08.29
   query_as_question: "What is my family member charged with?"
   query_as_statement: "Understand the charges."
-  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
+  all_corresponding_steps: ["arrest", "appear", "prepare"] ### UPDATED: 2025.08.29
   all_query_stepped_ids: [10501]
   county_change_answer: true
   step_change_question_wording: false
   step_change_answer: false
   user_directed_to_third_party: true
 
-  query_id_stepped_10501:  ### UPDATED: 2025.08.26
-    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
-    corresponding_steps_priority_levels: [2, 3, 3, 3] ### UPDATED: 2025.08.26
+  query_id_stepped_10501:  ### UPDATED: 2025.08.29
+    corresponding_steps: ["arrest", "appear", "prepare"] ### UPDATED: 2025.08.29
+    corresponding_steps_priority_levels: [2, 3, 3] ### UPDATED: 2025.08.29
     tags_for_query:
       - "criminal charges"
       - "charges explained"
@@ -259,19 +259,19 @@ MASTER_QUERY_108:
     last_source_sites_online_check_date: "2025-01-01"
     last_backend_change_date: "2025-01-01"
 
-MASTER_QUERY_109:
+MASTER_QUERY_109: ### UPDATED: 2025.08.29
   query_as_question: "How do I find a lawyer that we can afford?"
   query_as_statement: "Find an affordable lawyer."
-  all_corresponding_steps: ["arrest", "bail", "appear", "prepare"]
-  all_query_stepped_ids: [10901]
+  all_corresponding_steps: ["arrest", "bail", "appear"] ### UPDATED: 2025.08.29
+  all_query_stepped_ids: [10901] ### UPDATED: 2025.08.29
   county_change_answer: true
   step_change_question_wording: false
   step_change_answer: false
   user_directed_to_third_party: true
 
-  query_id_stepped_10901: ### UPDATED: 2025.08.26
-    corresponding_steps: ["arrest", "bail", "appear", "prepare"]
-    corresponding_steps_priority_levels: [3, 3, 3, 3] ### UPDATED: 2025.08.26
+  query_id_stepped_10901: ### UPDATED: 2025.08.29
+    corresponding_steps: ["arrest", "bail", "appear"] ### UPDATED: 2025.08.29
+    corresponding_steps_priority_levels: [3, 3, 3] ### UPDATED: 2025.08.29
     tags_for_query:
       - "affordable lawyer"
       - "low cost attorney"
@@ -314,9 +314,9 @@ MASTER_QUERY_111:
   step_change_answer: false
   user_directed_to_third_party: false
 
-  query_id_stepped_11101: ### UPDATED: 2025.08.26
+  query_id_stepped_11101: ### UPDATED: 2025.08.29
     corresponding_steps: ["arrest", "bail", "appear", "prepare"]
-    corresponding_steps_priority_levels: [3, 2, 3, 1] ### UPDATED: 2025.08.26
+    corresponding_steps_priority_levels: [2, 2, 3, 1] ### UPDATED: 2025.08.29
     tags_for_query:
       - "trial timeline"
       - "court process length"
@@ -336,9 +336,9 @@ MASTER_QUERY_112:
   step_change_answer: false
   user_directed_to_third_party: false
 
-  query_id_stepped_11201: ### UPDATED: 2025.08.26
+  query_id_stepped_11201: ### UPDATED: 2025.08.29
     corresponding_steps: ["arrest", "bail"]
-    corresponding_steps_priority_levels: [2, 4] ### UPDATED: 2025.08.26
+    corresponding_steps_priority_levels: [2, 2] ### UPDATED: 2025.08.29
     tags_for_query:
       - "arrest process"
       - "next steps after arrest"
@@ -367,10 +367,10 @@ MASTER_QUERY_113:
     last_source_sites_online_check_date: "2025-01-01"
     last_backend_change_date: "2025-01-01"
 
-MASTER_QUERY_114:
+MASTER_QUERY_114:  ### UPDATED: 2025.08.29
   query_as_question: "What happens at a first court appearance?"
   query_as_statement: "Know what to expect at a first court appearance."
-  all_corresponding_steps: ["bail", "appear"]
+  all_corresponding_steps: ["appear"]  ### UPDATED: 2025.08.29
   all_query_stepped_ids: [11403]
   county_change_answer: false
   step_change_question_wording: false
@@ -378,8 +378,8 @@ MASTER_QUERY_114:
   user_directed_to_third_party: false
 
   query_id_stepped_11403:
-    corresponding_steps: ["bail", "appear"]
-    corresponding_steps_priority_levels: [1, 1]
+    corresponding_steps: ["appear"]  ### UPDATED: 2025.08.29
+    corresponding_steps_priority_levels: [1]  ### UPDATED: 2025.08.29
     tags_for_query:
       - "first court date"
       - "arraignment"
