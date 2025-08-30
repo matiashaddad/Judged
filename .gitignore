@@ -11,3 +11,6 @@ __pycache__/
 
 # Ignorar notebooks si ya no los usas
 *.ipynb
+
+# Ignore node_modules
+node_modules
