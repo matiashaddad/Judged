@@ -13,7 +13,7 @@ export const Header = () => {
 
     // TODO: implement return button and action
     return (
-        <header>
+        <header className="sticky top-0">
             <div className="w-full flex justify-between py-4 px-6">
                 <button onClick={() => navigate(-1)}>{"<-"}</button>
                 <span className="flex gap-4 items-center">
