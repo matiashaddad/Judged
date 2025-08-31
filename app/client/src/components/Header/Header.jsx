@@ -1,16 +1,42 @@
 import { useTranslation } from "react-i18next"
+import { useNavigate } from 'react-router-dom';
+import { useState } from "react"
+import classNames from "classnames"
+
 import judgedLogo from '../../assets/images/judged-logo.svg'
+import { Navigation } from "../Navigation/Navigation"
 
 export const Header = () => {
     const { t } = useTranslation()
+    const { navigate } = useNavigate()
+    const [isOpened, setIsOpened] = useState(false)
 
+    // TODO: implement return button and action
     return (
         <header>
-            <div className="w-full flex justify-center gap-4 p-4">
-                <img alt="Judged icon" src={judgedLogo} />
-                <h3 className="text-2xl font-[DMSans-bold] text-[#5D5A88]">
-                    {t("name")}
-                </h3>
+            <div className="w-full flex justify-between py-4 px-6">
+                <button onClick={() => navigate(-1)}>{"<-"}</button>
+                <span className="flex gap-4 items-center">
+                    <img alt="Judged icon" src={judgedLogo} className="h-5" />
+                    <h3 className="text-2xl font-[DMSans-bold] text-midnight-purple">
+                        {t("name")}
+                    </h3>
+                </span>
+                <button className="w-7 flex flex-col justify-center hover:cursor-pointer" onClick={() => setIsOpened(!isOpened)}>
+                    <svg className="stroke-2 h-7 stroke-midnight-purple rounded">
+                        <line x1="0" y1="4" x2="50" y2="4" className={classNames("transition-transform duration-300 ease", {
+                            "-translate-y-[6px] rotate-45": isOpened
+                        })} />
+                        <line x1="0" y1="14" x2="50" y2="14" className={classNames("transition-transform duration-300 ease", {
+                            "translate-x-[28px]": isOpened
+                        })} />
+                        <line x1="0" y1="24" x2="50" y2="24" className={classNames("transition-transform duration-250 ease", {
+                            "-translate-x-[20px] translate-y-3.5 -rotate-45": isOpened
+                        })} />
+                    </svg>
+                </button>
             </div>
-        </header>)
+            <Navigation isActive={isOpened} />
+        </header>
+    )
 }
