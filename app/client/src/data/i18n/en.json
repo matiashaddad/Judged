@@ -1,0 +1,27 @@
+{
+    "name": "JUDGED",
+    "pages": {
+        "landingPage": {
+            "title": "Welcome to Judged",
+            "subtitle": "We're Here to Help",
+            "description": "Need to know what happens after an arrest in Florida?<br /><b>Our website is for you.</b>",
+            "disclaimer": "We're not a law firm and we don't offer legal advice.<br />We'll guide you to the resources you may need.",
+            "buttons": {
+                "start": "Let's Get Started",
+                "help": "How Does This Site Work?"
+            }
+        }
+    },
+    "components": {
+        "header": {
+            "procedures": "Legal Procedure Overview",
+            "help": "Help",
+            "about": "About Us",
+            "contact": "Contact Us"
+        },
+        "footer": {
+            "help": "Need Help?",
+            "disclaimer": "Legal Disclaimer"
+        }
+    }
+}
