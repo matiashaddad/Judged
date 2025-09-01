@@ -14,6 +14,7 @@
     },
     "components": {
         "header": {
+            "home": "Home",
             "procedures": "Legal Procedure Overview",
             "help": "Help",
             "about": "About Us",
