@@ -6,6 +6,7 @@ import classNames from "classnames"
 import judgedLogo from '../../assets/images/judged-logo.svg'
 import arrow from '../../assets/images/arrow.svg'
 import { Navigation } from "../Navigation/Navigation"
+import { Headings } from "../Headings/Headings"
 
 export const Header = () => {
     const { t } = useTranslation()
@@ -32,9 +33,7 @@ export const Header = () => {
                 }
                 <span className="flex gap-4 items-center">
                     <img alt="Judged icon" src={judgedLogo} className="h-5" />
-                    <h3 className="text-2xl font-[DMSans-bold] text-midnight-purple">
-                        {t("name")}
-                    </h3>
+                    <Headings heading={"title"} title={t("name")} />
                 </span>
                 <button className="w-7 flex flex-col justify-center hover:cursor-pointer" onClick={() => setIsOpened(!isOpened)}>
                     <svg className="stroke-2 h-7 stroke-midnight-purple rounded">
