@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next"
-import { useNavigate } from 'react-router-dom';
-import { useState } from "react"
+import { useLocation, useNavigate } from 'react-router-dom'
+import { useEffect, useState } from "react"
 import classNames from "classnames"
 
 import judgedLogo from '../../assets/images/judged-logo.svg'
@@ -9,16 +9,27 @@ import { Navigation } from "../Navigation/Navigation"
 
 export const Header = () => {
     const { t } = useTranslation()
-    const { navigate } = useNavigate()
+    const navigate = useNavigate()
+    const location = useLocation()
     const [isOpened, setIsOpened] = useState(false)
+    const [hasHistory, setHasHistory] = useState(false)
 
-    // TODO: properly implement return button and action. This requires use of react navigation across the app
+    useEffect(() => {
+        if (location.state?.from?.pathname) setHasHistory(true)
+        else setHasHistory(false)
+    }, [location.state])
+
     return (
         <header className="sticky top-0">
             <div className="w-full flex justify-between py-4 px-6">
-                <button onClick={() => navigate(-1)}>
-                    <img alt="Return arrow" src={arrow} className="h-5" />
-                </button>
+                {hasHistory ? (
+                    <button onClick={() => navigate(-1)} className="hover:cursor-pointer">
+                        <img alt="Return arrow" src={arrow} className="h-5" />
+                    </button>
+                ) : (
+                    <div className="w-5" />
+                )
+                }
                 <span className="flex gap-4 items-center">
                     <img alt="Judged icon" src={judgedLogo} className="h-5" />
                     <h3 className="text-2xl font-[DMSans-bold] text-midnight-purple">
@@ -39,7 +50,7 @@ export const Header = () => {
                     </svg>
                 </button>
             </div>
-            <Navigation isActive={isOpened} />
+            <Navigation isActive={isOpened} setIsActive={setIsOpened} />
         </header>
     )
 }
