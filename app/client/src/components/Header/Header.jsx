@@ -4,6 +4,7 @@ import { useState } from "react"
 import classNames from "classnames"
 
 import judgedLogo from '../../assets/images/judged-logo.svg'
+import arrow from '../../assets/images/arrow.svg'
 import { Navigation } from "../Navigation/Navigation"
 
 export const Header = () => {
@@ -11,11 +12,13 @@ export const Header = () => {
     const { navigate } = useNavigate()
     const [isOpened, setIsOpened] = useState(false)
 
-    // TODO: implement return button and action
+    // TODO: properly implement return button and action. This requires use of react navigation across the app
     return (
         <header className="sticky top-0">
             <div className="w-full flex justify-between py-4 px-6">
-                <button onClick={() => navigate(-1)}>{"<-"}</button>
+                <button onClick={() => navigate(-1)}>
+                    <img alt="Return arrow" src={arrow} className="h-5" />
+                </button>
                 <span className="flex gap-4 items-center">
                     <img alt="Judged icon" src={judgedLogo} className="h-5" />
                     <h3 className="text-2xl font-[DMSans-bold] text-midnight-purple">
