@@ -7,7 +7,7 @@ export const Footer = () => {
     const { t } = useTranslation()
 
     return (
-        <footer className="flex flex-col text-center p-4 items-center gap-4">
+        <footer className="absolute flex-0 bottom-0 left-0 right-0 flex flex-col text-center p-4 items-center gap-4">
             <img src={judgedLogo} alt="Judged icon" className="w-40 translate-x-1" />
             <nav>
                 <menu>
