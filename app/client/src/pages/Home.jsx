@@ -13,7 +13,7 @@ export const Home = () => {
         navigate(target, { state: { from: location } })
     }
     return (
-        <div className='flex flex-1 h-[calc(100vh - 296px)] flex-col w-full justify-between px-10 text-center'>
+        <div className='flex flex-1 min-h-[calc(100vh - 296px)] h-full flex-col w-full justify-between px-10 text-center bg-off-white'>
             <div className='flex flex-col w-full gap-2 py-6'>
                 <Headings heading={"h2"} title={t("pages.landingPage.title")} />
                 <Headings heading={"h3"} title={t("pages.landingPage.subtitle")} />

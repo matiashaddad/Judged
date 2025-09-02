@@ -1,3 +1,3 @@
 export const ProcedureOverview = () => {
-    return <div className='h-full flex flex-col bg-[#F9F9FF]'>Procedure Overview Page</div>
+    return <div className='h-full flex flex-col bg-pale-gray'>Procedure Overview Page</div>
 }
