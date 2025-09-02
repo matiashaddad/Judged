@@ -21,7 +21,7 @@ export const Header = () => {
     }, [location.state])
 
     return (
-        <header className="sticky top-0">
+        <header className="sticky top-0 bg-off-white">
             <div className="w-full flex justify-between py-4 px-6">
                 {hasHistory ? (
                     <button onClick={() => navigate(-1)} className="hover:cursor-pointer">
