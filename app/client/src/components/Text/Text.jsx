@@ -7,12 +7,12 @@ export const Text = ({
     const setSize = () => {
         switch (type) {
             case "body-md":
-                return "text-[18px]"
+                return "text-[14px] lg:text-[18px]"
             case "body-sm":
-                return "text-[16px]"
+                return "text-[12px] lg:text-[16px]"
             case "body-xs":
             default:
-                return "text-[14px]"
+                return "text-[10px] lg:text-[14px]"
         }
     }
 
