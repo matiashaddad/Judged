@@ -11,6 +11,37 @@
                 "start": "Let's Get Started",
                 "help": "How Does This Site Work?"
             }
+        },
+        "helpRequestPage": {
+            "title": "Let Us Help You",
+            "subtitle": "Please tell us about who was arrested.",
+            "description": "We tailor our information to fit your needs and tell you how to find help in your area.",
+            "inputs": {
+                "location": {
+                    "title": "Where did the arrest take place?",
+                    "placeholder": "City"
+                },
+                "age": {
+                    "title": "Is the person arrested older than 18?",
+                    "yes": "Yes",
+                    "no": "No",
+                    "maybe": "I don't know"
+                }
+            },
+            "buttons": {
+                "submit": "Submit"
+            },
+            "popup": {
+                "title": "Confirm Before Submitting",
+                "description": "We will use your answers to provide accurate legal information:",
+                "location": "Arrest Location: {{location}}",
+                "age": "Over 18:  {{isAdult}}",
+                "question": "Are these correct?",
+                "buttons": {
+                    "confirm": "Confirm & Submit",
+                    "edit": "Edit"
+                }
+            }
         }
     },
     "components": {
