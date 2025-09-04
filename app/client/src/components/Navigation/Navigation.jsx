@@ -1,5 +1,4 @@
 import { useTranslation } from "react-i18next"
-import classNames from 'classnames';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { Headings } from "../Headings/Headings";
 import { Overlay } from "../Overlay/Overlay";

@@ -10,7 +10,7 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
                 return "py-2 px-5"
             case "md":
             default:
-                return "py-5"
+                return "p-5"
         }
     }
 
@@ -33,6 +33,7 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
     }
 
     const classes = `w-full border-1 border-ash-gray rounded-full hover:cursor-pointer ${setPadding()}`
+
     return (
         <>
             {String(type) !== "radio" && (
@@ -63,7 +64,7 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
                         return (
                             <div key={name + "-" + value}>
                                 <input type="radio" id={value} className={classes} name={name} value={value} />
-                                <label for={value}>
+                                <label htmlFor={value}>
                                     {renderText(value)}
                                 </label>
                             </div>
