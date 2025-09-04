@@ -27,12 +27,12 @@ export const Home = () => {
                 </div>
             </div>
             <div className='flex flex-col w-full gap-4 py-6'>
-                <Button type={"primary"} size={"md"} onClickHandler={() => handleClick("/help-request")}>
+                <Button variant={"primary"} size={"md"} onClickHandler={() => handleClick("/help-request")}>
                     <Text type="body-md" weight="bold" color="white">
                         {t("pages.landingPage.buttons.start")}
                     </Text>
                 </Button>
-                <Button type={"secondary"} size={"md"} onClickHandler={() => handleClick("/help")}>
+                <Button variant={"secondary"} size={"md"} onClickHandler={() => handleClick("/help")}>
                     <Text type="body-md" weight="regular" color="white">
                         {t("pages.landingPage.buttons.help")}
                     </Text>
