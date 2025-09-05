@@ -9,7 +9,7 @@ import { Footer } from './components/Footer/Footer';
 
 function App() {
   return (
-    <div className='w-full h-full'>
+    <div className='w-full h-full flex flex-col justify-between'>
       <Header />
       <Routes>
         <Route path='/' element={<Home />} />
