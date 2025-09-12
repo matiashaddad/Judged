@@ -8,11 +8,12 @@ import usCities from "../data/cities/us-cities.json"
 import { RequestModal } from "../components/RequestModal/RequestModal"
 import { useState } from "react"
 
+// TODO: use translations
 export const HelpRequest = () => {
     const { t } = useTranslation()
     const [isSubmitting, setIsSubmitting] = useState(false)
     const [city, setCity] = useState("")
-    const [isAdult, setIsAdult] = useState(false)
+    const [isAdult, setIsAdult] = useState("Yes")
 
     const autocompleteCities = (input) => {
         if (input == '') {
@@ -39,37 +40,41 @@ export const HelpRequest = () => {
                         {t("pages.helpRequestPage.description")}
                     </Text>
                 </div>
-                <div className='flex flex-col w-full gap-4 py-6'>
-                    <form
-                        autoComplete="off"
-                        onSubmit={(e) => {
-                            e.preventDefault()
-                            setIsSubmitting(true)
-                        }}>
-                        <Input
-                            type={"text"}
-                            size={"md"}
-                            label={t("pages.helpRequestPage.inputs.location.title")}
-                            text={t("pages.helpRequestPage.inputs.location.placeholder")}
-                            onKeyupHandler={autocompleteCities}
-                            data={usCities}
-                            onBlurHandler={(e) => {
-                                setCity(e.target.value)
-                            }}
-                        />
-                        <Input
-                            type={"radio"}
-                            size={"md"}
-                            label={t("pages.helpRequestPage.inputs.age.title")}
-                            data={["Yes", "No", "Maybe"]} //TODO: replace with translations
-                        />
-                        <Button variant={"primary"} size={"md"} type="submit">
+                <form
+                    className='flex flex-col w-full gap-4 py-6'
+                    autoComplete="off"
+                    onSubmit={(e) => {
+                        e.preventDefault()
+                        setIsSubmitting(true)
+                    }}>
+                    <Input
+                        type={"text"}
+                        size={"md"}
+                        label={t("pages.helpRequestPage.inputs.location.title")}
+                        text={t("pages.helpRequestPage.inputs.location.placeholder")}
+                        onKeyupHandler={autocompleteCities}
+                        data={usCities}
+                        onBlurHandler={(e) => {
+                            setCity(e.target.value)
+                        }}
+                    />
+                    <Input
+                        type={"radio"}
+                        size={"md"}
+                        label={t("pages.helpRequestPage.inputs.age.title")}
+                        data={["Yes", "No", "Maybe"]} //TODO: replace with translations
+                        onBlurHandler={(e) => {
+                            setIsAdult(e.target.value)
+                        }}
+                    />
+                    <div className="mt-16">
+                        <Button variant={"primary"} size={"lg"} type="submit" disabled={!city.length || !isAdult.length}>
                             <Text type="body-md" weight="bold" color="white">
                                 {t("pages.helpRequestPage.buttons.submit")}
                             </Text>
                         </Button>
-                    </form>
-                </div>
+                    </div>
+                </form>
             </div >
             <RequestModal city={city} isAdult={isAdult} isActive={isSubmitting} setIsActive={setIsSubmitting} />
         </>
