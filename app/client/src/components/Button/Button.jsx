@@ -1,12 +1,12 @@
-export const Button = ({ variant = ["primary", "secondary"], size = ["sm", "md", "lg"], type, onClickHandler, children }) => {
+export const Button = ({ variant = ["primary", "secondary"], size = ["sm", "md", "lg"], type, onClickHandler, disabled, children }) => {
 
     const setColor = () => {
         switch (variant) {
             case "primary":
-                return "bg-midnight-purple hover:bg-midnight-purple/85 hover:border-midnight-purple"
+                return "bg-midnight-purple hover:bg-midnight-purple/85 hover:border-midnight-purple disabled:bg-midnight-purple/50"
             case "h2":
             default:
-                return "bg-ash-purple hover:bg-ash-purple/85 hover:border-ash-purple"
+                return "bg-ash-purple hover:bg-ash-purple/85 hover:border-ash-purple disabled:bg-ash-purple/50"
         }
     }
 
@@ -22,9 +22,9 @@ export const Button = ({ variant = ["primary", "secondary"], size = ["sm", "md",
         }
     }
 
-    const classes = `w-full transition-all duration-200 ease border-3 border-transparent rounded-full hover:cursor-pointer ${setColor()} ${setPadding()}`
+    const classes = `w-full transition-all duration-200 ease border-3 border-transparent rounded-full hover:cursor-pointer disabled:hover:cursor-default  disabled:border-transparent ${setColor()} ${setPadding()}`
     return (
-        <button className={classes} onClick={onClickHandler} type={type}>
+        <button className={classes} onClick={onClickHandler} type={type} disabled={disabled}>
             {children}
         </button>
     )
