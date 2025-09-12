@@ -13,7 +13,7 @@ export const Navigation = ({ isActive, setIsActive }) => {
         setIsActive(false)
     }
     return (
-        <Overlay isActive={isActive} setIsActive={setIsActive}>
+        <Overlay isActive={isActive} setIsActive={setIsActive} type={"slide"}>
             <nav className="absolute p-6 overflow-hidden w-full z-50 bg-white transition-all ease duration-500">
                 <menu className="flex flex-col h-full w-full items-center">
                     <li>
