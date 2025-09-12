@@ -2,6 +2,7 @@ export const Text = ({
     type = ["body-md", "body-sm", "body-xs"],
     weight = ["regular", "semi-bold", "bold"],
     color = ["black", "dark", "regular", "white"],
+    hover,
     children
 }) => {
     const setSize = () => {
@@ -33,16 +34,16 @@ export const Text = ({
             case "white":
                 return "text-white"
             case "regular":
-                return "text-gray-purple"
+                return `text-gray-purple ${hover && "hover:text-white group-hover:text-white"}`
             case "dark":
-                return "text-twilight-purple"
+                return `text-twilight-purple ${hover && "hover:text-white group-hover:text-white"}`
             case "black":
             default:
-                return "text-midnight-purple"
+                return `text-midnight-purple ${hover && "hover:text-white group-hover:text-white"}`
         }
     }
 
-    const classes = `w-full ${setSize()} ${setColor()} ${setWeight()}`
+    const classes = `transition-all duration-100 w-full ${setSize()} ${setColor()} ${setWeight()}`
 
     return (
         <p className={classes}>{children}</p>
