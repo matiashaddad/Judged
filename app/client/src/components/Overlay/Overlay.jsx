@@ -15,11 +15,11 @@ export const Overlay = ({ isActive, setIsActive, type = ["fade", "slide"], child
     }, [isActive])
     return (
         isActive && (
-            <div className={classNames("absolute top-0 overflow-hidden w-full z-40 bg-modal-overlay/75 transition-all ease duration-500", {
-                "max-h-[100vh] h-[100vh]": show && type === "slide", // using max-h values to enable transitions
-                "max-h-0 h-0": !show && type === "slide",
-                "h-[100vh] opacity-100": show && type === "fade",
-                "h-[100vh] opacity-0": !show && type === "fade"
+            <div className={classNames("absolute overflow-hidden w-full z-40 bg-modal-overlay/75 transition-all ease duration-500", {
+                "top-16 max-h-[100vh] h-[100vh]": show && type === "slide", // using max-h values to enable transitions
+                "top-16 max-h-0 h-0": !show && type === "slide",
+                "top-0 h-[100vh] opacity-100": show && type === "fade",
+                "top-0 h-[100vh] opacity-0": !show && type === "fade"
             })}
                 onClick={
                     () => {
