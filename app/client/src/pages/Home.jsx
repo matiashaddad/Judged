@@ -18,26 +18,26 @@ export const Home = () => {
                 <Headings heading={"h2"} title={t("pages.landingPage.title")} />
                 <Headings heading={"h3"} title={t("pages.landingPage.subtitle")} />
                 <div className='flex flex-col gap-0'>
-                    <Text type="body-sm" weight="regular" color="regular">
+                    <Text type="body-xs" weight="regular" color="regular">
                         {t("pages.landingPage.description")}
                     </Text>
-                    <Text type="body-sm" weight="bold" color="regular">
+                    <Text type="body-xs" weight="bold" color="regular">
                         {t("pages.landingPage.descriptionBold")}
                     </Text>
                 </div>
             </div>
             <div className='flex flex-col w-full gap-4 py-6'>
-                <Button type={"primary"} size={"md"} onClickHandler={() => handleClick("/help-request")}>
+                <Button variant={"primary"} size={"md"} onClickHandler={() => handleClick("/help-request")}>
                     <Text type="body-md" weight="bold" color="white">
                         {t("pages.landingPage.buttons.start")}
                     </Text>
                 </Button>
-                <Button type={"secondary"} size={"md"} onClickHandler={() => handleClick("/help")}>
+                <Button variant={"secondary"} size={"md"} onClickHandler={() => handleClick("/help")}>
                     <Text type="body-md" weight="regular" color="white">
                         {t("pages.landingPage.buttons.help")}
                     </Text>
                 </Button>
-                <Text type="body-sm" weight="regular" color="regular">
+                <Text type="body-xs" weight="regular" color="regular">
                     <Trans components={[<br />]}>
                         pages.landingPage.disclaimer
                     </Trans>
