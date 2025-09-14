@@ -1,10 +1,11 @@
 import { useTranslation } from "react-i18next"
 import { useEffect, useState } from "react"
-import { useLocation, useNavigate, useParams, useSearchParams } from "react-router-dom"
+import { useParams, useSearchParams } from "react-router-dom"
 
 import { Headings } from "../components/Headings/Headings"
 import { Text } from "../components/Text/Text"
 import { ActionCard } from "../components/ActionCard/ActionCard"
+import { StepCard } from "../components/StepCard/StepCard"
 import { setCity, setLegalStatus } from "../utilities/procedureUtilities"
 
 import mockQueries from "../data/mocks/mockQueries.json"
@@ -14,15 +15,10 @@ export const StepsOverview = () => {
 	const params = useParams()
 	const searchParams = useSearchParams()
 	const [data, setData] = useState({})
-	const navigate = useNavigate()
-	const location = useLocation();
+	const [activeStep, setActiveStep] = useState(null)
 
 	const ageParam = searchParams[0].get("isAdult")
 	const cityParam = searchParams[0].get("city")
-
-	const handleClick = (target) => {
-		navigate(target, { state: { from: location } })
-	}
 
 	useEffect(() => {
 		const categoryData = mockQueries.find((entry) => entry.type.endsWith(params.category))
@@ -53,13 +49,20 @@ export const StepsOverview = () => {
 				}
 			</div>
 			<div className='flex flex-col w-full gap-12 py-6'>
-				{data && data.steps?.map((step) =>
+				{!activeStep && data && data.steps?.map((step) =>
 					<ActionCard
 						style={"h5"}
 						title={step?.title}
-						onClickHandler={() => handleClick(step)}
+						onClickHandler={() => setActiveStep(step)}
 					/>
 				)}
+				{activeStep &&
+					<StepCard
+						title={activeStep?.title}
+						description={activeStep?.answer}
+						onClickHandler={() => setActiveStep(null)}
+					/>
+				}
 			</div>
 		</div>
 	)
