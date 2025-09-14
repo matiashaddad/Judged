@@ -48,19 +48,25 @@ export const ProcedureDetail = () => {
 					</Text>
 				}
 			</div>
-			<div className='flex flex-col w-full gap-12 py-6'>
+			<span className="px-6 flex justify-start">
+				<Headings heading={"h5"} title={t("pages.procedurePage.topics.title")} />
+			</span>
+			<div className='relative flex flex-col w-full gap-12 py-6 overflow-hidden'>
+				<div className="absolute left-[50%] -translate-x-[50%] top-10 bottom-10 w-2 bg-[repeating-linear-gradient(to_bottom,theme(colors.pale-purple)_0_12px,transparent_12px_20px)] z-0 pointer-events-none" />
 				{data && data.topics?.map((topic, index) => {
 					const topicTypeArray = topic.type?.split(".")
 					const iTopicType = topicTypeArray.length - 2
 					const topicTypeParam = topicTypeArray[iTopicType]
 					return (
-						<ActionCard
-							style={"h2"}
-							step={"0" + (index + 1)}
-							title={t(topic?.type)}
-							description={t(topic?.description)}
-							onClickHandler={() => handleClick(`/procedures/${params.category}/${topicTypeParam}?city=${cityParam}&isAdult=${ageParam}`)}
-						/>
+						<div key={topic?.title?.replace(" ", "-")} className="relative">
+							<ActionCard
+								style={"h2"}
+								step={"0" + (index + 1)}
+								title={t(topic?.type)}
+								description={t(topic?.description)}
+								onClickHandler={() => handleClick(`/procedures/${params.category}/${topicTypeParam}?city=${cityParam}&isAdult=${ageParam}`)}
+							/>
+						</div>
 					)
 				}
 				)}
