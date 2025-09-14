@@ -4,7 +4,7 @@ import { Button } from "../components/Button/Button"
 import { Text } from "../components/Text/Text"
 import { Headings } from "../components/Headings/Headings"
 import { Input } from "../components/Input/Input"
-import usCities from "../data/cities/us-cities.json"
+import floridaCities from "../data/cities/florida-cities.json"
 import { RequestModal } from "../components/RequestModal/RequestModal"
 import { useState } from "react"
 
@@ -20,7 +20,7 @@ export const HelpRequest = () => {
             return;
         }
         let reg = new RegExp("^" + input.toLowerCase() + ".+")
-        const value = usCities.filter((term) => {
+        const value = floridaCities.filter((term) => {
             if (term.toLowerCase().match(reg)) {
                 return term.toLowerCase().split(input.toLowerCase())[1]
             }
@@ -53,7 +53,7 @@ export const HelpRequest = () => {
                         label={t("pages.helpRequestPage.inputs.location.title")}
                         text={t("pages.helpRequestPage.inputs.location.placeholder")}
                         onKeyupHandler={autocompleteCities}
-                        data={usCities}
+                        data={floridaCities}
                         onBlurHandler={(e) => {
                             setCity(e.target.value)
                         }}
