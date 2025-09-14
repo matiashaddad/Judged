@@ -1,4 +1,4 @@
-export const Headings = ({ heading = ["h1", "h2", "h3", "h4", "special"], title }) => {
+export const Headings = ({ heading = ["h1", "h2", "h3", "h4", "h5", "special", "title"], title }) => {
     switch (heading) {
         case "h1":
             return <h1 className="font-[DMSans-bold] text-[50px] lg:text-[56px] text-pale-purple">{title}</h1>
