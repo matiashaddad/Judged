@@ -1,0 +1,105 @@
+{
+	"type": "pages.procedurePage.procedures.arrestAndBail",
+	"topics": [
+		{
+			"type": "pages.procedurePage.topics.start.title",
+			"steps": [
+				{
+					"title": "What are our rights?",
+					"answer": "You and your family member have important constitutional rights that protect you throughout this difficult time. For detailed information about your specific rights, please visit our Rights Page where you can learn about Arrest Rights, Jail Rights, and other protections available to you.\n\nUnderstanding your rights helps you navigate this process with confidence and ensures proper treatment by law enforcement and court officials."
+				},
+                {
+                    "title": "How do I find out where my family member is?",
+                    "answer": "Finding your family member's location is one of the first steps you can take. For specific help with locating them, please visit our Contact Directory and go to the \"Local Jail\" section for inmate search tools and facility contact information.\n\nThis will connect you with the right resources to get current, accurate information about where your family member is being held."
+                },
+                {
+                    "title": "How do I contact my family member in jail?",
+                    "answer": "You can contact your family member while they're in jail, though there are specific procedures to follow. Please visit our Contact Directory and check the \"Local Jail\" section for visiting hours, phone call procedures, and communication guidelines.\n\nEach jail facility has different rules, so getting the correct information for your specific situation is important for successful contact."
+                },
+                {
+                    "title": "Do I need a lawyer?",
+                    "answer": "Having a lawyer is highly recommended during any legal process. A lawyer protects your family member's rights and helps navigate the complex legal system effectively.\n\nEven if finances are tight, options exist for legal help. Public defenders and legal aid organizations provide representation when private attorneys aren't affordable."
+                }
+			]
+		},
+        {
+            "type": "pages.procedurePage.topics.nextSteps.title",
+            "steps": [
+                {
+                    "title": "What is my family member charged with?",
+                    "answer": "You can find out about the specific charges against your family member. Please visit our Contact Directory and go to the \"Local Court\" section to access case information and court records that will show the charges filed.\n\nUnderstanding the charges helps you prepare for what comes next and allows you to have informed conversations with lawyers about the case."
+                },
+                {
+                    "title": "How do I find out if a public defender can be assigned?",
+                    "answer": "Public defenders are available for those who cannot afford private attorneys. Please visit our Contact Directory and go to the \"Public Defender\" section to learn how to request legal representation for your case.\n\nThe court will determine eligibility based on income and other factors, usually during the first court appearance or arraignment."
+                },
+                {
+                    "title": "How does bail work?",
+                    "answer": "Bail is money paid to the court to allow your family member to be released from jail while waiting for trial. For detailed information about how bail works and what to expect, please visit our Rights Page and review the \"Bail Rights\" section.\n\nThis will help you understand the bail process, what factors courts consider, and what questions to ask during bail hearings."
+                },
+                {
+                    "title": "What's the timeline before our trial?",
+                    "answer": "Court timelines can vary depending on the charges and court schedules. For specific information about your case timeline, please visit our Contact Directory and go to the \"Local Court\" section to get case information and court dates.\n\nCourt staff can provide updates on scheduling and help you understand what to expect in terms of timing for your family member's case."
+                },
+                {
+                    "title": "What happens after someone is arrested?",
+                    "answer": "After arrest, there are several important steps in the legal process. For comprehensive information about what happens next, please visit our Rights Page and review the 'Arrest Rights' section to understand the process and your family member's protections.\n\nThis information will help you understand what to expect and how to best support your family member through each stage of the process."
+                }
+            ]
+        },
+        {
+            "type": "pages.procedurePage.topics.goodToKnow.title",
+            "steps": [
+                {
+                    "title": "How do we find a lawyer if we have limited financial means?",
+                    "answer": "There are options for affordable legal help even when money is tight. Please visit our Contact Directory and check the \"Legal Aid\" section for information about free or low-cost legal assistance in your area.\n\nLegal aid organizations understand the financial challenges families face during legal proceedings and can connect you with qualified attorneys who work within your budget."
+                },
+                {
+                    "title": "What are the possible outcomes for these charges?",
+                    "answer": "The possible outcomes depend on the specific charges and circumstances of the case. Common outcomes include dismissal, plea agreements, probation, fines, or incarceration in various combinations.\n\nA lawyer can explain the specific possibilities for your family member's situation and help you understand the likely scenarios based on the charges and any prior criminal history."
+                },
+                {
+                    "title": "What do we do if my family member does not fluently speak English?",
+                    "answer": "Language barriers should not prevent fair treatment in the legal system. Please visit our Contact Directory and go to the \"Local Court\" section for information about interpreter services and language assistance available during legal proceedings.\n\nCourts are required to provide interpreters for non-English speakers at no cost to you, ensuring your family member can fully understand and participate in their case."
+                },
+                {
+                    "title": "How do I get updates about our case?",
+                    "answer": "You can stay informed about your family member's case through several channels. Please visit our Contact Directory and go to the \"Local Court\" section for information about accessing case updates and court records.\n\nRegular communication with your family member's lawyer is also essential for staying informed about case developments, court dates, and any important decisions that need to be made."
+                }
+            ]
+        },
+        {
+            "type": "pages.procedurePage.topics.faq.title",
+            "steps": [
+                {
+                    "title": "Can I contact the jail where my family member is held?",
+                    "answer": "Yes, you absolutely can contact the jail directly to get information about your family member. Please visit our Contact Directory and go to the \"Local Jail\" section for phone numbers and contact information for the facility where they're being held.\n\nJail staff can provide updates on your family member's status, explain visiting procedures, and answer questions about their care and treatment."
+                },
+                {
+                    "title": "What happens after someone is released on bail?",
+                    "answer": "After bail release, your family member must follow specific court conditions while waiting for trial. They'll receive instructions about court dates, travel restrictions, and other requirements they must follow.\n\nIt's important to understand and follow all bail conditions carefully. Violating these conditions could result in arrest and loss of bail money, so stay in contact with their lawyer."
+                },
+                {
+                    "title": "Are there local organizations near me that can help?",
+                    "answer": "Yes, there are organizations in your community that can provide support during this difficult time. Please visit our Contact Directory and go to the \"Local Services\" section to find local resources and programs for additional assistance.\n\nThese organizations understand what families go through and can provide practical help, emotional support, and guidance through the legal process."
+                },
+                {
+                    "title": "Can I come back to this page to get more information?",
+                    "answer": "Absolutely! This information will always be available to you. You can bookmark this page and return anytime you need to review information or have new questions.\n\nWe understand this is a lot to process, and you may need to reference this information multiple times as your situation develops. Take your time and use these resources as needed."
+                },
+                {
+                    "title": "How can I share this page with a family member?",
+                    "answer": "You can share this page by copying the web address and sending it via text, email, or writing it down for family members who need this information.\n\nHaving multiple family members informed helps everyone stay on the same page and provides better support for your loved one going through the legal process."
+                },
+                {
+                    "title": "How do I know that your website is accurate and up-to-date?",
+                    "answer": "This website is regularly updated with current legal information and reviewed by legal professionals to ensure accuracy. However, laws can vary by location and change over time.\n\nAlways verify specific details with local court staff, lawyers, or legal aid organizations for the most current information that applies to your exact situation and location."
+                },
+                {
+                    "title": "What other languages is your site offered in?",
+                    "answer": "We work to provide information in multiple languages to serve diverse communities. Check the language options on our website or ask local legal aid organizations about translated materials.\n\nIf you need information in a language not currently available, legal aid organizations and court interpreters can help provide translated resources and assistance in your preferred language."
+                }
+            ]
+        }
+	]
+}
