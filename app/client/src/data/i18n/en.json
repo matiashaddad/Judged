@@ -54,13 +54,22 @@
 				"unknown": "Person"
             },
             "procedures": {
-				"arrestAndBail": "Arrest & Bail",
-				"firstCourtAppearance": "First Court Appearance",
-				"prepareForTrial": "Prepare for Trial"
+				"description": "Find the crucial information on {{procedure}} and share information to help your loved one step by step:",
+				"arrestAndBail": {
+					"title": "Arrest & Bail",
+					"stepNumber": "01"
+            	},
+				"firstCourtAppearance":  {
+					"title": "First Court Appearance",
+					"stepNumber": "02"
+            	},
+				"prepareForTrial":  {
+					"title": "Prepare for Trial",
+					"stepNumber": "03"
+            	}
             },
             "topics": {
             	"title": "Topics",
-				"description": "Find the crucial information on {{procedure}} and share information to help your loved one step by step:",
 				"search": "Type one key word or your question here",
 				"start": {
 					"title": "Start With This",

@@ -11,7 +11,7 @@ export const ActionCard = ({ style = ["h1", "h2", "h3", "h5"], step, title, desc
 			case "h1":
 				return <Headings heading={style} title={step} />
 			case "h2":
-				return <span className="flex gap-4"><Headings heading={style} title={step} /> <Headings heading={"h3"} title={t(title)} /></span>
+				return <span className="justify-center flex gap-4 items-center"><Headings heading={style} title={step} /> <Headings heading={"h3"} title={t(title)} /></span>
 			case "h3":
 				return <Headings heading={style} title={t(title)} />
 			case "h5":
@@ -33,7 +33,7 @@ export const ActionCard = ({ style = ["h1", "h2", "h3", "h5"], step, title, desc
 	<button 
 		className={classNames("hover:cursor-pointer flex flex-col bg-white border border-gray-600 shadow-lg/25 rounded-3xl", {
 		"p-9": style === "h1",
-		"p-4": style !== "h1",
+		"p-6": style !== "h1",
 		})}
 		onClick={onClickHandler}
 	>

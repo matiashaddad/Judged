@@ -6,6 +6,7 @@ import { ProcedureOverview } from './pages/ProcedureOverview';
 import { ProcedureDetail } from './pages/ProcedureDetail';
 import { Header } from './components/Header/Header';
 import { Footer } from './components/Footer/Footer';
+import { StepsOverview } from './pages/StepsOverview';
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
           <Route path='/procedures' >
             <Route index element={<ProcedureOverview />} />
             <Route path=':category' element={<ProcedureDetail />} />
+            <Route path=':category/:topic' element={<StepsOverview />} />
           </Route>
         </Routes>
       </div>
