@@ -43,9 +43,11 @@ export const ActionCard = ({ style = ["h1", "h2", "h3", "h5"], step, title, desc
 
 	return (
 		<button
-			className={classNames("w-full hover:cursor-pointer flex flex-col bg-white border border-gray-600 shadow-lg/25 rounded-3xl", {
+			className={classNames("w-full hover:cursor-pointer transition-colors duration-500 flex flex-col bg-white border border-gray-600 shadow-lg/25 rounded-3xl", {
 				"p-9": style === "h1",
 				"p-6": style !== "h1",
+				"hover:border-black": style === "h5",
+				"hover:bg-light-purple": style !== "h5",
 			})}
 			onClick={onClickHandler}
 		>
