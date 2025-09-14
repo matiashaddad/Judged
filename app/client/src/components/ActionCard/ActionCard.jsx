@@ -15,7 +15,19 @@ export const ActionCard = ({ style = ["h1", "h2", "h3", "h5"], step, title, desc
 			case "h3":
 				return <Headings heading={style} title={t(title)} />
 			case "h5":
-				return <Headings heading={style} title={t(title)} />
+				return (
+					<span className="flex justify-between">
+						<Headings heading={style} title={t(title)} />
+						<svg
+							className="w-6 h-6"
+							fill="none"
+							stroke="currentColor"
+							viewBox="0 0 24 24"
+						>
+							<path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+						</svg>
+					</span>
+				)
 		}
 	}
 
@@ -29,16 +41,16 @@ export const ActionCard = ({ style = ["h1", "h2", "h3", "h5"], step, title, desc
 		}
 	}
 
-    return (
-	<button 
-		className={classNames("hover:cursor-pointer flex flex-col bg-white border border-gray-600 shadow-lg/25 rounded-3xl", {
-		"p-9": style === "h1",
-		"p-6": style !== "h1",
-		})}
-		onClick={onClickHandler}
-	>
-		{renderTitle()}
-		{renderDescription()}
-	</button>
+	return (
+		<button
+			className={classNames("hover:cursor-pointer flex flex-col bg-white border border-gray-600 shadow-lg/25 rounded-3xl", {
+				"p-9": style === "h1",
+				"p-6": style !== "h1",
+			})}
+			onClick={onClickHandler}
+		>
+			{renderTitle()}
+			{renderDescription()}
+		</button>
 	)
 }
