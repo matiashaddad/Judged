@@ -1,18 +1,31 @@
 import { useTranslation } from "react-i18next"
-import classNames from 'classnames';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { Headings } from "../Headings/Headings";
 import { Overlay } from "../Overlay/Overlay";
 import { Text } from "../Text/Text";
 import { Button } from "../Button/Button";
+import { useEffect, useState } from "react";
 
 export const RequestModal = ({ city, isAdult, isActive, setIsActive }) => {
     const { t } = useTranslation()
     const navigate = useNavigate()
     const location = useLocation();
+	const [ageParam, setAgeParam] = useState()
+	const [cityParam, setCityParam] = useState()
+
+	useEffect(() => {
+		const translationArray = isAdult.split(".")
+		const iFinalEntry = translationArray.length - 1
+		setAgeParam(translationArray[iFinalEntry])
+	}, [isAdult])
+
+	useEffect(() => {
+		const cityString = city.toLowerCase().replace(" ", "-")
+		setCityParam(cityString)
+	}, [city])
 
     const handleSubmit = () => {
-        navigate(`/procedures?city=${city}&isAdult=${isAdult}`, { state: { from: location } })
+        navigate(`/procedures?city=${cityParam}&isAdult=${ageParam}`, { state: { from: location } })
         setIsActive(false)
     }
     return (
@@ -31,7 +44,7 @@ export const RequestModal = ({ city, isAdult, isActive, setIsActive }) => {
                         </li>
                         <li>
                             <Text type="body-md" weight="regular" color="black">
-                                {t("pages.helpRequestPage.popup.age", { isAdult: isAdult })}
+                                {t("pages.helpRequestPage.popup.age", { isAdult: t(isAdult) })}
                             </Text>
                         </li>
                     </ul>
