@@ -1,9 +1,12 @@
 
 import { useState } from "react"
-import { Text } from "../Text/Text"
+import { useTranslation } from "react-i18next"
 import classNames from "classnames"
 
+import { Text } from "../Text/Text"
+
 export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"], label, text, data, onClickHandler, onBlurHandler, onKeyupHandler }) => {
+	const { t } = useTranslation()
     const [autoComplete, setAutoComplete] = useState([])
     const name = String(label).replaceAll(" ", "-") + "-" + String(type)
     const [open, setOpen] = useState(false)
@@ -24,14 +27,14 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
             case "sm":
                 return (
                     <Text type="body-xs" weight="regular" color="regular" hover>
-                        {str}
+                        {t(str)}
                     </Text>
                 )
             case "md":
             default:
                 return (
                     <Text type="body-md" weight="regular" color="black" hover>
-                        {str}
+                        {t(str)}
                     </Text>
                 )
         }
@@ -51,6 +54,7 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
                     onClick={() => {
                         setOpen(!open);
                         setSelectedLabel(value)
+						onClickHandler(value)
                     }}
                     className="hidden"
                 />
@@ -114,7 +118,7 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
                                         className="transition-colors duration-300 w-full px-4 py-2 text-left hover:bg-twilight-purple hover:cursor-pointer group"
                                     >
                                         <Text type="body-md" weight="regular" color="black" hover>
-                                            {entry}
+                                            {t(entry)}
                                         </Text>
                                     </button>
                                 )
@@ -135,7 +139,7 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
                         })}
                         onClick={() => setOpen(!open)}
                     >
-                        <span>{selectedLabel}</span>
+                        <span>{t(selectedLabel)}</span>
                         <svg
                             className={`w-4 h-4 transition-transform duration-200 ${open ? "-scale-y-100" : "scale-y-100"}`}
                             fill="none"

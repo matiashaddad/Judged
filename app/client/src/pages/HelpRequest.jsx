@@ -4,11 +4,16 @@ import { Button } from "../components/Button/Button"
 import { Text } from "../components/Text/Text"
 import { Headings } from "../components/Headings/Headings"
 import { Input } from "../components/Input/Input"
-import usCities from "../data/cities/us-cities.json"
+import floridaCities from "../data/cities/florida-cities.json"
 import { RequestModal } from "../components/RequestModal/RequestModal"
 import { useState } from "react"
 
-// TODO: use translations
+const AGE_OPTIONS = [
+	"pages.helpRequestPage.inputs.age.yes",
+	"pages.helpRequestPage.inputs.age.no",
+	"pages.helpRequestPage.inputs.age.maybe"
+]
+
 export const HelpRequest = () => {
     const { t } = useTranslation()
     const [isSubmitting, setIsSubmitting] = useState(false)
@@ -20,7 +25,7 @@ export const HelpRequest = () => {
             return;
         }
         let reg = new RegExp("^" + input.toLowerCase() + ".+")
-        const value = usCities.filter((term) => {
+        const value = floridaCities.filter((term) => {
             if (term.toLowerCase().match(reg)) {
                 return term.toLowerCase().split(input.toLowerCase())[1]
             }
@@ -53,7 +58,7 @@ export const HelpRequest = () => {
                         label={t("pages.helpRequestPage.inputs.location.title")}
                         text={t("pages.helpRequestPage.inputs.location.placeholder")}
                         onKeyupHandler={autocompleteCities}
-                        data={usCities}
+                        data={floridaCities}
                         onBlurHandler={(e) => {
                             setCity(e.target.value)
                         }}
@@ -62,9 +67,9 @@ export const HelpRequest = () => {
                         type={"radio"}
                         size={"md"}
                         label={t("pages.helpRequestPage.inputs.age.title")}
-                        data={["Yes", "No", "Maybe"]} //TODO: replace with translations
-                        onBlurHandler={(e) => {
-                            setIsAdult(e.target.value)
+                        data={AGE_OPTIONS} 
+                        onClickHandler={(value) => {
+                            setIsAdult(value)
                         }}
                     />
                     <div className="mt-16">

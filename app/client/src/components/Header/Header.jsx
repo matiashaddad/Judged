@@ -16,9 +16,9 @@ export const Header = () => {
     const [hasHistory, setHasHistory] = useState(false)
 
     useEffect(() => {
-        if (location.state?.from?.pathname) setHasHistory(true)
+        if (location.state?.from?.pathname && location.pathname !== "/") setHasHistory(true)
         else setHasHistory(false)
-    }, [location.state])
+    }, [location.state, location.pathname])
 
     return (
         <header className="sticky top-0 bg-off-white">
