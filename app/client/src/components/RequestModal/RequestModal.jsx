@@ -20,7 +20,7 @@ export const RequestModal = ({ city, isAdult, isActive, setIsActive }) => {
 	}, [isAdult])
 
 	useEffect(() => {
-		const cityString = city.toLowerCase().replace(" ", "-")
+		const cityString = city.toLowerCase().replace(" ", "_")
 		setCityParam(cityString)
 	}, [city])
 
