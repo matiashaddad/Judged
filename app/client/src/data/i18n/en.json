@@ -42,6 +42,42 @@
                     "edit": "Edit"
                 }
             }
+        },
+        "procedurePage": {
+            "title": "Legal Procedure Overview",
+            "description": "This overview supports you to help your loved one:",
+            "instructions": "Click a step box to understand the crucial information throughout legal process.",
+            "procedures": {
+				"arrestAndBail": "Arrest & Bail",
+				"firstCourtAppearance": "First Court Appearance",
+				"prepareForTrial": "Prepare for Trial"
+            },
+            "topics": {
+            	"title": "Topics",
+				"description": "Find the crucial information on {{procedure}} and share information to help your loved one step by step:",
+				"search": "Type one key word or your question here",
+				"start": {
+					"title": "Start With This",
+					"description": "The most important steps to take right away to help your family member."
+            	},
+				"nextSteps":  {
+					"title": "Do This Next",
+					"description": "Important actions or information to follow soon after the first steps"
+            	},
+				"goodToKnow":  {
+					"title": "Good To Know",
+					"description": "Background details that can make things easier, but aren't urgent."
+            	},
+				"faq":  {
+					"title": "Frequently Asked",
+					"description": "Answers to questions many people have in this situation."
+            	}
+            },
+            "extraPages": {
+                "contactDirectory": "Your Contact Directory",
+                "rights": "Your Rights",
+                "lawyerSearch": "Finding a Lawyer"
+            }
         }
     },
     "components": {
