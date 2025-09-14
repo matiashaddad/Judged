@@ -46,7 +46,13 @@
         "procedurePage": {
             "title": "Legal Procedure Overview",
             "description": "This overview supports you to help your loved one:",
+            "summary": "{{legalStatus}} arrested in {{city}}, {{state}}",
             "instructions": "Click a step box to understand the crucial information throughout legal process.",
+            "legalStatus": {
+				"adult": "Adult",
+				"minor": "Minor",
+				"unknown": "Person"
+            },
             "procedures": {
 				"arrestAndBail": "Arrest & Bail",
 				"firstCourtAppearance": "First Court Appearance",
