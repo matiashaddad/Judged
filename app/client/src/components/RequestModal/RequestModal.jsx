@@ -31,19 +31,19 @@ export const RequestModal = ({ city, isAdult, isActive, setIsActive }) => {
     return (
         <Overlay isActive={isActive} setIsActive={setIsActive} type={"fade"}>
             {isActive &&
-                <dialog className="transition-all duration-300 flex flex-col gap-4 fixed top-[50%] left-[50%] -translate-[50%] bg-white p-6 rounded-2xl border-4 border-midnight-purple">
+                <dialog className="min-w-[300px] transition-all duration-300 flex flex-col gap-4 fixed top-[50%] left-[50%] -translate-[50%] bg-white p-6 rounded-2xl border-4 border-midnight-purple text-center">
                     <Headings heading={"h4"} title={t("pages.helpRequestPage.popup.title")} />
                     <Text type="body-md" weight="regular" color="black">
                         {t("pages.helpRequestPage.popup.description")}
                     </Text>
                     <ul className="flex flex-col gap-0">
                         <li>
-                            <Text type="body-md" weight="regular" color="black">
+                            <Text type="body-md" weight="bold" color="black">
                                 {t("pages.helpRequestPage.popup.location", { location: city })}
                             </Text>
                         </li>
                         <li>
-                            <Text type="body-md" weight="regular" color="black">
+                            <Text type="body-md" weight="bold" color="black">
                                 {t("pages.helpRequestPage.popup.age", { isAdult: t(isAdult) })}
                             </Text>
                         </li>

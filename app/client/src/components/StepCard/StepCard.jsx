@@ -21,7 +21,7 @@ export const StepCard = ({ title, description, onClickHandler }) => {
 				</svg>
 			</button>
 			<Headings heading="h4" title={t(title)} />
-			<span className="text-start">
+			<span className="text-start whitespace-pre-line">
 				<Text type={"body-sm"} weight={"regular"} color={"regular"}>{t(description)}</Text>
 			</span>
 		</div>
