@@ -22,7 +22,9 @@ Our solution provides a streamlined, user-friendly interface that guides users t
 - Rashmi Carol Dsouza (Mentor: DS)
 - Etoniru "Elroy" Chibueze (Mentor: UX)
 
-**Impact Statement:** The departure of half our team members, including frontend developers and deep learning specialists, significantly affected our planned AI-powered features and required us to focus on core functionality and future scalable architecture. However, the remaining team adapted by prioritizing essential user experience elements and backend infrastructure, ensuring we could deliver a functional prototype that meets primary user needs.
+**Impact Statement:**
+
+The departure of half our team members, including frontend developers and deep learning specialists, significantly affected our planned AI-powered features and required us to focus on core functionality and future scalable architecture. However, the remaining team adapted by prioritizing essential user experience elements and backend infrastructure, ensuring we could deliver a functional prototype that meets primary user needs.
 
 ## Problem Definition & Research
 
@@ -38,7 +40,7 @@ The platform addresses these pain points by consolidating essential legal inform
 
 Our MVP focuses on a query-based system where users answer relevant questions about their legal situation and receive customized information and contacts. The architecture integrates three main components:
 
-1. **User Input System:** Guided questionnaire to understand user's circumstances, specifically the county of arrest and whether the arrested individual is an adult or minor.
+1. **User Input System:** Guided questionnaire to understand user's circumstances, specifically the county of arrest and whether the arrested individual is an adult or minor
 2. **Information Retrieval:** Backend database with organized legal queries and location-specific responses
 3. **Contact Directory (Prototype Only):** Comprehensive database of legal contacts including jails, courts, public defenders, and legal aid organizations
 
@@ -58,9 +60,11 @@ Our user research focused on individuals facing immediate legal challenges, part
 
 **Wireframing Process:**
 
-We developed comprehensive wireframes addressing both content organization and mobile usability concerns. Key wireframing decisions included:
+We developed comprehensive wireframes addressing both content organization and mobile usability concerns.
 
-- Prioritizing question order based on legal importance rather than user preference
+Key wireframing decisions included:
+
+- Prioritizing question order based on context-determined importance rather than user preference
 - Addressing information length and readability on mobile devices
 - Creating consistent navigation patterns across all page types
 - Establishing reusable component structures for scalability
@@ -143,16 +147,19 @@ We used Slack huddles for coordination, with documented meeting notes tracking p
 **1. Content Management Across Multiple Pages:**
 
 Challenge: Maintaining consistent information and navigation across different legal information categories.
+
 Solution: Developed a templating system with variable content sections while maintaining consistent navigation elements.
 
 **2. Mobile Optimization for Crisis Situations:**
 
 Challenge: Ensuring usability on mobile devices during high-stress legal situations.
+
 Solution: Prioritized content hierarchy, simplified navigation, and focused on essential information accessibility.
 
 **3. Team Coordination with Reduced Capacity:**
 
 Challenge: Maintaining project momentum with 50% team member departure.
+
 Solution: Focused on core deliverables, and adapted scope to ensure functional prototype completion.
 
 ## Key Learnings & Insights
