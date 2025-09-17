@@ -1,6 +1,6 @@
 ## Project Overview
 
-Our team developed a comprehensive legal information platform designed to provide individuals navigate complex legal processes during high-stress situations. The primary challenge we addressed was the fragmented and difficult-to-access nature of basic but critical legal information.
+Our team developed a comprehensive legal information platform designed to help individuals navigate complex legal processes during high-stress situations. The primary challenge we addressed was the fragmented and difficult-to-access nature of basic but critical legal information.
 Our targeted user base were families experiencing the arrest of a loved one who struggle to find help having basic understanding of their rights, court procedure, as well as contacts and resources available to them.
 For early development and prototyping, we focused on residents of the American state of Florida.
 
@@ -235,4 +235,3 @@ Continue learning data science and machine learning through additional projects,
 ### Matias Haddad - Data Science
 - Organized [legal query database and categorization system](https://github.com/TechLabs-Berlin/SS25-Judged/tree/main/data)
 - Focused on core data science requirements despite team capacity changes
-
