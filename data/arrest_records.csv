@@ -1,0 +1,1001 @@
+id,first_name,last_name,age,sex,city,county,crime,arrest_date
+1,Robert,Johnson,17,M,Tampa,Hillsborough,Destruction/Vandalism,12.09.23
+2,Maria,Garcia,29,F,Miami,Miami-Dade,Fraud,15.11.23
+3,James,Williams,16,M,Orlando,Orange,Burglary,03.09.23
+4,Jennifer,Smith,22,F,Jacksonville,Duval,Simple Assault,30.10.23
+5,Michael,Brown,51,M,Tallahassee,Leon,Stolen Property,10.11.23
+6,Linda,Davis,38,F,Naples,Collier,Weapons Violations,17.08.23
+7,William,Miller,29,M,Fort Lauderdale,Broward,Prostitution,05.11.23
+8,Elizabeth,Wilson,45,F,Sarasota,Sarasota,Embezzlement,28.09.23
+9,David,Anderson,15,M,Gainesville,Alachua,Drug Arrest,11.10.23
+10,Susan,Thomas,57,F,West Palm Beach,Palm Beach,Larceny,18.11.23
+11,Richard,Jackson,33,M,Pensacola,Escambia,Aggravated Assault,22.08.23
+12,Jessica,White,17,F,Daytona Beach,Volusia,Destruction/Vandalism,21.11.23
+13,Charles,Harris,63,M,St. Petersburg,Pinellas,Robbery,02.10.23
+14,Karen,Martin,36,F,Key West,Monroe,Liquor Law Violations,14.09.23
+15,Thomas,Clark,28,M,Fort Myers,Lee,Motor Vehicle Theft,12.11.23
+16,Nancy,Rodriguez,31,F,Kissimmee,Osceola,Intimidation,25.10.23
+17,Daniel,Lewis,47,M,Clearwater,Pinellas,Kidnap/Abduction,01.11.23
+18,Lisa,Walker,26,F,Port St. Lucie,St. Lucie,Counterfeit/Forgery,09.09.23
+19,Mark,Allen,40,M,Boca Raton,Palm Beach,Arson,29.08.23
+20,Margaret,Young,54,F,Melbourne,Brevard,Manslaughter,23.11.23
+21,Christopher,King,19,M,Panama City,Bay,DUI,05.11.23
+22,Amanda,Scott,20,F,Lakeland,Polk,Simple Assault,19.10.23
+23,Donald,Green,44,M,Bradenton,Manatee,Burglary,22.09.23
+24,Michelle,Baker,37,F,Deltona,Volusia,Weapons Violations,14.11.23
+25,Paul,Adams,71,M,Palm Coast,Flagler,Fraud,08.10.23
+26,Kimberly,Nelson,24,F,Fort Pierce,St. Lucie,Prostitution,31.08.23
+27,George,Carter,52,M,Bonita Springs,Lee,Embezzlement,17.09.23
+28,Sarah,Mitchell,18,F,Aventura,Miami-Dade,Destruction/Vandalism,02.11.23
+29,Kevin,Ramirez,21,M,Leesburg,Lake,Drug Arrest,27.10.23
+30,Dorothy,Torres,48,F,Hollywood,Broward,Larceny,05.09.23
+31,Brian,Murphy,39,M,Palm Bay,Brevard,Aggravated Assault,16.11.23
+32,Emily,Rivera,16,F,Spring Hill,Hernando,Liquor Law Violations,13.10.23
+33,Ronald,Cooper,58,M,Pensacola,Escambia,Robbery,25.08.23
+34,Donna,Richardson,42,F,Titusville,Brevard,Motor Vehicle Theft,07.11.23
+35,Edward,Cox,29,M,Port Orange,Volusia,Intimidation,30.09.23
+36,Carol,Howard,35,F,Ocala,Marion,Kidnap/Abduction,16.10.23
+37,Jason,Ward,23,M,North Port,Sarasota,Counterfeit/Forgery,19.11.23
+38,Ashley,Brooks,27,F,Cape Coral,Lee,Arson,21.08.23
+39,Kenneth,Sanders,62,M,Pompano Beach,Broward,Manslaughter,04.10.23
+40,Sandra,Reed,33,F,Doral,Miami-Dade,DUI,11.11.23
+41,Matthew,Phillips,41,M,Plant City,Hillsborough,Simple Assault,08.09.23
+42,Deborah,Long,55,F,Winter Haven,Polk,Burglary,23.10.23
+43,Joshua,Foster,20,M,Sanford,Seminole,Weapons Violations,08.11.23
+44,Laura,Russell,31,F,Clearwater,Pinellas,Fraud,25.09.23
+45,Gary,Perez,46,M,Daytona Beach,Volusia,Prostitution,30.10.23
+46,Lisa,Alexander,39,F,Largo,Pinellas,Embezzlement,13.11.23
+47,Jeffrey,Hughes,18,M,Palm Beach Gardens,Palm Beach,Destruction/Vandalism,16.09.23
+48,Helen,Price,60,F,Deerfield Beach,Broward,Drug Arrest,09.10.23
+49,Ryan,Butler,22,M,Fort Myers,Lee,Larceny,20.11.23
+50,Sharon,Patterson,50,F,St. Augustine,St. Johns,Aggravated Assault,28.08.23
+51,Jacob,Jenkins,17,M,Winter Springs,Seminole,Liquor Law Violations,14.10.23
+52,Cynthia,Ferguson,36,F,Altamonte Springs,Seminole,Robbery,17.11.23
+53,Gary,Simmons,43,M,Tamarac,Broward,Motor Vehicle Theft,11.09.23
+54,Amy,Bryant,28,F,Margate,Broward,Intimidation,26.10.23
+55,Patrick,Gonzalez,32,M,Riverview,Hillsborough,Kidnap/Abduction,09.11.23
+56,Angela,Alexander,25,F,Wellington,Palm Beach,Counterfeit/Forgery,04.09.23
+57,Scott,Griffin,38,M,Coral Springs,Broward,Arson,17.10.23
+58,Melissa,Hayes,19,F,Boynton Beach,Palm Beach,Manslaughter,22.11.23
+59,Frank,Myers,54,M,Davie,Broward,DUI,24.08.23
+60,Brenda,Ford,47,F,Palm Harbor,Pinellas,Simple Assault,07.10.23
+61,Stephen,Hamilton,21,M,Estero,Lee,Burglary,24.11.23
+62,Kelly,Graham,26,F,Venice,Sarasota,Weapons Violations,19.09.23
+63,Eric,Spencer,40,M,Dunedin,Pinellas,Fraud,12.10.23
+64,Mary,Gibson,29,F,Apollo Beach,Hillsborough,Prostitution,03.11.23
+65,Raymond,Martin,58,M,New Port Richey,Pasco,Embezzlement,26.09.23
+66,Heather,Henderson,16,F,Orlando,Orange,Destruction/Vandalism,31.10.23
+67,Gregory,Roberts,45,M,Miami Beach,Miami-Dade,Drug Arrest,14.11.23
+68,Stephanie,Turner,34,F,Plantation,Broward,Larceny,27.08.23
+69,Samuel,Parker,23,M,Sebring,Highlands,Aggravated Assault,10.10.23
+70,Rebecca,Collins,37,F,Rockledge,Brevard,Liquor Law Violations,15.11.23
+71,Patrick,Edwards,52,M,Gulfport,Pinellas,Robbery,13.09.23
+72,Shirley,Stewart,41,F,Pinecrest,Miami-Dade,Motor Vehicle Theft,24.10.23
+73,Benjamin,Flores,20,M,Key Biscayne,Miami-Dade,Intimidation,06.11.23
+74,Catherine,Morris,49,F,Naples,Collier,Kidnap/Abduction,07.09.23
+75,Jonathan,Nguyen,31,M,Fort Walton Beach,Okaloosa,Counterfeit/Forgery,20.10.23
+76,Emily,Cooper,22,F,Sebastian,Indian River,Arson,18.11.23
+77,Peter,James,59,M,Stuart,Martin,Manslaughter,30.08.23
+78,Martha,Watson,42,F,Palmetto Bay,Miami-Dade,DUI,05.10.23
+79,Dennis,Barnes,27,M,Cutler Bay,Miami-Dade,Simple Assault,12.11.23
+80,Janet,Murphy,18,F,Tampa,Hillsborough,Burglary,21.09.23
+81,Arthur,Reed,33,M,Jacksonville,Duval,Weapons Violations,28.10.23
+82,Judith,Cook,44,F,Orlando,Orange,Fraud,10.11.23
+83,Jerry,Morgan,61,M,Sarasota,Sarasota,Prostitution,02.09.23
+84,Theresa,Bell,35,F,Tallahassee,Leon,Embezzlement,15.10.23
+85,Tyler,Sanders,16,M,Miami,Miami-Dade,Destruction/Vandalism,23.11.23
+86,Cheryl,Howard,53,F,Pensacola,Escambia,Drug Arrest,26.08.23
+87,Adam,Ward,24,M,Fort Lauderdale,Broward,Larceny,11.10.23
+88,Diane,Cox,38,F,Naples,Collier,Aggravated Assault,16.11.23
+89,Sean,Richardson,19,M,Clearwater,Pinellas,Liquor Law Violations,24.09.23
+90,Carolyn,Foster,55,F,St. Petersburg,Pinellas,Robbery,29.10.23
+91,Walter,Price,47,M,Key West,Monroe,Motor Vehicle Theft,13.11.23
+92,Anna,Bennett,21,F,Port St. Lucie,St. Lucie,Intimidation,06.09.23
+93,Keith,Powell,36,M,Boca Raton,Palm Beach,Kidnap/Abduction,18.10.23
+94,Pamela,Hughes,29,F,Melbourne,Brevard,Counterfeit/Forgery,21.11.23
+95,Lawrence,Butler,50,M,Lakeland,Polk,Arson,23.08.23
+96,Kathleen,Ramirez,32,F,Panama City,Bay,Manslaughter,06.10.23
+97,Wayne,Simmons,43,M,Bradenton,Manatee,DUI,17.11.23
+98,Rachel,Griffin,26,F,Deltona,Volusia,Simple Assault,10.09.23
+99,Billy,Russell,17,M,Palm Coast,Flagler,Burglary,25.10.23
+100,Julia,Diaz,39,F,Fort Pierce,St. Lucie,Weapons Violations,08.11.23
+101,Ethan,Martinez,15,M,Bonita Springs,Lee,Fraud,15.09.23
+102,Victoria,Perry,28,F,Aventura,Miami-Dade,Prostitution,22.10.23
+103,Aaron,Ortiz,34,M,Leesburg,Lake,Embezzlement,19.11.23
+104,Julie,Jimenez,41,F,Hollywood,Broward,Destruction/Vandalism,20.08.23
+105,Philip,Vasquez,56,M,Palm Bay,Brevard,Drug Arrest,13.10.23
+106,Emma,Webb,20,F,Spring Hill,Hernando,Larceny,22.11.23
+107,Logan,Lawson,23,M,Pensacola,Escambia,Aggravated Assault,18.09.23
+108,Christine,McDonald,45,F,Titusville,Brevard,Liquor Law Violations,21.10.23
+109,Alan,Bryant,37,M,Port Orange,Volusia,Robbery,11.11.23
+110,Marie,Garza,30,F,Ocala,Marion,Motor Vehicle Theft,01.09.23
+111,Noah,Walton,18,M,North Port,Sarasota,Intimidation,16.10.23
+112,Danielle,Riley,27,F,Cape Coral,Lee,Kidnap/Abduction,20.11.23
+113,Bruce,Daniels,49,M,Pompano Beach,Broward,Counterfeit/Forgery,19.08.23
+114,Andrea,Bishop,33,F,Doral,Miami-Dade,Arson,14.10.23
+115,Willie,Grant,60,M,Plant City,Hillsborough,Manslaughter,15.11.23
+116,Hannah,Snyder,22,F,Winter Haven,Polk,DUI,23.09.23
+117,Zachary,Sparks,19,M,Sanford,Seminole,Simple Assault,26.10.23
+118,Gloria,Love,44,F,Clearwater,Pinellas,Burglary,09.11.23
+119,Johnny,Chavez,31,M,Daytona Beach,Volusia,Weapons Violations,04.09.23
+120,Teresa,Blake,52,F,Largo,Pinellas,Fraud,19.10.23
+121,Louis,Thornton,25,M,Palm Beach Gardens,Palm Beach,Prostitution,10.11.23
+122,Sara,McKinney,38,F,Deerfield Beach,Broward,Embezzlement,18.08.23
+123,Jordan,Barrett,16,M,Fort Myers,Lee,Destruction/Vandalism,23.10.23
+124,Mildred,Combs,59,F,St. Augustine,St. Johns,Drug Arrest,12.11.23
+125,Albert,Leonard,42,M,Winter Springs,Seminole,Larceny,20.09.23
+126,Katherine,Swanson,29,F,Altamonte Springs,Seminole,Aggravated Assault,27.10.23
+127,Joel,Hoover,47,M,Tamarac,Broward,Liquor Law Violations,14.11.23
+128,Ann,Potter,36,F,Margate,Broward,Robbery,16.08.23
+129,Martin,Francis,21,M,Riverview,Hillsborough,Motor Vehicle Theft,09.10.23
+130,Rose,Lyons,40,F,Wellington,Palm Beach,Intimidation,13.11.23
+131,Dean,Delgado,53,M,Coral Springs,Broward,Kidnap/Abduction,27.09.23
+132,Irene,Wells,24,F,Boynton Beach,Palm Beach,Counterfeit/Forgery,12.10.23
+133,Harry,Byrd,58,M,Davie,Broward,Arson,16.11.23
+134,Diana,Johnston,35,F,Palm Harbor,Pinellas,Manslaughter,15.08.23
+135,Kyle,Bauer,20,M,Estero,Lee,DUI,11.10.23
+136,Denise,Conner,43,F,Venice,Sarasota,Simple Assault,17.11.23
+137,Wayne,Lane,39,M,Dunedin,Pinellas,Burglary,26.09.23
+138,Jane,Wilkins,26,F,Apollo Beach,Hillsborough,Weapons Violations,08.10.23
+139,Allen,Casey,55,M,New Port Richey,Pasco,Fraud,18.11.23
+140,Lois,Harmon,32,F,Orlando,Orange,Prostitution,14.08.23
+141,Fred,Copeland,48,M,Miami Beach,Miami-Dade,Embezzlement,07.10.23
+142,Annie,Parks,19,F,Plantation,Broward,Destruction/Vandalism,19.11.23
+143,Barry,McGuire,22,M,Sebring,Highlands,Drug Arrest,25.09.23
+144,Wanda,Black,51,F,Rockledge,Brevard,Larceny,06.10.23
+145,Leon,Richards,36,M,Gulfport,Pinellas,Aggravated Assault,20.11.23
+146,Marjorie,French,41,F,Pinecrest,Miami-Dade,Liquor Law Violations,13.08.23
+147,Clifford,Brewer,29,M,Key Biscayne,Miami-Dade,Robbery,05.10.23
+148,Stacey,Cross,34,F,Naples,Collier,Motor Vehicle Theft,21.11.23
+149,Vincent,Summers,45,M,Fort Walton Beach,Okaloosa,Intimidation,24.09.23
+150,Annette,Schneider,28,F,Sebastian,Indian River,Kidnap/Abduction,04.10.23
+151,Marvin,Holloway,62,M,Stuart,Martin,Counterfeit/Forgery,22.11.23
+152,Carrie,Quinn,39,F,Palmetto Bay,Miami-Dade,Arson,12.08.23
+153,Eddie,Gillespie,23,M,Cutler Bay,Miami-Dade,Manslaughter,03.10.23
+154,Sheila,Shaw,50,F,Tampa,Hillsborough,DUI,23.11.23
+155,Alexander,Matthews,17,M,Jacksonville,Duval,Simple Assault,22.09.23
+156,Paige,Miles,31,F,Orlando,Orange,Burglary,02.10.23
+157,Reginald,Page,44,M,Sarasota,Sarasota,Weapons Violations,24.11.23
+158,Suzanne,Little,27,F,Tallahassee,Leon,Fraud,11.08.23
+159,Derrick,West,38,M,Miami,Miami-Dade,Prostitution,01.10.23
+160,Clara,Hodge,56,F,Pensacola,Escambia,Embezzlement,25.11.23
+161,Calvin,Yates,21,M,Fort Lauderdale,Broward,Destruction/Vandalism,21.09.23
+162,Priscilla,Chan,33,F,Naples,Collier,Drug Arrest,31.10.23
+163,Andre,McMillan,19,M,Clearwater,Pinellas,Larceny,01.11.23
+164,Vanessa,Thatcher,42,F,St. Petersburg,Pinellas,Aggravated Assault,10.08.23
+165,Francisco,Finley,25,M,Key West,Monroe,Liquor Law Violations,30.09.23
+166,Roberta,Elmore,47,F,Port St. Lucie,St. Lucie,Robbery,30.10.23
+167,Micheal,Dunlap,30,M,Boca Raton,Palm Beach,Motor Vehicle Theft,02.11.23
+168,Monique,Albert,29,F,Melbourne,Brevard,Intimidation,29.09.23
+169,Antonio,Shepard,52,M,Lakeland,Polk,Kidnap/Abduction,29.10.23
+170,Yvonne,Whitley,35,F,Panama City,Bay,Counterfeit/Forgery,03.11.23
+171,Russell,Quick,41,M,Bradenton,Manatee,Arson,09.08.23
+172,Stella,Gallegos,24,F,Deltona,Volusia,Manslaughter,28.09.23
+173,Terry,Tanner,58,M,Palm Coast,Flagler,DUI,28.10.23
+174,Natalie,Childers,22,F,Fort Pierce,St. Lucie,Simple Assault,04.11.23
+175,Victor,Donaldson,37,M,Bonita Springs,Lee,Burglary,27.09.23
+176,Veronica,Greenberg,45,F,Aventura,Miami-Dade,Weapons Violations,27.10.23
+177,Stanley,Booker,20,M,Leesburg,Lake,Fraud,05.11.23
+178,Elaine,Farmer,53,F,Hollywood,Broward,Prostitution,08.08.23
+179,Alfred,Lindsay,39,M,Palm Bay,Brevard,Embezzlement,26.09.23
+180,Ida,Shaffer,18,F,Spring Hill,Hernando,Destruction/Vandalism,26.10.23
+181,Claude,Wiggins,46,M,Pensacola,Escambia,Drug Arrest,06.11.23
+182,Joyce,Maxwell,32,F,Titusville,Brevard,Larceny,07.08.23
+183,Leroy,Craft,28,M,Port Orange,Volusia,Aggravated Assault,25.09.23
+184,Gladys,Hardin,55,F,Ocala,Marion,Liquor Law Violations,25.10.23
+185,Theodore,McClure,43,M,North Port,Sarasota,Robbery,07.11.23
+186,Constance,Guy,30,F,Cape Coral,Lee,Motor Vehicle Theft,06.08.23
+187,Duane,Goldstein,57,M,Pompano Beach,Broward,Intimidation,24.09.23
+188,Wilma,Finch,26,F,Doral,Miami-Dade,Kidnap/Abduction,24.10.23
+189,Lyle,Irwin,34,M,Plant City,Hillsborough,Counterfeit/Forgery,08.11.23
+190,Beatrice,Carlisle,49,F,Winter Haven,Polk,Arson,05.08.23
+191,Nicholas,Schroeder,23,M,Sanford,Seminole,Manslaughter,23.09.23
+192,Sophie,Donovan,36,F,Clearwater,Pinellas,DUI,23.10.23
+193,Benny,Greenwood,50,M,Daytona Beach,Volusia,Simple Assault,09.11.23
+194,Agnes,McCall,29,F,Largo,Pinellas,Burglary,04.08.23
+195,Edwin,Kenney,42,M,Palm Beach Gardens,Palm Beach,Weapons Violations,22.09.23
+196,Lillie,Singh,31,F,Deerfield Beach,Broward,Fraud,22.10.23
+197,Trevor,Weiss,16,M,Fort Myers,Lee,Prostitution,10.11.23
+198,Erma,Hutton,58,F,St. Augustine,St. Johns,Embezzlement,03.08.23
+199,Clifton,Barr,27,M,Winter Springs,Seminole,Destruction/Vandalism,21.09.23
+200,Jenna,Woodward,40,F,Altamonte Springs,Seminole,Drug Arrest,21.10.23
+201,Raymond,Sheppard,17,M,Milton,Santa Rosa,Destruction/Vandalism,11.05.23
+202,Brittany,McIntyre,19,F,Perry,Taylor,Liquor Law Violations,22.07.23
+203,Leonard,Choi,44,M,Green Cove Springs,Clay,Embezzlement,18.03.23
+204,Holly,Glass,26,F,Longboat Key,Sarasota,Prostitution,30.08.23
+205,Edgar,Davila,61,M,Macclenny,Baker,Weapons Violations,14.01.23
+206,Joanne,Marquez,33,F,Minneola,Lake,Fraud,05.06.23
+207,Marcus,Lester,22,M,Graceville,Jackson,Burglary,12.09.23
+208,Tara,McIntosh,29,F,Montverde,Orange,Simple Assault,28.11.23
+209,Vernon,Blackburn,38,M,Jay,Santa Rosa,Drug Arrest,17.04.23
+210,Gwendolyn,Boyle,51,F,Walton,Washington,Larceny,09.02.23
+211,Alberto,Rivers,20,M,Bronson,Levy,Aggravated Assault,10.10.23
+212,Lynne,Shields,45,F,White Springs,Hamilton,Robbery,01.07.23
+213,Clinton,Proctor,31,M,Cross City,Dixie,Motor Vehicle Theft,14.08.23
+214,Pearl,Schmidt,58,F,Grand Ridge,Jackson,Intimidation,03.05.23
+215,Alex,Stuart,16,M,Altha,Calhoun,Kidnap/Abduction,01.12.23
+216,Kristine,McClain,24,F,Wausau,Washington,Counterfeit/Forgery,27.03.23
+217,Neal,Winters,47,M,Blountstown,Calhoun,Arson,19.09.23
+218,Nina,Hardy,36,F,Port St. Joe,Gulf,Manslaughter,22.06.23
+219,Terrance,Booker,41,M,Quincy,Gadsden,DUI,30.01.23
+220,Patty,Solis,28,F,Madison,Madison,Burglary,08.04.23
+221,Wallace,Peck,53,M,Madison,Madison,Burglary,08.04.23
+222,Jenna,Collier,32,F,Live Oak,Suwannee,Weapons Violations,11.11.23
+223,Andres,Wilkinson,39,M,Perry,Taylor,Fraud,04.07.23
+224,Marlene,Poole,55,F,Mayo,Lafayette,Prostitution,25.02.23
+225,Mathew,Stafford,21,M,Trenton,Gilchrist,Embezzlement,07.08.23
+226,Stacy,Chaney,43,F,Newberry,Alachua,Destruction/Vandalism,29.05.23
+227,Clint,Holder,18,M,Chiefland,Levy,Drug Arrest,12.12.23
+228,Laurel,Walter,50,F,High Springs,Alachua,Larceny,10.03.23
+229,Roland,Kent,35,M,Williston,Levy,Aggravated Assault,24.09.23
+230,Robyn,Osborne,29,F,Fanning Springs,Levy,Liquor Law Violations,15.06.23
+231,Johnathon,Prince,42,M,O'Brien,Suwannee,Robbery,07.01.23
+232,Vicky,Bridges,37,F,Jasper,Hamilton,Motor Vehicle Theft,18.10.23
+233,Malcolm,Conway,23,M,Lee,Madison,Intimidation,21.04.23
+234,Brandi,Combs,40,F,Day,Mafayette,Kidnap/Abduction,05.11.23
+235,Abraham,Vaughn,56,M,Hosford,Liberty,Counterfeit/Forgery,18.07.23
+236,Elsie,O'Donnell,34,F,Bristol,Liberty,Arson,12.02.23
+237,Perry,Dickson,48,M,Carrabelle,Franklin,Manslaughter,23.08.23
+238,Lena,Acosta,27,F,Apalachicola,Franklin,DUI,16.05.23
+239,Isaac,Blankenship,32,M,Eastpoint,Franklin,Simple Assault,05.12.23
+240,Kara,Stark,45,F,Wewahitchka,Gulf,Burglary,03.03.23
+241,Leland,Snider,39,M,Parker,Bay,Weapons Violations,08.09.23
+242,Miranda,McMahon,22,F,Youngstown,Bay,Fraud,27.06.23
+243,Don,Farrell,51,M,Lynn Haven,Bay,Prostitution,23.01.23
+244,Jeannette,Guy,30,F,Southport,Bay,Embezzlement,12.10.23
+245,Tommy,Hurst,25,M,Vernon,Washington,Destruction/Vandalism,26.04.23
+246,Jillian,Oneal,41,F,Caryville,Washington,Drug Arrest,19.11.23
+247,Fredrick,Drake,58,M,Ebro,Washington,Larceny,11.07.23
+248,Christy,Barrera,33,F,Defuniak Springs,Walton,Aggravated Assault,04.02.23
+249,Jaime,Cisneros,20,M,Freeport,Walton,Liquor Law Violations,16.08.23
+250,Lorena,Clements,47,F,Paxton,Walton,Robbery,09.05.23
+251,Ben,McPherson,36,M,Ponce de Leon,Walton,Motor Vehicle Theft,20.12.23
+252,Priscilla,Mayer,29,F,Argyle,Walton,Kidnap/Abduction,01.09.23
+253,Arturo,Golden,44,M,Argyle,Walton,Kidnap/Abduction,01.09.23
+254,Blanca,Benton,31,F,Inlet Beach,Walton,Counterfeit/Forgery,04.06.23
+255,Marion,Ashley,62,M,Grayton Beach,Walton,Arson,17.01.23
+256,Lora,Duffy,26,F,Seaside,Walton,Manslaughter,26.10.23
+257,Oliver,Donovan,38,M,WaterColor,Walton,DUI,13.04.23
+258,Rochelle,Conrad,55,F,Santa Rosa Beach,Walton,Simple Assault,08.11.23
+259,Dwayne,Zhang,21,M,Miramar Beach,Walton,Burglary,25.07.23
+260,Ginger,Haynes,42,F,Destin,Okaloosa,Weapons Violations,16.02.23
+261,Alfredo,Wu,19,M,Fort Walton Beach,Okaloosa,Fraud,29.08.23
+262,Monique,Chen,33,F,Crestview,Okaloosa,Prostitution,02.05.23
+263,Earnest,Chu,50,M,Niceville,Okaloosa,Embezzlement,15.12.23
+264,Teri,Chung,28,F,Valparaiso,Okaloosa,Destruction/Vandalism,15.03.23
+265,Salvatore,Huang,45,M,Shalimar,Okaloosa,Drug Arrest,26.09.23
+266,Juanita,Wang,37,F,Mary Esther,Okaloosa,Larceny,09.06.23
+267,Desmond,Li,24,M,Baker,Okaloosa,Aggravated Assault,02.01.23
+268,Edna,Lin,59,F,Laurel Hill,Okaloosa,Liquor Law Violations,21.10.23
+269,Stewart,Zhao,41,M,Holt,Okaloosa,Robbery,04.04.23
+270,Lindsey,Qian,30,F,Milligan,Okaloosa,Motor Vehicle Theft,27.11.23
+271,Chad,Sun,47,M,Blackman,Okaloosa,Intimidation,08.07.23
+272,Kristie,Zhu,22,F,Gonzalez,Okaloosa,Kidnap/Abduction,19.02.23
+273,Rudy,Wu,35,M,Munson,Okaloosa,Counterfeit/Forgery,12.08.23
+274,Becky,Lin,52,F,Harold,Okaloosa,Arson,25.05.23
+275,Wilson,Liu,29,M,Navarre,Santa Rosa,Manslaughter,08.12.23
+276,Vera,Li,46,F,Gulf Breeze,Santa Rosa,DUI,17.03.23
+277,Ted,Zhou,18,M,Milton,Santa Rosa,Simple Assault,30.09.23
+278,Carole,Wang,43,F,Pace,Santa Rosa,Burglary,13.06.23
+279,Jose,Yang,56,M,Bagdad,Santa Rosa,Weapons Violations,26.01.23
+280,Elisa,Zhang,27,F,Jay,Santa Rosa,Fraud,09.10.23
+281,Ramon,Huang,34,M,Oriole Beach,Santa Rosa,Prostitution,22.04.23
+282,Shelley,Qian,49,F,Woodlawn,Santa Rosa,Embezzlement,15.11.23
+283,Morris,Choi,23,M,Garcon Point,Santa Rosa,Destruction/Vandalism,28.07.23
+284,Janis,Kim,38,F,Avalon,Santa Rosa,Drug Arrest,11.02.23
+285,Laurence,Park,51,M,Tiger Point,Santa Rosa,Larceny,24.08.23
+286,Gayle,Cho,32,F,Pea Ridge,Santa Rosa,Aggravated Assault,07.05.23
+287,Fernando,Lee,45,M,Goulding,Okaloosa,Liquor Law Violations,18.12.23
+288,Claudia,Oh,28,F,Myrtle Grove,Okaloosa,Robbery,29.03.23
+289,Virgil,Min,39,M,Warrington,Okaloosa,Motor Vehicle Theft,12.09.23
+290,Gretchen,Jung,54,F,Perdido Key,Okaloosa,Intimidation,05.06.23
+291,Hector,Rhee,21,M,Pensacola,Escambia,Kidnap/Abduction,08.01.23
+292,Lillian,Kim,40,F,Cantonment,Escambia,Counterfeit/Forgery,31.10.23
+293,Abraham,Yoon,57,M,Century,Escambia,Arson,14.04.23
+294,Sherry,Chung,26,F,McDavid,Escambia,Manslaughter,21.11.23
+295,Drew,Park,33,M,Walnut Hill,Escambia,DUI,04.07.23
+296,Antoinette,Shin,48,F,Molino,Escambia,Simple Assault,27.02.23
+297,Alonzo,Lee,25,M,Bellview,Escambia,Burglary,20.08.23
+298,Stella,Cho,42,F,Ensley,Escambia,Weapons Violations,13.05.23
+299,Jon,Kwon,19,M,Gonzalez,Escambia,Fraud,26.12.23
+300,Rena,Roh,36,F,Brent,Escambia,Prostitution,08.03.23
+301,Enrique,Kim,43,M,West Pensacola,Escambia,Embezzlement,21.09.23
+302,Melody,Moon,30,F,Perdido Key,Escambia,Destruction/Vandalism,16.06.23
+303,Xavier,Choi,55,M,Pensacola Beach,Escambia,Drug Arrest,09.01.23
+304,Leah,Park,22,F,Gulf Breeze,Santa Rosa,Larceny,24.10.23
+305,Damon,Jung,37,M,Orange Beach,Alabama,Aggravated Assault,27.04.23
+306,Kay,Li,52,F,Foley,Alabama,Liquor Law Violations,10.11.23
+307,Elijah,Yi,29,M,Daphne,Alabama,Robbery,23.07.23
+308,Michelle,Han,44,F,Fairhope,Alabama,Motor Vehicle Theft,16.02.23
+309,Darin,Bae,21,M,Gulf Shores,Alabama,Intimidation,19.08.23
+310,Tricia,Chun,46,F,Spanish Fort,Alabama,Kidnap/Abduction,02.05.23
+311,Noe,Shim,33,M,Bay Minette,Alabama,Counterfeit/Forgery,05.12.23
+312,Faith,Song,58,F,Atmore,Alabama,Arson,18.03.23
+313,Galen,Suh,25,M,Robertsdale,Alabama,Manslaughter,11.09.23
+314,Tonia,Yoon,40,F,Loxley,Alabama,DUI,04.06.23
+315,Thad,Kim,57,M,Elberta,Alabama,Simple Assault,27.01.23
+316,Serena,Lee,24,F,Summerdale,Alabama,Burglary,20.10.23
+317,Ismael,Park,41,M,Magnolia Springs,Alabama,Weapons Violations,23.04.23
+318,Lauren,Cho,28,F,Silverhill,Alabama,Fraud,16.11.23
+319,Jeffery,Choi,53,M,Point Clear,Alabama,Prostitution,09.07.23
+320,Glenna,Kwon,30,F,Montrose,Alabama,Embezzlement,02.02.23
+321,Blake,Roh,47,M,Stockton,Alabama,Destruction/Vandalism,15.08.23
+322,Audrey,Min,34,F,Rabun,Alabama,Drug Arrest,10.05.23
+323,Reed,Jung,49,M,Seminole,Alabama,Larceny,13.12.23
+324,Jeri,Yi,26,F,Bon Secour,Alabama,Aggravated Assault,26.03.23
+325,Scotty,Han,43,M,Perdido Beach,Alabama,Liquor Law Violations,19.09.23
+326,Rhonda,Bae,20,F,Stapleton,Alabama,Robbery,12.06.23
+327,Dewayne,Chun,37,M,Lillian,Alabama,Motor Vehicle Theft,05.01.23
+328,Elva,Shim,54,F,Bratt,Alabama,Intimidation,28.10.23
+329,Sandy,Song,31,M,Byrd,Alabama,Kidnap/Abduction,11.04.23
+330,Jeannie,Suh,48,F,Canoe,Alabama,Counterfeit/Forgery,04.11.23
+331,Preston,Yoon,23,M,McDavid,Escambia,Arson,17.07.23
+332,Kari,Kim,40,F,Century,Escambia,Manslaughter,10.02.23
+333,Devin,Lee,55,M,Walnut Hill,Escambia,DUI,13.08.23
+334,Marcy,Park,32,F,Molino,Escambia,Simple Assault,06.05.23
+335,Cornelius,Cho,49,M,Bellview,Escambia,Burglary,19.12.23
+336,Guadalupe,Kwon,26,F,Ensley,Escambia,Weapons Violations,12.03.23
+337,Clark,Roh,43,M,Gonzalez,Escambia,Fraud,05.09.23
+338,Luz,Min,30,F,Brent,Escambia,Prostitution,28.06.23
+339,Erwin,Jung,57,M,West Pensacola,Escambia,Embezzlement,21.01.23
+340,Terra,Yi,24,F,Perdido Key,Escambia,Destruction/Vandalism,14.10.23
+341,Dallas,Han,41,M,Pensacola Beach,Escambia,Drug Arrest,17.04.23
+342,Shelly,Bae,28,F,Gulf Breeze,Santa Rosa,Larceny,30.11.23
+343,Brock,Chun,45,M,Orange Beach,Alabama,Aggravated Assault,13.07.23
+344,Rosalie,Shim,22,F,Foley,Alabama,Liquor Law Violations,24.02.23
+345,Rodolfo,Song,39,M,Daphne,Alabama,Robbery,27.08.23
+346,Eunice,Yoon,54,F,Fairhope,Alabama,Motor Vehicle Theft,20.05.23
+347,Sammy,Kim,31,M,Gulf Shores,Alabama,Intimidation,03.12.23
+348,Olga,Lee,48,F,Spanish Fort,Alabama,Kidnap/Abduction,16.03.23
+349,Moses,Park,25,M,Bay Minette,Alabama,Counterfeit/Forgery,09.09.23
+350,Lenora,Cho,42,F,Atmore,Alabama,Arson,02.06.23
+351,Stephan,Choi,59,M,Robertsdale,Alabama,Manslaughter,25.01.23
+352,Elise,Kwon,36,F,Loxley,Alabama,DUI,18.10.23
+353,Dominick,Roh,23,M,Elberta,Alabama,Simple Assault,21.04.23
+354,Ina,Min,50,F,Summerdale,Alabama,Burglary,14.11.23
+355,Ernesto,Jung,27,M,Magnolia Springs,Alabama,Weapons Violations,07.07.23
+356,Josefina,Yi,44,F,Silverhill,Alabama,Fraud,28.02.23
+357,Darrel,Han,61,M,Point Clear,Alabama,Prostitution,11.08.23
+358,Nadia,Bae,38,F,Montrose,Alabama,Embezzlement,04.05.23
+359,August,Chun,25,M,Stockton,Alabama,Destruction/Vandalism,17.12.23
+360,Corinne,Shim,52,F,Rabun,Alabama,Drug Arrest,10.03.23
+361,Bennett,Song,29,M,Seminole,Alabama,Larceny,03.09.23
+362,Lilly,Yoon,46,F,Bon Secour,Alabama,Aggravated Assault,26.06.23
+363,Richie,Kim,33,M,Perdido Beach,Alabama,Liquor Law Violations,19.01.23
+364,Georgette,Lee,50,F,Stapleton,Alabama,Robbery,12.10.23
+365,Weston,Park,17,M,Lillian,Alabama,Motor Vehicle Theft,15.04.23
+366,Janelle,Cho,34,F,Bratt,Alabama,Intimidation,08.11.23
+367,Harley,Choi,51,M,Byrd,Alabama,Kidnap/Abduction,01.07.23
+368,Edwina,Kwon,28,F,Canoe,Alabama,Counterfeit/Forgery,14.02.23
+369,Agustin,Roh,45,M,McDavid,Escambia,Arson,17.08.23
+370,Leanne,Min,22,F,Century,Escambia,Manslaughter,10.05.23
+371,Dorian,Jung,39,M,Walnut Hill,Escambia,DUI,23.12.23
+372,Minerva,Yi,56,F,Molino,Escambia,Simple Assault,06.03.23
+373,Emil,Han,23,M,Bellview,Escambia,Burglary,29.09.23
+374,Tania,Bae,40,F,Ensley,Escambia,Weapons Violations,22.06.23
+375,Freddie,Chun,57,M,Gonzalez,Escambia,Fraud,15.01.23
+376,Marissa,Shim,34,F,Brent,Escambia,Prostitution,08.10.23
+377,Gerard,Song,49,M,West Pensacola,Escambia,Embezzlement,01.04.23
+378,Patrice,Yoon,26,F,Perdido Key,Escambia,Destruction/Vandalism,25.11.23
+379,Percy,Kim,43,M,Pensacola Beach,Escambia,Drug Arrest,18.07.23
+380,Lenore,Lee,30,F,Gulf Breeze,Santa Rosa,Larceny,11.02.23
+381,Cleveland,Park,55,M,Orange Beach,Alabama,Aggravated Assault,14.08.23
+382,Madeline,Cho,32,F,Foley,Alabama,Liquor Law Violations,07.05.23
+383,Judson,Choi,47,M,Daphne,Alabama,Robbery,10.12.23
+384,Kimberley,Kwon,24,F,Fairhope,Alabama,Motor Vehicle Theft,23.03.23
+385,Sheldon,Roh,41,M,Gulf Shores,Alabama,Intimidation,16.09.23
+386,Greta,Min,58,F,Spanish Fort,Alabama,Kidnap/Abduction,09.06.23
+387,Denny,Jung,25,M,Bay Minette,Alabama,Counterfeit/Forgery,02.01.23
+388,Elva,Yi,42,F,Atmore,Alabama,Arson,25.10.23
+389,Linwood,Han,59,M,Robertsdale,Alabama,Manslaughter,18.04.23
+390,Rosemarie,Bae,36,F,Loxley,Alabama,DUI,11.11.23
+391,Amos,Chun,23,M,Elberta,Alabama,Simple Assault,04.07.23
+392,Ester,Shim,50,F,Summerdale,Alabama,Burglary,27.02.23
+393,Stanford,Song,27,M,Magnolia Springs,Alabama,Weapons Violations,20.08.23
+394,Laverne,Yoon,44,F,Silverhill,Alabama,Fraud,13.05.23
+395,Odell,Kim,61,M,Point Clear,Alabama,Prostitution,06.12.23
+396,Twila,Lee,38,F,Montrose,Alabama,Embezzlement,29.03.23
+397,Quincy,Park,25,M,Stockton,Alabama,Destruction/Vandalism,22.09.23
+398,Ursula,Cho,52,F,Rabun,Alabama,Drug Arrest,15.06.23
+399,Andrea,Choi,29,M,Seminole,Alabama,Larceny,08.01.23
+400,Olive,Kwon,46,F,Bon Secour,Alabama,Aggravated Assault,01.10.23
+401,Ward,Roh,33,M,Perdido Beach,Alabama,Liquor Law Violations,24.04.23
+402,Benita,Min,50,F,Stapleton,Alabama,Robbery,17.11.23
+403,Zane,Jung,17,M,Lillian,Alabama,Motor Vehicle Theft,10.07.23
+404,Maryann,Yi,34,F,Bratt,Alabama,Intimidation,03.02.23
+405,Isiah,Han,51,M,Byrd,Alabama,Kidnap/Abduction,06.08.23
+406,Lizabeth,Bae,28,F,Canoe,Alabama,Counterfeit/Forgery,29.05.23
+407,Lenny,Chun,45,M,McDavid,Escambia,Arson,12.12.23
+408,Helene,Shim,22,F,Century,Escambia,Manslaughter,05.03.23
+409,Monroe,Song,39,M,Walnut Hill,Escambia,DUI,28.09.23
+410,Leola,Yoon,56,F,Molino,Escambia,Simple Assault,21.06.23
+411,Mervin,Kim,23,M,Bellview,Escambia,Burglary,14.01.23
+412,Tessa,Lee,40,F,Ensley,Escambia,Weapons Violations,07.10.23
+413,Elliot,Park,57,M,Gonzalez,Escambia,Fraud,30.04.23
+414,Angie,Cho,34,F,Brent,Escambia,Prostitution,23.11.23
+415,Dorian,Choi,49,M,West Pensacola,Escambia,Embezzlement,16.07.23
+416,Kathie,Kwon,26,F,Perdido Key,Escambia,Destruction/Vandalism,09.02.23
+417,Elwood,Roh,43,M,Pensacola Beach,Escambia,Drug Arrest,12.08.23
+418,Elise,Min,30,F,Gulf Breeze,Santa Rosa,Larceny,05.05.23
+419,Adolph,Jung,55,M,Orange Beach,Alabama,Aggravated Assault,28.12.23
+420,Opal,Yi,32,F,Foley,Alabama,Liquor Law Violations,21.03.23
+421,Garland,Han,47,M,Daphne,Alabama,Robbery,14.09.23
+422,Lauretta,Bae,24,F,Fairhope,Alabama,Motor Vehicle Theft,07.06.23
+423,Junior,Chun,41,M,Gulf Shores,Alabama,Intimidation,30.01.23
+424,Jeanie,Shim,58,F,Spanish Fort,Alabama,Kidnap/Abduction,23.10.23
+425,Dino,Song,25,M,Bay Minette,Alabama,Counterfeit/Forgery,16.04.23
+426,Lucinda,Yoon,42,F,Atmore,Alabama,Arson,09.11.23
+427,Domenic,Kim,59,M,Robertsdale,Alabama,Manslaughter,02.07.23
+428,Johnnie,Lee,36,F,Loxley,Alabama,DUI,25.02.23
+429,Dee,Park,23,M,Elberta,Alabama,Simple Assault,18.08.23
+430,Elissa,Cho,50,F,Summerdale,Alabama,Burglary,11.05.23
+431,Emory,Choi,27,M,Magnolia Springs,Alabama,Weapons Violations,04.12.23
+432,Odessa,Kwon,44,F,Silverhill,Alabama,Fraud,27.03.23
+433,Ernie,Roh,61,M,Point Clear,Alabama,Prostitution,20.09.23
+434,Tonia,Min,38,F,Montrose,Alabama,Embezzlement,13.06.23
+435,Arlen,Jung,25,M,Stockton,Alabama,Destruction/Vandalism,06.01.23
+436,Pennie,Yi,52,F,Rabun,Alabama,Drug Arrest,29.10.23
+437,Reuben,Han,29,M,Seminole,Alabama,Larceny,22.04.23
+438,Eliza,Bae,46,F,Bon Secour,Alabama,Aggravated Assault,15.11.23
+439,Stanford,Chun,33,M,Perdido Beach,Alabama,Liquor Law Violations,08.07.23
+440,Annmarie,Shim,50,F,Stapleton,Alabama,Robbery,01.02.23
+441,Orval,Song,17,M,Lillian,Alabama,Motor Vehicle Theft,24.08.23
+442,Dollie,Yoon,34,F,Bratt,Alabama,Intimidation,17.05.23
+443,Delmar,Kim,51,M,Byrd,Alabama,Kidnap/Abduction,10.12.23
+444,Elvia,Lee,28,F,Canoe,Alabama,Counterfeit/Forgery,03.03.23
+445,Buddy,Park,45,M,McDavid,Escambia,Arson,26.09.23
+446,Kirsten,Cho,22,F,Century,Escambia,Manslaughter,19.06.23
+447,Darius,Choi,39,M,Walnut Hill,Escambia,DUI,12.01.23
+448,Leanne,Kwon,56,F,Molino,Escambia,Simple Assault,05.10.23
+449,Darwin,Roh,23,M,Bellview,Escambia,Burglary,28.04.23
+450,Olga,Min,40,F,Ensley,Escambia,Weapons Violations,21.11.23
+451,Efrain,Jung,57,M,Gonzalez,Escambia,Fraud,14.07.23
+452,Leah,Yi,34,F,Brent,Escambia,Prostitution,07.02.23
+453,Gregg,Han,49,M,West Pensacola,Escambia,Embezzlement,10.08.23
+454,Rosella,Bae,26,F,Perdido Key,Escambia,Destruction/Vandalism,03.05.23
+455,Sanford,Chun,43,M,Pensacola Beach,Escambia,Drug Arrest,16.12.23
+456,Tricia,Shim,30,F,Gulf Breeze,Santa Rosa,Larceny,09.03.23
+457,Augustus,Song,55,M,Orange Beach,Alabama,Aggravated Assault,02.09.23
+458,Elma,Yoon,32,F,Foley,Alabama,Liquor Law Violations,25.06.23
+459,Elroy,Kim,47,M,Daphne,Alabama,Robbery,18.01.23
+460,Ola,Lee,24,F,Fairhope,Alabama,Motor Vehicle Theft,11.10.23
+461,Adolphus,Park,41,M,Gulf Shores,Alabama,Intimidation,04.04.23
+462,May,Cho,58,F,Spanish Fort,Alabama,Kidnap/Abduction,27.11.23
+463,Darrel,Choi,25,M,Bay Minette,Alabama,Counterfeit/Forgery,20.07.23
+464,Lenore,Kwon,42,F,Atmore,Alabama,Arson,13.02.23
+465,Forrest,Roh,59,M,Robertsdale,Alabama,Manslaughter,16.08.23
+466,Elisa,Min,36,F,Loxley,Alabama,DUI,09.05.23
+467,Donn,Jung,23,M,Elberta,Alabama,Simple Assault,02.12.23
+468,Tena,Yi,50,F,Summerdale,Alabama,Burglary,25.03.23
+469,Dorian,Han,27,M,Magnolia Springs,Alabama,Weapons Violations,18.09.23
+470,Odelia,Bae,44,F,Silverhill,Alabama,Fraud,11.06.23
+471,Noble,Chun,61,M,Point Clear,Alabama,Prostitution,04.01.23
+472,Elizebeth,Shim,38,F,Montrose,Alabama,Embezzlement,27.10.23
+473,Stanford,Song,25,M,Stockton,Alabama,Destruction/Vandalism,20.04.23
+474,Elwanda,Yoon,52,F,Rabun,Alabama,Drug Arrest,13.11.23
+475,Orval,Kim,29,M,Seminole,Alabama,Larceny,06.07.23
+476,Elna,Lee,46,F,Bon Secour,Alabama,Aggravated Assault,27.02.23
+477,Adelbert,Park,33,M,Perdido Beach,Alabama,Liquor Law Violations,20.08.23
+478,Elvira,Cho,50,F,Stapleton,Alabama,Robbery,13.05.23
+479,Arden,Choi,17,M,Lillian,Alabama,Motor Vehicle Theft,26.12.23
+480,Elfreda,Kwon,34,F,Bratt,Alabama,Intimidation,19.03.23
+481,Arlin,Roh,51,M,Byrd,Alabama,Kidnap/Abduction,12.09.23
+482,Elissa,Min,28,F,Canoe,Alabama,Counterfeit/Forgery,05.06.23
+483,Sanford,Jung,45,M,McDavid,Escambia,Arson,28.01.23
+484,Elmira,Yi,22,F,Century,Escambia,Manslaughter,21.10.23
+485,Stanford,Han,39,M,Walnut Hill,Escambia,DUI,14.04.23
+486,Elouise,Bae,56,F,Molino,Escambia,Simple Assault,07.11.23
+487,Adelbert,Chun,23,M,Bellview,Escambia,Burglary,30.07.23
+488,Elvia,Shim,40,F,Ensley,Escambia,Weapons Violations,23.02.23
+489,Arlen,Song,57,M,Gonzalez,Escambia,Fraud,26.08.23
+490,Elvira,Yoon,34,F,Brent,Escambia,Prostitution,19.05.23
+491,Arden,Kim,49,M,West Pensacola,Escambia,Embezzlement,12.12.23
+492,Elwanda,Lee,26,F,Perdido Key,Escambia,Destruction/Vandalism,01.09.23
+493,Orval,Park,43,M,Pensacola Beach,Escambia,Drug Arrest,28.09.23
+494,Elise,Cho,30,F,Gulf Breeze,Santa Rosa,Larceny,21.06.23
+495,Adolph,Choi,55,M,Orange Beach,Alabama,Aggravated Assault,14.01.23
+496,Eliza,Kwon,32,F,Foley,Alabama,Liquor Law Violations,07.10.23
+497,Forrest,Roh,47,M,Daphne,Alabama,Robbery,30.04.23
+498,Elma,Min,24,F,Fairhope,Alabama,Motor Vehicle Theft,23.11.23
+499,Gregg,Jung,41,M,Gulf Shores,Alabama,Intimidation,16.07.23
+500,Leah,Yi,58,F,Spanish Fort,Alabama,Kidnap/Abduction,09.02.23
+501,Ethan,Blackwell,17,M,Pensacola,Escambia,Stolen Property,14.05.23
+502,Zoey,Archer,16,F,Tallahassee,Leon,Liquor Law Violations,22.08.23
+503,Caleb,Finley,17,M,Jacksonville,Duval,Destruction/Vandalism,03.11.23
+504,Maya,Spencer,16,F,Tampa,Hillsborough,Stolen Property,19.07.23
+505,Liam,Donovan,17,M,Orlando,Orange,Liquor Law Violations,30.09.23
+506,Ava,Summers,16,F,Miami,Miami-Dade,Destruction/Vandalism,15.10.23
+507,Noah,Lawson,17,M,Fort Lauderdale,Broward,Stolen Property,08.06.23
+508,Sophia,Cross,16,F,St. Petersburg,Pinellas,Liquor Law Violations,11.12.23
+509,Lucas,Byrd,17,M,Port St. Lucie,St. Lucie,Destruction/Vandalism,27.05.23
+510,Isabella,Floyd,16,F,Cape Coral,Lee,Stolen Property,05.08.23
+511,Mason,Osborne,17,M,Hialeah,Miami-Dade,Liquor Law Violations,24.11.23
+512,Charlotte,Hoover,16,F,Tallahassee,Leon,Destruction/Vandalism,12.07.23
+513,Elijah,Schroeder,17,M,Gainesville,Alachua,Stolen Property,01.10.23
+514,Amelia,Sexton,16,F,Fort Myers,Lee,Liquor Law Violations,14.09.23
+515,Oliver,McCall,17,M,Clearwater,Pinellas,Destruction/Vandalism,25.06.23
+516,Harper,Colon,16,F,Miramar,Broward,Stolen Property,06.12.23
+517,Jacob,Randolph,17,M,Hollywood,Broward,Liquor Law Violations,09.05.23
+518,Evelyn,Stark,16,F,Pembroke Pines,Broward,Destruction/Vandalism,18.08.23
+519,Michael,Boyle,17,M,Coral Springs,Broward,Stolen Property,09.11.23
+520,Abigail,Conway,16,F,Orlando,Orange,Liquor Law Violations,04.07.23
+521,Alexander,Mullen,44,M,Sarasota,Sarasota,Fraud,28.10.23
+522,Emily,Golden,29,F,Palm Bay,Brevard,Prostitution,07.09.23
+523,William,Lyons,51,M,West Palm Beach,Palm Beach,Embezzlement,13.06.23
+524,Elizabeth,Sharpe,38,F,Lakeland,Polk,Drug Arrest,19.12.23
+525,James,Cochran,63,M,Miami Beach,Miami-Dade,Aggravated Assault,22.05.23
+526,Sofia,Walter,22,F,Deerfield Beach,Broward,Robbery,09.08.23
+527,Benjamin,Dickson,35,M,Plantation,Broward,Motor Vehicle Theft,17.11.23
+528,Scarlett,Bauer,41,F,Sunrise,Broward,Intimidation,26.07.23
+529,Daniel,Weiss,58,M,Boca Raton,Palm Beach,Kidnap/Abduction,10.10.23
+530,Victoria,Dunlap,27,F,Deltona,Volusia,Counterfeit/Forgery,03.09.23
+531,Henry,Albert,33,M,Melbourne,Brevard,Arson,30.06.23
+532,Madison,Forbes,49,F,Pompano Beach,Broward,Manslaughter,24.12.23
+533,Jackson,Saunders,20,M,Port Charlotte,Charlotte,DUI,17.05.23
+534,Luna,Chan,36,F,Sanford,Seminole,Simple Assault,14.08.23
+535,David,Booker,45,M,Palm Coast,Flagler,Burglary,29.11.23
+536,Grace,Richmond,31,F,Collier,Collier,Weapons Violations,09.07.23
+537,John,Whitney,54,M,North Port,Sarasota,Fraud,04.10.23
+538,Chloe,Hendricks,26,F,Fort Pierce,St. Lucie,Prostitution,21.09.23
+539,Luke,Farley,39,M,Leesburg,Lake,Embezzlement,04.06.23
+540,Penelope,Donaldson,55,F,Ocala,Marion,Destruction/Vandalism,29.12.23
+541,Jack,Duffy,17,M,Kissimmee,Osceola,Liquor Law Violations,30.05.23
+542,Layla,Steele,16,F,St. Augustine,St. Johns,Stolen Property,26.08.23
+543,Owen,Barry,17,M,Panama City,Bay,Destruction/Vandalism,13.11.23
+544,Riley,Carver,16,F,Davie,Broward,Liquor Law Violations,21.07.23
+545,Carter,Delaney,17,M,Town 'n' Country,Hillsborough,Stolen Property,08.10.23
+546,Hannah,Power,16,F,Wellington,Palm Beach,Destruction/Vandalism,25.09.23
+547,Julian,Sheehan,17,M,Tamarac,Broward,Liquor Law Violations,18.06.23
+548,Aria,McNamara,16,F,Daytona Beach,Volusia,Stolen Property,13.12.23
+549,Grayson,Kenny,17,M,Port Orange,Volusia,Destruction/Vandalism,11.05.23
+550,Ellie,O'Neal,16,F,Jupiter,Palm Beach,Liquor Law Violations,30.08.23
+551,Leo,Finch,17,M,Coconut Creek,Broward,Stolen Property,22.11.23
+552,Aubrey,Healy,16,F,Bradenton,Manatee,Destruction/Vandalism,15.07.23
+553,Jayden,Kane,17,M,Margate,Broward,Liquor Law Violations,02.10.23
+554,Savannah,Cassidy,16,F,Pine Hills,Orange,Stolen Property,19.09.23
+555,Dylan,Donnelly,17,M,Largo,Pinellas,Destruction/Vandalism,27.06.23
+556,Natalie,Doherty,16,F,Spring Hill,Hernando,Liquor Law Violations,08.12.23
+557,Gabriel,Farrell,17,M,The Villages,Sumter,Stolen Property,04.05.23
+558,Stella,Fitzgerald,16,F,Fort Lauderdale,Broward,Destruction/Vandalism,11.08.23
+559,Isaac,Flynn,17,M,Palm Beach Gardens,Palm Beach,Liquor Law Violations,05.11.23
+560,Violet,Gallagher,16,F,Altamonte Springs,Seminole,Stolen Property,28.07.23
+561,Matthew,Griffin,42,M,Riviera Beach,Palm Beach,Drug Arrest,23.10.23
+562,Zoe,Hayes,29,F,Pensacola,Escambia,Larceny,16.09.23
+563,Samuel,Healy,51,M,North Miami,Miami-Dade,Aggravated Assault,21.06.23
+564,Lillian,Johnston,38,F,Apopka,Orange,Robbery,16.12.23
+565,Anthony,Keller,63,M,Winter Haven,Polk,Motor Vehicle Theft,25.05.23
+566,Nora,Lynch,22,F,Winter Garden,Orange,Intimidation,08.08.23
+567,Andrew,Maynard,35,M,North Fort Myers,Lee,Kidnap/Abduction,19.11.23
+568,Leah,Nolan,41,F,Ormond Beach,Volusia,Counterfeit/Forgery,14.07.23
+569,Joshua,O'Brien,58,M,Plant City,Hillsborough,Arson,07.10.23
+570,Ruby,Quinn,27,F,Richmond West,Miami-Dade,Manslaughter,10.09.23
+571,Christopher,Reid,33,M,Royal Palm Beach,Palm Beach,DUI,11.06.23
+572,Hazel,Sullivan,49,F,Sebastian,Indian River,Simple Assault,26.12.23
+573,Joseph,Thompson,20,M,Key West,Monroe,Burglary,18.05.23
+574,Elena,Vaughn,36,F,Doral,Miami-Dade,Weapons Violations,13.08.23
+575,David,Walsh,45,M,Venice,Sarasota,Fraud,30.11.23
+576,Naomi,Young,31,F,Titusville,Brevard,Prostitution,08.07.23
+577,Thomas,Bishop,54,M,Westchester,Miami-Dade,Embezzlement,03.10.23
+578,Piper,Cunningham,26,F,North Lauderdale,Broward,Destruction/Vandalism,24.09.23
+579,Charles,Dalton,39,M,Fruit Cove,St. Johns,Drug Arrest,05.06.23
+580,Addison,Evans,55,F,Land O' Lakes,Pasco,Larceny,31.12.23
+581,Josiah,Fuller,17,M,Weston,Broward,Stolen Property,28.05.23
+582,Elena,Gibson,16,F,Fort Walton Beach,Okaloosa,Liquor Law Violations,25.08.23
+583,Carter,Henderson,17,M,Princeton,Miami-Dade,Destruction/Vandalism,14.11.23
+584,Samantha,Jenkins,16,F,Estero,Lee,Stolen Property,20.07.23
+585,Jonathan,Klein,17,M,Key Biscayne,Miami-Dade,Liquor Law Violations,09.10.23
+586,Allison,Lawson,16,F,Palmetto Bay,Miami-Dade,Destruction/Vandalism,26.09.23
+587,Robert,Morris,17,M,Meadow Woods,Orange,Stolen Property,19.06.23
+588,Claire,Norton,16,F,Miami Lakes,Miami-Dade,Liquor Law Violations,14.12.23
+589,Ryan,Owens,17,M,New Smyrna Beach,Volusia,Destruction/Vandalism,12.05.23
+590,Anna,Palmer,16,F,Ocoee,Orange,Stolen Property,29.08.23
+591,Nicholas,Quinn,17,M,Orange City,Volusia,Liquor Law Violations,23.11.23
+592,Aurora,Reynolds,16,F,Parkland,Broward,Destruction/Vandalism,16.07.23
+593,Christian,Simpson,17,M,Pinecrest,Miami-Dade,Stolen Property,01.10.23
+594,Genesis,Tucker,16,F,Rockledge,Brevard,Liquor Law Violations,18.09.23
+595,Isaiah,Vaughn,17,M,Ruskin,Hillsborough,Destruction/Vandalism,28.06.23
+596,Emery,Watson,16,F,Safety Harbor,Pinellas,Stolen Property,09.12.23
+597,Adrian,West,17,M,South Miami Heights,Miami-Dade,Liquor Law Violations,05.05.23
+598,Skylar,Yang,16,F,Stuart,Martin,Destruction/Vandalism,12.08.23
+599,Cameron,Atkinson,17,M,Sunny Isles Beach,Miami-Dade,Stolen Property,06.11.23
+600,Nova,Bennett,16,F,Tallahassee,Leon,Liquor Law Violations,29.07.23
+601,Josiah,Carlson,17,M,Temple Terrace,Hillsborough,Destruction/Vandalism,24.10.23
+602,Everly,Dixon,16,F,Valrico,Hillsborough,Stolen Property,11.09.23
+603,Jordan,Edwards,17,M,Wekiwa Springs,Orange,Liquor Law Violations,14.06.23
+604,Maya,Fisher,16,F,Wesley Chapel,Pasco,Destruction/Vandalism,07.12.23
+605,Colton,Graham,17,M,Westchase,Hillsborough,Stolen Property,19.05.23
+606,Willow,Harrison,16,F,Westwood Lakes,Miami-Dade,Liquor Law Violations,16.08.23
+607,Jeremiah,Ingram,17,M,Windermere,Orange,Destruction/Vandalism,15.11.23
+608,Kinsley,Jacobs,16,F,Winter Park,Orange,Stolen Property,10.07.23
+609,Easton,Klein,17,M,Winter Springs,Seminole,Liquor Law Violations,05.10.23
+610,Madelyn,Lawson,16,F,Zephyrhills,Pasco,Destruction/Vandalism,22.09.23
+611,Angel,Morgan,17,M,Alafaya,Orange,Stolen Property,23.06.23
+612,Bella,Nelson,16,F,Apopka,Orange,Liquor Law Violations,18.12.23
+613,Kayden,Owens,17,M,Atlantic Beach,Duval,Destruction/Vandalism,13.05.23
+614,Elena,Peterson,16,F,Aventura,Miami-Dade,Stolen Property,30.08.23
+615,Xavier,Reid,17,M,Azalea Park,Orange,Liquor Law Violations,24.11.23
+616,Ellie,Rogers,16,F,Banana Bay,Monroe,Destruction/Vandalism,17.07.23
+617,Jace,Simmons,17,M,Bayonet Point,Pasco,Stolen Property,02.10.23
+618,Gianna,Taylor,16,F,Belle Glade,Palm Beach,Liquor Law Violations,19.09.23
+619,Elias,Underwood,17,M,Beverly Hills,Citrus,Destruction/Vandalism,24.06.23
+620,Lucy,Vaughn,16,F,Boca Del Mar,Palm Beach,Stolen Property,19.12.23
+621,Adam,Williams,17,M,Bonita Springs,Lee,Liquor Law Violations,06.05.23
+622,Nevaeh,Young,16,F,Boynton Beach,Palm Beach,Destruction/Vandalism,13.08.23
+623,King,Zimmerman,17,M,Bradenton,Manatee,Stolen Property,07.11.23
+624,Hailey,Anderson,16,F,Brandon,Hillsborough,Liquor Law Violations,30.07.23
+625,Jonathan,Brooks,17,M,Brent,Pensacola,Destruction/Vandalism,25.10.23
+626,Autumn,Carter,16,F,Brownsville,Miami-Dade,Stolen Property,12.09.23
+627,Connor,Davis,17,M,Callaway,Bay,Liquor Law Violations,15.06.23
+628,Corah,Evans,16,F,Cape Canaveral,Brevard,Destruction/Vandalism,10.12.23
+629,Landon,Foster,17,M,Carol City,Miami-Dade,Stolen Property,20.05.23
+630,Ariana,Green,16,F,Carrollwood,Hillsborough,Liquor Law Violations,17.08.23
+631,Hunter,Hill,17,M,Casselberry,Seminole,Destruction/Vandalism,16.11.23
+632,Delilah,James,16,F,Citrus Park,Hillsborough,Stolen Property,11.07.23
+633,Isaac,King,17,M,Clearwater,Pinellas,Liquor Law Violations,06.10.23
+634,Paris,Lee,16,F,Cocoa,Brevard,Destruction/Vandalism,23.09.23
+635,Christian,Miller,17,M,Cocoa Beach,Brevard,Stolen Property,29.06.23
+636,Adeline,Nelson,16,F,Cooper City,Broward,Liquor Law Violations,20.12.23
+637,Jeremiah,Parker,17,M,Coral Gables,Miami-Dade,Destruction/Vandalism,14.05.23
+638,Grace,Roberts,16,F,Coral Terrace,Miami-Dade,Stolen Property,31.08.23
+639,Easton,Scott,17,M,Crestview,Okaloosa,Liquor Law Violations,25.11.23
+640,Jade,Thomas,16,F,Cutler Bay,Miami-Dade,Destruction/Vandalism,18.07.23
+641,Jaxon,Turner,17,M,Dania Beach,Broward,Stolen Property,03.10.23
+642,Vanessa,Walker,16,F,Davie,Broward,Liquor Law Violations,20.09.23
+643,Nathan,Wright,17,M,Daytona Beach,Volusia,Destruction/Vandalism,25.06.23
+644,Makayla,Allen,16,F,DeFuniak Springs,Walton,Stolen Property,21.12.23
+645,Isaiah,Baker,17,M,DeLand,Volusia,Liquor Law Violations,07.05.23
+646,Mackenzie,Campbell,16,F,Delray Beach,Palm Beach,Destruction/Vandalism,14.08.23
+647,Charles,Carter,17,M,Destin,Okaloosa,Stolen Property,08.11.23
+648,Ariel,Edwards,16,F,Doral,Miami-Dade,Liquor Law Violations,31.07.23
+649,Josiah,Flores,17,M,Dunedin,Pinellas,Destruction/Vandalism,26.10.23
+650,Rylee,Gonzalez,16,F,East Lake,Pinellas,Stolen Property,13.09.23
+651,Chase,Hall,17,M,East Naples,Collier,Liquor Law Violations,16.06.23
+652,Addison,Harris,16,F,Edgewater,Volusia,Destruction/Vandalism,11.12.23
+653,Ayden,Jackson,17,M,Eglin Air Force Base,Okaloosa,Stolen Property,21.05.23
+654,Lyla,Johnson,16,F,Ensley,Escambia,Liquor Law Violations,18.08.23
+655,Dominic,Jones,17,M,Eustis,Lake,Destruction/Vandalism,17.11.23
+656,Melanie,Kelly,16,F,Fairview Shores,Orange,Stolen Property,12.07.23
+657,Christopher,Lee,17,M,Fernandina Beach,Nassau,Liquor Law Violations,07.10.23
+658,Katherine,Lewis,16,F,Flagler Beach,Flagler,Destruction/Vandalism,24.09.23
+659,Blake,Martin,17,M,Fleming Island,Clay,Stolen Property,30.06.23
+660,Sarah,Martinez,16,F,Forest City,Seminole,Liquor Law Violations,22.12.23
+661,Oliver,Miller,17,M,Fort Myers,Lee,Destruction/Vandalism,15.05.23
+662,Brianna,Moore,16,F,Fort Pierce,St. Lucie,Stolen Property,01.09.23
+663,Jordan,Nelson,17,M,Fort Walton Beach,Okaloosa,Liquor Law Violations,26.11.23
+664,Madeline,Parker,16,F,Fountainbleau,Miami-Dade,Destruction/Vandalism,19.07.23
+665,Robert,Perez,17,M,Fruitland Park,Lake,Stolen Property,04.10.23
+666,Serenity,Ramirez,16,F,Gainesville,Alachua,Liquor Law Violations,21.09.23
+667,John,Roberts,17,M,Glenvar Heights,Miami-Dade,Destruction/Vandalism,26.06.23
+668,Emery,Rodriguez,16,F,Golden Gate,Collier,Stolen Property,23.12.23
+669,James,Sanchez,17,M,Golden Glades,Miami-Dade,Liquor Law Violations,08.05.23
+670,Quinn,Scott,16,F,Greenacres,Palm Beach,Destruction/Vandalism,15.08.23
+671,Dylan,Smith,17,M,Gulf Gate Estates,Sarasota,Stolen Property,09.11.23
+672,Alexis,Taylor,16,F,Gulfport,Pinellas,Liquor Law Violations,01.08.23
+673,Luke,Thomas,17,M,Haines City,Polk,Destruction/Vandalism,27.10.23
+674,Eden,Torres,16,F,Hallandale Beach,Broward,Stolen Property,14.09.23
+675,Aaron,Turner,17,M,Heathrow,Seminole,Liquor Law Violations,17.06.23
+676,Morgan,Walker,16,F,Hialeah,Miami-Dade,Destruction/Vandalism,12.12.23
+677,Julian,White,17,M,Highland City,Polk,Stolen Property,22.05.23
+678,Lillian,Williams,16,F,Hobe Sound,Martin,Liquor Law Violations,19.08.23
+679,Levi,Wilson,17,M,Holiday,Pasco,Destruction/Vandalism,18.11.23
+680,Reagan,Wright,16,F,Holly Hill,Volusia,Stolen Property,13.07.23
+681,Isaiah,Young,17,M,Homestead,Miami-Dade,Liquor Law Violations,08.10.23
+682,Adriana,Adams,16,F,Homosassa Springs,Citrus,Destruction/Vandalism,25.09.23
+683,Josiah,Allen,17,M,Hudson,Pasco,Stolen Property,01.07.23
+684,Eliana,Baker,16,F,Immokalee,Collier,Liquor Law Violations,24.12.23
+685,Andrew,Brown,17,M,Inverness,Citrus,Destruction/Vandalism,16.05.23
+686,Gabriella,Campbell,16,F,Iona,Lee,Stolen Property,02.09.23
+687,David,Carter,17,M,Jacksonville,Duval,Liquor Law Violations,27.11.23
+688,Savannah,Clark,16,F,Jasmine Estates,Pasco,Destruction/Vandalism,20.07.23
+689,Joseph,Collins,17,M,Jensen Beach,Martin,Stolen Property,05.10.23
+690,Nova,Davis,16,F,June Park,Brevard,Liquor Law Violations,22.09.23
+691,Samuel,Edwards,17,M,Kendall,Miami-Dade,Destruction/Vandalism,27.06.23
+692,Claire,Evans,16,F,Key Largo,Monroe,Stolen Property,25.12.23
+693,Owen,Flores,17,M,Keystone,Hillsborough,Liquor Law Violations,09.05.23
+694,Stella,Garcia,16,F,Kissimmee,Osceola,Destruction/Vandalism,16.08.23
+695,Daniel,Gonzalez,17,M,Lady Lake,Lake,Stolen Property,10.11.23
+696,Violet,Green,16,F,Lake Butler,Union,Liquor Law Violations,02.08.23
+697,Matthew,Hall,17,M,Lake City,Columbia,Destruction/Vandalism,28.10.23
+698,Aurora,Harris,16,F,Lake Lorraine,Okaloosa,Stolen Property,15.09.23
+699,Jackson,Hernandez,17,M,Lake Magdalene,Hillsborough,Liquor Law Violations,18.06.23
+700,Willow,Jackson,16,F,Lake Wales,Polk,Destruction/Vandalism,13.12.23
+701,Liam,Johnson,22,M,Miami,Miami-Dade,Burglary,12.06.23
+702,Olivia,Martinez,34,F,Orlando,Orange,Drug Possession,08.01.24
+703,Ethan,Lee,19,M,Tampa,Hillsborough,Stolen Property,21.09.23
+704,Sophia,Walker,27,F,Jacksonville,Duval,DUI,03.11.22
+705,James,Nguyen,45,M,Pensacola,Escambia,Fraud,17.03.23
+706,Ava,Brown,31,F,Tallahassee,Leon,Assault,29.07.24
+707,Lucas,Davis,18,M,Fort Lauderdale,Broward,Vandalism,14.12.23
+708,Mia,Clark,29,F,St. Petersburg,Pinellas,Weapon Violation,05.08.22
+709,Noah,Lopez,38,M,Sarasota,Sarasota,Trespassing,22.10.23
+710,Emma,Blackwell,24,F,Miami,Miami-Dade,Robbery,11.02.24
+711,Ethan,Johnson,33,M,Orlando,Orange,Burglary,06.05.23
+712,Olivia,Martinez,21,F,Tampa,Hillsborough,Drug Possession,19.12.22
+713,Liam,Lee,26,M,Jacksonville,Duval,Stolen Property,30.07.23
+714,Sophia,Walker,40,F,Pensacola,Escambia,DUI,25.04.24
+715,James,Nguyen,52,M,Tallahassee,Leon,Fraud,09.09.23
+716,Ava,Brown,36,F,Fort Lauderdale,Broward,Assault,13.10.22
+717,Lucas,Davis,20,M,St. Petersburg,Pinellas,Vandalism,31.01.23
+718,Mia,Clark,28,F,Sarasota,Sarasota,Weapon Violation,18.06.24
+719,Noah,Lopez,44,M,Miami,Miami-Dade,Trespassing,27.08.23
+720,Emma,Blackwell,30,F,Orlando,Orange,Robbery,02.09.22
+721,Lucas,Clark,25,M,Miami,Miami-Dade,Burglary,17.04.23
+722,Mia,Lopez,32,F,Orlando,Orange,Drug Possession,03.06.24
+723,Noah,Nguyen,19,M,Tampa,Hillsborough,Stolen Property,22.11.22
+724,Emma,Davis,27,F,Jacksonville,Duval,DUI,14.08.23
+725,Ethan,Brown,41,M,Pensacola,Escambia,Fraud,09.01.24
+726,Sophia,Walker,36,F,Tallahassee,Leon,Assault,05.10.22
+727,Liam,Johnson,22,M,Fort Lauderdale,Broward,Vandalism,28.03.23
+728,Ava,Martinez,29,F,St. Petersburg,Pinellas,Weapon Violation,11.07.24
+729,James,Lee,33,M,Sarasota,Sarasota,Trespassing,01.12.23
+730,Olivia,Blackwell,26,F,Miami,Miami-Dade,Robbery,19.09.22
+731,Lucas,Clark,45,M,Orlando,Orange,Burglary,25.06.23
+732,Mia,Lopez,21,F,Tampa,Hillsborough,Drug Possession,16.02.24
+733,Noah,Nguyen,38,M,Jacksonville,Duval,Stolen Property,07.10.23
+734,Emma,Davis,30,F,Pensacola,Escambia,DUI,30.12.22
+735,Ethan,Brown,52,M,Tallahassee,Leon,Fraud,03.07.23
+736,Sophia,Walker,28,F,Fort Lauderdale,Broward,Assault,21.04.24
+737,Liam,Johnson,19,M,St. Petersburg,Pinellas,Vandalism,12.01.23
+738,Ava,Martinez,34,F,Sarasota,Sarasota,Weapon Violation,08.08.22
+739,James,Lee,40,M,Miami,Miami-Dade,Trespassing,26.09.23
+740,Olivia,Blackwell,24,F,Orlando,Orange,Robbery,18.05.24
+741,Lucas,Clark,31,M,Tampa,Hillsborough,Burglary,04.11.23
+742,Mia,Lopez,37,F,Jacksonville,Duval,Drug Possession,27.10.22
+743,Noah,Nguyen,23,M,Pensacola,Escambia,Stolen Property,09.06.23
+744,Emma,Davis,29,F,Tallahassee,Leon,DUI,15.03.24
+745,Ethan,Brown,46,M,Fort Lauderdale,Broward,Fraud,01.09.22
+746,Sophia,Walker,33,F,St. Petersburg,Pinellas,Assault,20.12.23
+747,Liam,Johnson,20,M,Sarasota,Sarasota,Vandalism,07.07.24
+748,Ava,Martinez,35,F,Miami,Miami-Dade,Weapon Violation,23.05.23
+749,James,Lee,42,M,Orlando,Orange,Trespassing,16.11.22
+750,Olivia,Blackwell,27,F,Tampa,Hillsborough,Robbery,02.08.23
+751,James,Lee,42,M,Orlando,Orange,Trespassing,16.11.22
+752,Olivia,Blackwell,27,F,Tampa,Hillsborough,Robbery,02.08.23
+753,Lucas,Clark,31,M,Jacksonville,Duval,Burglary,19.01.24
+754,Mia,Lopez,37,F,Pensacola,Escambia,Drug Possession,07.09.22
+755,Noah,Nguyen,23,M,Tallahassee,Leon,Stolen Property,30.06.23
+756,Emma,Davis,29,F,Fort Lauderdale,Broward,DUI,12.03.24
+757,Ethan,Brown,46,M,St. Petersburg,Pinellas,Fraud,02.10.22
+758,Sophia,Walker,33,F,Sarasota,Sarasota,Assault,27.12.23
+759,Liam,Johnson,20,M,Miami,Miami-Dade,Vandalism,04.07.24
+760,Ava,Martinez,35,F,Orlando,Orange,Weapon Violation,10.05.23
+761,James,Lee,40,M,Tampa,Hillsborough,Trespassing,29.08.22
+762,Olivia,Blackwell,26,F,Jacksonville,Duval,Robbery,22.11.23
+763,Lucas,Clark,28,M,Pensacola,Escambia,Burglary,14.02.24
+764,Mia,Lopez,34,F,Tallahassee,Leon,Drug Possession,03.12.22
+765,Noah,Nguyen,21,M,Fort Lauderdale,Broward,Stolen Property,18.07.23
+766,Emma,Davis,30,F,St. Petersburg,Pinellas,DUI,01.04.24
+767,Ethan,Brown,39,M,Sarasota,Sarasota,Fraud,23.09.22
+768,Sophia,Walker,29,F,Miami,Miami-Dade,Assault,06.06.23
+769,Liam,Johnson,25,M,Orlando,Orange,Vandalism,07.01.24
+770,Ava,Martinez,32,F,Tampa,Hillsborough,Weapon Violation,30.10.22
+771,James,Lee,38,M,Jacksonville,Duval,Trespassing,13.08.23
+772,Olivia,Blackwell,24,F,Pensacola,Escambia,Robbery,26.05.24
+773,Lucas,Clark,35,M,Tallahassee,Leon,Burglary,09.02.23
+774,Mia,Lopez,31,F,Fort Lauderdale,Broward,Drug Possession,04.11.22
+775,Noah,Nguyen,27,M,St. Petersburg,Pinellas,Stolen Property,01.09.23
+776,Emma,Davis,33,F,Sarasota,Sarasota,DUI,15.06.24
+777,Ethan,Brown,41,M,Miami,Miami-Dade,Fraud,28.01.23
+778,Sophia,Walker,26,F,Orlando,Orange,Assault,18.08.22
+779,Liam,Johnson,22,M,Tampa,Hillsborough,Vandalism,20.10.23
+780,Ava,Martinez,30,F,Jacksonville,Duval,Weapon Violation,07.03.24
+781,James,Lee,36,M,Pensacola,Escambia,Trespassing,25.12.22
+782,Olivia,Blackwell,28,F,Tallahassee,Leon,Robbery,01.07.23
+783,Lucas,Clark,33,M,Fort Lauderdale,Broward,Burglary,19.02.24
+784,Mia,Lopez,29,F,St. Petersburg,Pinellas,Drug Possession,12.09.22
+785,Noah,Nguyen,24,M,Sarasota,Sarasota,Stolen Property,03.06.23
+786,Emma,Davis,31,F,Miami,Miami-Dade,DUI,31.01.24
+787,Ethan,Brown,38,M,Orlando,Orange,Fraud,15.10.22
+788,Sophia,Walker,27,F,Tampa,Hillsborough,Assault,25.08.23
+789,Liam,Johnson,23,M,Jacksonville,Duval,Vandalism,02.05.24
+790,Ava,Martinez,34,F,Pensacola,Escambia,Weapon Violation,21.02.23
+791,James,Lee,39,M,Tallahassee,Leon,Trespassing,10.11.22
+792,Olivia,Blackwell,25,F,Fort Lauderdale,Broward,Robbery,14.09.23
+793,Lucas,Clark,30,M,St. Petersburg,Pinellas,Burglary,08.06.24
+794,Mia,Lopez,36,F,Sarasota,Sarasota,Drug Possession,03.01.23
+795,Noah,Nguyen,26,M,Miami,Miami-Dade,Stolen Property,26.08.22
+796,Emma,Davis,32,F,Orlando,Orange,DUI,06.10.23
+797,Ethan,Brown,40,M,Tampa,Hillsborough,Fraud,30.03.24
+798,Sophia,Walker,28,F,Jacksonville,Duval,Assault,17.12.22
+799,Liam,Johnson,21,M,Pensacola,Escambia,Vandalism,20.07.23
+800,Ava,Martinez,33,F,Tallahassee,Leon,Weapon Violation,12.02.24
+801,James,Lee,37,M,Fort Lauderdale,Broward,Trespassing,09.09.22
+802,Olivia,Blackwell,29,F,St. Petersburg,Pinellas,Robbery,17.06.23
+803,Lucas,Clark,32,M,Sarasota,Sarasota,Burglary,23.01.24
+804,Mia,Lopez,30,F,Miami,Miami-Dade,Drug Possession,03.10.22
+805,Noah,Nguyen,25,M,Orlando,Orange,Stolen Property,30.08.23
+806,Emma,Davis,34,F,Tampa,Hillsborough,DUI,14.05.24
+807,Ethan,Brown,42,M,Jacksonville,Duval,Fraud,01.02.23
+808,Sophia,Walker,30,F,Pensacola,Escambia,Assault,27.11.22
+809,Liam,Johnson,24,M,Tallahassee,Leon,Vandalism,07.09.23
+810,Ava,Martinez,36,F,Fort Lauderdale,Broward,Weapon Violation,04.06.24
+811,James,Lee,35,M,St. Petersburg,Pinellas,Trespassing,17.01.23
+812,Olivia,Blackwell,26,F,Sarasota,Sarasota,Robbery,21.08.22
+813,Lucas,Clark,29,M,Miami,Miami-Dade,Burglary,28.10.23
+814,Mia,Lopez,33,F,Orlando,Orange,Drug Possession,17.03.24
+815,Noah,Nguyen,22,M,Tampa,Hillsborough,Stolen Property,09.12.22
+816,Emma,Davis,30,F,Jacksonville,Duval,DUI,04.07.23
+817,Ethan,Brown,37,M,Pensacola,Escambia,Fraud,25.02.24
+818,Sophia,Walker,31,F,Tallahassee,Leon,Assault,15.09.22
+819,Liam,Johnson,26,M,Fort Lauderdale,Broward,Vandalism,11.06.23
+820,Ava,Martinez,29,F,St. Petersburg,Pinellas,Weapon Violation,05.01.24
+821,Ethan,Clark,28,M,Miami,Miami-Dade,Burglary,03.04.23
+822,Sophia,Lopez,35,F,Orlando,Orange,Drug Possession,19.07.22
+823,Liam,Nguyen,21,M,Tampa,Hillsborough,Stolen Property,11.11.23
+824,Ava,Davis,30,F,Jacksonville,Duval,DUI,08.02.24
+825,James,Brown,47,M,Pensacola,Escambia,Fraud,26.06.23
+826,Olivia,Walker,33,F,Tallahassee,Leon,Assault,14.09.22
+827,Lucas,Johnson,19,M,Fort Lauderdale,Broward,Vandalism,07.12.23
+828,Mia,Martinez,29,F,St. Petersburg,Pinellas,Weapon Violation,01.05.24
+829,Noah,Lee,38,M,Sarasota,Sarasota,Trespassing,30.10.22
+830,Emma,Blackwell,25,F,Miami,Miami-Dade,Robbery,16.08.23
+831,Ethan,Clark,41,M,Orlando,Orange,Burglary,04.03.24
+832,Sophia,Lopez,22,F,Tampa,Hillsborough,Drug Possession,27.01.23
+833,Liam,Nguyen,36,M,Jacksonville,Duval,Stolen Property,12.12.22
+834,Ava,Davis,28,F,Pensacola,Escambia,DUI,05.09.23
+835,James,Brown,50,M,Tallahassee,Leon,Fraud,21.06.24
+836,Olivia,Walker,31,F,Fort Lauderdale,Broward,Assault,14.02.23
+837,Lucas,Johnson,20,M,St. Petersburg,Pinellas,Vandalism,23.08.22
+838,Mia,Martinez,34,F,Sarasota,Sarasota,Weapon Violation,10.10.23
+839,Noah,Lee,42,M,Miami,Miami-Dade,Trespassing,03.01.24
+840,Emma,Blackwell,27,F,Orlando,Orange,Robbery,29.11.22
+841,Ethan,Clark,32,M,Tampa,Hillsborough,Burglary,13.07.23
+842,Sophia,Lopez,39,F,Jacksonville,Duval,Drug Possession,06.04.24
+843,Liam,Nguyen,24,M,Pensacola,Escambia,Stolen Property,17.09.22
+844,Ava,Davis,26,F,Tallahassee,Leon,DUI,30.05.23
+845,James,Brown,43,M,Fort Lauderdale,Broward,Fraud,25.07.24
+846,Olivia,Walker,29,F,St. Petersburg,Pinellas,Assault,19.03.23
+847,Lucas,Johnson,18,M,Sarasota,Sarasota,Vandalism,01.10.22
+848,Mia,Martinez,31,F,Miami,Miami-Dade,Weapon Violation,22.12.23
+849,Noah,Lee,45,M,Orlando,Orange,Trespassing,27.02.24
+850,Emma,Blackwell,23,F,Tampa,Hillsborough,Robbery,15.06.23
+851,Ethan,Clark,43,M,Fort Lauderdale,Broward,Burglary,28.01.23
+852,Sophia,Lopez,26,F,St. Petersburg,Pinellas,Drug Possession,03.09.22
+853,Liam,Nguyen,29,M,Sarasota,Sarasota,Stolen Property,15.07.23
+854,Ava,Davis,32,F,Miami,Miami-Dade,DUI,09.06.24
+855,James,Brown,46,M,Orlando,Orange,Fraud,22.02.23
+856,Olivia,Walker,28,F,Tampa,Hillsborough,Assault,11.10.22
+857,Lucas,Johnson,21,M,Jacksonville,Duval,Vandalism,04.08.23
+858,Mia,Martinez,30,F,Pensacola,Escambia,Weapon Violation,01.03.24
+859,Noah,Lee,37,M,Tallahassee,Leon,Trespassing,18.12.22
+860,Emma,Blackwell,25,F,Fort Lauderdale,Broward,Robbery,26.09.23
+861,Ethan,Clark,39,M,St. Petersburg,Pinellas,Burglary,13.01.24
+862,Sophia,Lopez,31,F,Sarasota,Sarasota,Drug Possession,02.06.23
+863,Liam,Nguyen,23,M,Miami,Miami-Dade,Stolen Property,07.11.22
+864,Ava,Davis,27,F,Orlando,Orange,DUI,21.08.23
+865,James,Brown,44,M,Tampa,Hillsborough,Fraud,17.04.24
+866,Olivia,Walker,30,F,Jacksonville,Duval,Assault,30.09.22
+867,Lucas,Johnson,20,M,Pensacola,Escambia,Vandalism,08.07.23
+868,Mia,Martinez,33,F,Tallahassee,Leon,Weapon Violation,04.02.24
+869,Noah,Lee,46,M,Fort Lauderdale,Broward,Trespassing,26.10.22
+870,Emma,Blackwell,28,F,St. Petersburg,Pinellas,Robbery,14.06.23
+871,Ethan,Clark,36,M,Sarasota,Sarasota,Burglary,29.03.24
+872,Sophia,Lopez,25,F,Miami,Miami-Dade,Drug Possession,17.08.22
+873,Liam,Nguyen,30,M,Orlando,Orange,Stolen Property,01.10.23
+874,Ava,Davis,33,F,Tampa,Hillsborough,DUI,23.05.24
+875,James,Brown,48,M,Jacksonville,Duval,Fraud,11.01.23
+876,Olivia,Walker,36,F,Pensacola,Escambia,Assault,19.11.22
+877,Lucas,Johnson,22,M,Tallahassee,Leon,Vandalism,03.09.23
+878,Mia,Martinez,28,F,Fort Lauderdale,Broward,Weapon Violation,27.06.24
+879,Noah,Lee,39,M,St. Petersburg,Pinellas,Trespassing,06.02.23
+880,Emma,Blackwell,26,F,Sarasota,Sarasota,Robbery,14.10.22
+881,Ethan,Clark,44,M,Miami,Miami-Dade,Burglary,29.07.23
+882,Sophia,Lopez,27,F,Orlando,Orange,Drug Possession,25.01.24
+883,Liam,Nguyen,35,M,Tampa,Hillsborough,Stolen Property,05.09.22
+884,Ava,Davis,31,F,Jacksonville,Duval,DUI,20.06.23
+885,James,Brown,41,M,Pensacola,Escambia,Fraud,10.03.24
+886,Olivia,Walker,30,F,Tallahassee,Leon,Assault,01.12.22
+887,Lucas,Johnson,19,M,Fort Lauderdale,Broward,Vandalism,10.08.23
+888,Mia,Martinez,36,F,St. Petersburg,Pinellas,Weapon Violation,28.02.24
+889,Noah,Lee,40,M,Sarasota,Sarasota,Trespassing,13.09.22
+890,Emma,Blackwell,29,F,Miami,Miami-Dade,Robbery,06.05.23
+891,Ethan,Clark,38,M,Orlando,Orange,Burglary,20.06.24
+892,Sophia,Lopez,23,F,Tampa,Hillsborough,Drug Possession,15.01.23
+893,Liam,Nguyen,26,M,Jacksonville,Duval,Stolen Property,08.10.22
+894,Ava,Davis,34,F,Pensacola,Escambia,DUI,12.07.23
+895,James,Brown,49,M,Tallahassee,Leon,Fraud,03.04.24
+896,Olivia,Walker,32,F,Fort Lauderdale,Broward,Assault,28.11.22
+897,Lucas,Johnson,20,M,St. Petersburg,Pinellas,Vandalism,17.09.23
+898,Mia,Martinez,30,F,Sarasota,Sarasota,Weapon Violation,02.01.24
+899,Noah,Lee,37,M,Miami,Miami-Dade,Trespassing,25.08.22
+900,Emma,Blackwell,25,F,Orlando,Orange,Robbery,22.10.23
+901,Ethan,Clark,40,M,Tampa,Hillsborough,Burglary,05.03.24
+902,Sophia,Lopez,28,F,Jacksonville,Duval,Drug Possession,21.09.22
+903,Liam,Nguyen,31,M,Pensacola,Escambia,Stolen Property,01.06.23
+904,Ava,Davis,29,F,Tallahassee,Leon,DUI,19.01.24
+905,James,Brown,45,M,Fort Lauderdale,Broward,Fraud,06.10.22
+906,Olivia,Walker,27,F,St. Petersburg,Pinellas,Assault,18.08.23
+907,Lucas,Johnson,21,M,Sarasota,Sarasota,Vandalism,30.05.24
+908,Mia,Martinez,32,F,Miami,Miami-Dade,Weapon Violation,24.02.23
+909,Noah,Lee,38,M,Orlando,Orange,Trespassing,02.11.22
+910,Emma,Blackwell,28,F,Tampa,Hillsborough,Robbery,09.09.23
+911,Ethan,Clark,41,M,Jacksonville,Duval,Burglary,13.06.24
+912,Sophia,Lopez,24,F,Pensacola,Escambia,Drug Possession,01.01.23
+913,Liam,Nguyen,27,M,Tallahassee,Leon,Stolen Property,22.10.22
+914,Ava,Davis,35,F,Fort Lauderdale,Broward,DUI,26.07.23
+915,James,Brown,42,M,St. Petersburg,Pinellas,Fraud,22.03.24
+916,Olivia,Walker,29,F,Sarasota,Sarasota,Assault,08.09.22
+917,Lucas,Johnson,22,M,Miami,Miami-Dade,Vandalism,25.06.23
+918,Mia,Martinez,34,F,Orlando,Orange,Weapon Violation,10.01.24
+919,Noah,Lee,39,M,Tampa,Hillsborough,Trespassing,12.08.22
+920,Emma,Blackwell,26,F,Jacksonville,Duval,Robbery,31.10.23
+921,Ethan,Clark,37,M,Jacksonville,Duval,Burglary,11.08.22
+922,Sophia,Lopez,25,F,Pensacola,Escambia,Drug Possession,04.10.23
+923,Liam,Nguyen,30,M,Tallahassee,Leon,Stolen Property,20.05.24
+924,Ava,Davis,33,F,Fort Lauderdale,Broward,DUI,09.01.23
+925,James,Brown,48,M,St. Petersburg,Pinellas,Fraud,01.11.22
+926,Olivia,Walker,36,F,Sarasota,Sarasota,Assault,06.07.23
+927,Lucas,Johnson,22,M,Miami,Miami-Dade,Vandalism,26.03.24
+928,Mia,Martinez,28,F,Orlando,Orange,Weapon Violation,25.09.22
+929,Noah,Lee,39,M,Tampa,Hillsborough,Trespassing,10.12.23
+930,Emma,Blackwell,26,F,Jacksonville,Duval,Robbery,02.06.24
+931,Ethan,Clark,44,M,Pensacola,Escambia,Burglary,03.02.23
+932,Sophia,Lopez,27,F,Tallahassee,Leon,Drug Possession,18.10.22
+933,Liam,Nguyen,35,M,Fort Lauderdale,Broward,Stolen Property,29.08.23
+934,Ava,Davis,31,F,St. Petersburg,Pinellas,DUI,15.01.24
+935,James,Brown,41,M,Sarasota,Sarasota,Fraud,11.05.23
+936,Olivia,Walker,30,F,Miami,Miami-Dade,Assault,07.12.22
+937,Lucas,Johnson,19,M,Orlando,Orange,Vandalism,20.09.23
+938,Mia,Martinez,33,F,Tampa,Hillsborough,Weapon Violation,13.04.24
+939,Noah,Lee,46,M,Jacksonville,Duval,Trespassing,24.07.23
+940,Emma,Blackwell,29,F,Pensacola,Escambia,Robbery,15.08.22
+941,Ethan,Clark,38,M,Tallahassee,Leon,Burglary,08.11.23
+942,Sophia,Lopez,23,F,Fort Lauderdale,Broward,Drug Possession,05.02.24
+943,Liam,Nguyen,26,M,St. Petersburg,Pinellas,Stolen Property,06.09.22
+944,Ava,Davis,34,F,Sarasota,Sarasota,DUI,28.06.23
+945,James,Brown,49,M,Miami,Miami-Dade,Fraud,13.07.24
+946,Olivia,Walker,32,F,Orlando,Orange,Assault,02.03.23
+947,Lucas,Johnson,20,M,Tampa,Hillsborough,Vandalism,20.10.22
+948,Mia,Martinez,36,F,Jacksonville,Duval,Weapon Violation,25.12.23
+949,Noah,Lee,40,M,Pensacola,Escambia,Trespassing,05.05.24
+950,Emma,Blackwell,28,F,Tallahassee,Leon,Robbery,21.01.23
+951,Ethan,Clark,43,M,Fort Lauderdale,Broward,Burglary,13.11.22
+952,Sophia,Lopez,26,F,St. Petersburg,Pinellas,Drug Possession,17.07.23
+953,Liam,Nguyen,29,M,Sarasota,Sarasota,Stolen Property,22.02.24
+954,Ava,Davis,32,F,Miami,Miami-Dade,DUI,10.09.22
+955,James,Brown,46,M,Orlando,Orange,Fraud,04.06.23
+956,Olivia,Walker,28,F,Tampa,Hillsborough,Assault,28.01.24
+957,Lucas,Johnson,21,M,Jacksonville,Duval,Vandalism,19.08.22
+958,Mia,Martinez,30,F,Pensacola,Escambia,Weapon Violation,13.10.23
+959,Noah,Lee,37,M,Tallahassee,Leon,Trespassing,09.03.24
+960,Emma,Blackwell,25,F,Fort Lauderdale,Broward,Robbery,02.12.22
+961,Ethan,Clark,39,M,St. Petersburg,Pinellas,Burglary,06.08.23
+962,Sophia,Lopez,31,F,Sarasota,Sarasota,Drug Possession,26.06.24
+963,Liam,Nguyen,23,M,Miami,Miami-Dade,Stolen Property,18.02.23
+964,Ava,Davis,27,F,Orlando,Orange,DUI,09.10.22
+965,James,Brown,44,M,Tampa,Hills,Weapon Violation,13.10.23
+966,Ava,Davis,32,F,Miami,Miami-Dade,DUI,10.09.22
+967,James,Brown,46,M,Orlando,Orange,Fraud,04.06.23
+968,Olivia,Walker,28,F,Tampa,Hillsborough,Assault,28.01.24
+969,Lucas,Johnson,21,M,Jacksonville,Duval,Vandalism,19.08.22
+970,Mia,Martinez,30,F,Pensacola,Escambia,Weapon Violation,13.10.23
+971,Noah,Lee,37,M,Tallahassee,Leon,Trespassing,09.03.24
+972,Emma,Blackwell,25,F,Fort Lauderdale,Broward,Robbery,02.12.22
+973,Ethan,Clark,39,M,St. Petersburg,Pinellas,Burglary,06.08.23
+974,Sophia,Lopez,31,F,Sarasota,Sarasota,Drug Possession,26.06.24
+975,Liam,Nguyen,23,M,Miami,Miami-Dade,Stolen Property,18.02.23
+976,Ava,Davis,27,F,Orlando,Orange,DUI,09.10.22
+977,James,Brown,44,M,Tampa,Hillsborough,Fraud,11.04.23
+978,Olivia,Walker,30,F,Jacksonville,Duval,Assault,03.02.24
+979,Lucas,Johnson,20,M,Pensacola,Escambia,Vandalism,27.09.22
+980,Mia,Martinez,35,F,Tallahassee,Leon,Weapon Violation,15.07.23
+981,Noah,Lee,41,M,Fort Lauderdale,Broward,Trespassing,06.01.24
+982,Emma,Blackwell,26,F,St. Petersburg,Pinellas,Robbery,20.11.22
+983,Ethan,Clark,38,M,Sarasota,Sarasota,Burglary,28.05.23
+984,Sophia,Lopez,29,F,Miami,Miami-Dade,Drug Possession,13.03.24
+985,Liam,Nguyen,25,M,Orlando,Orange,Stolen Property,31.08.22
+986,Ava,Davis,30,F,Tampa,Hillsborough,DUI,23.09.23
+987,James,Brown,47,M,Jacksonville,Duval,Fraud,01.06.24
+988,Olivia,Walker,31,F,Pensacola,Escambia,Assault,19.01.23
+989,Lucas,Johnson,22,M,Tallahassee,Leon,Vandalism,24.10.22
+990,Mia,Martinez,32,F,Fort Lauderdale,Broward,Weapon Violation,17.08.23
+991,Noah,Lee,36,M,St. Petersburg,Pinellas,Trespassing,11.02.24
+992,Emma,Blackwell,27,F,Sarasota,Sarasota,Robbery,06.09.22
+993,Ethan,Clark,40,M,Miami,Miami-Dade,Burglary,19.06.23
+994,Sophia,Lopez,26,F,Orlando,Orange,Drug Possession,30.01.24
+995,Liam,Nguyen,28,M,Tampa,Hillsborough,Stolen Property,13.10.22
+996,Ava,Davis,33,F,Jacksonville,Duval,DUI,07.07.23
+997,James,Brown,43,M,Pensacola,Escambia,Fraud,25.03.24
+998,Olivia,Walker,29,F,Tallahassee,Leon,Assault,03.11.22
+999,Lucas,Johnson,19,M,Fort Lauderdale,Broward,Vandalism,01.09.23
+1000,Mia,Martinez,34,F,St. Petersburg,Pinellas,Weapon Violation,16.06.24

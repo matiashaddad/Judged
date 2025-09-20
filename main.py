@@ -1,5 +1,15 @@
+'''
 #!/usr/bin/env python
 # coding: utf-8
+
+from fastapi import FastAPI, Query
+
+app = FastAPI()
+
+@app.get("/search")
+def search(q: str = Query(..., description="Search term")):
+    # mock
+    return {"query": q, "results": [f"Results for {q}"]}
 
 # In[68]:
 
@@ -443,7 +453,7 @@ def get_city_and_county_from_input(location_input, florida_cities, florida_count
                 break
             else:
                 print("Please answer 'yes' or 'no'.")
-    
+
     print("Location not found. Please try again.")
     return None, None
 
@@ -498,19 +508,19 @@ def display_results(df):
                 type_ = 'Juvenile Detention Center'
             else:
                 type_ = 'Unknown'
-    
+
         address = row.get('address', '')
         city = row.get('city', '')
         zip_code = row.get('zip_code', '')
         phone = row.get('phone') or row.get('phone_number') or 'No phone'
         website = row.get('website') or row.get('webpage') or 'N/A'
-                
+
         address = address if pd.notna(address) else ''
         city = city if pd.notna(city) else ''
         zip_code = zip_code if pd.notna(zip_code) else ''
         phone = phone if pd.notna(phone) else 'No phone'
         website = website if pd.notna(website) else 'N/A'
-        
+
         print(f"{name} ({type_})")
         print(f"{address}, {city}, FL {zip_code}")
         print(f"Phone: {phone}")
@@ -559,11 +569,11 @@ def main():
         if location_input.lower() == 'exit':
             print("Goodbye!")
             return None, None, None
-    
+
         city, county = get_city_and_county_from_input(location_input, florida_cities, florida_counties)
         if city is not None or county is not None:
             break
-    
+
     while True:
         age_input = input("Is the person arrested older than 18? (yes/no): ").strip().lower()
         if age_input == 'exit':
@@ -596,7 +606,7 @@ def main():
             return main()
         else:
             print("Please answer 'yes' or 'no'.")
-    
+
     print("\nWhat type of facility information are you looking for?")
     print("1. Juvenile Detention Center" if is_minor else "1. Jail or Prison")
     print("2. Public Defender’s Office")
@@ -612,7 +622,7 @@ def main():
             break
         else:
             print("Please enter a valid option (1-4) or 'exit'.")
-    
+
     if choice == '1':
         filters = ['juvenile'] if is_minor else ['jail', 'prison']
     elif choice == '2':
@@ -621,13 +631,13 @@ def main():
         filters = ['clerk']
     else:
         filters = None
-    
+
     include_juvenile = is_minor and choice in ['1', '4']
     search_location = county if county else (city if city else '')
-    
+
     results = contact_search_engine(contact_df, juvenile_df, search_location, filters, include_juvenile, is_minor)
     display_results(results)
-    
+
     return search_location, is_minor, gender
 
 
@@ -771,7 +781,184 @@ if search_location:
 
 
 # In[ ]:
+'''
+
+#!/usr/bin/env python
+# coding: utf-8
+
+from fastapi import FastAPI, Query
+from pydantic import BaseModel
+from typing import Optional
+import os
+import pandas as pd
+import difflib
+import json
+from difflib import get_close_matches
+
+# Init FastAPI
+app = FastAPI()
+
+
+# Load Data
+contact_path = os.path.join('data', 'florida_counties_contact', 'contact_data.csv')
+contact_df = pd.read_csv(contact_path, sep=';', encoding='utf-8')
+contact_df.columns = [col.strip().lower().replace(" ", "_") for col in contact_df.columns]
+
+juvenile_path = os.path.join('data', 'florida_counties_contact', 'juvenile_jails.csv')
+juvenile_df = pd.read_csv(juvenile_path, sep=';', encoding='utf-8')
+juvenile_df.columns = [col.strip().lower().replace(" ", "_") for col in juvenile_df.columns]
+
+# Clean column names
+contact_df.columns = [col.strip().lower().replace(' ', '_') for col in contact_df.columns]
+juvenile_df.columns = [col.strip().lower().replace(' ', '_') for col in juvenile_df.columns]
+
+# Load Florida cities from JSON
+with open("florida_cities.json", "r", encoding="utf-8") as f:
+    cities_data = json.load(f)
+
+# Create dictionary city: county
+florida_cities = {entry["city"]: entry["county"] for entry in cities_data}
+
+# Helper Functions
+def get_city_and_county_from_input(location_input, florida_cities, florida_counties):
+    #Find city or county
+    location_title = location_input.title()
+
+    # County
+    if location_title in florida_counties:
+        return None, location_title
+
+    # County Match
+    close_county_matches = difflib.get_close_matches(location_title, florida_counties, n=1, cutoff=0.6)
+    if close_county_matches:
+        return None, close_county_matches[0]
+
+    # City
+    if location_title in florida_cities:
+        county = florida_cities[location_title]
+        return location_title, county
+
+    # City Match
+    close_city_matches = difflib.get_close_matches(location_title, florida_cities.keys(), n=1, cutoff=0.6)
+    if close_city_matches:
+        county = florida_cities[close_city_matches[0]]
+        return close_city_matches[0], county
+
+    return None, None
+
+
+def contact_search_engine(contact_df, juvenile_df, location, filters=None, include_juvenile=False, is_minor=False):
+    #Search facilities
+    results = pd.DataFrame()
+
+    contact_mask = (
+        contact_df['county_name'].str.lower().str.contains(location.lower()) |
+        contact_df.get('city', pd.Series([''] * len(contact_df))).str.lower().str.contains(location.lower())
+    )
+    contact_subset = contact_df[contact_mask]
+
+    if filters:
+        pattern = '|'.join(filters)
+        filtered = contact_subset[contact_subset['facility_type'].str.lower().str.contains(pattern, na=False)]
+    else:
+        if is_minor:
+            filtered = contact_subset[~contact_subset['facility_type'].str.lower().str.contains('jail|prison', na=False)]
+        else:
+            filtered = contact_subset
+
+    juvenile_mask = juvenile_df['county_name'].str.lower().str.contains(location.lower())
+    juvenile_subset = juvenile_df[juvenile_mask] if include_juvenile else pd.DataFrame()
+
+    if is_minor and include_juvenile and filters is None:
+        results = pd.concat([juvenile_subset, filtered], ignore_index=True)
+    else:
+        results = pd.concat([filtered, juvenile_subset], ignore_index=True)
+
+    return results
 
 
 
 
+# Machine Learning Model
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import LabelEncoder
+from sklearn.ensemble import RandomForestClassifier
+
+df = pd.read_csv("data/arrest_records.csv")
+
+X = df[["age", "sex", "county"]].copy()
+y = df["crime"].copy()
+
+le_sex = LabelEncoder()
+X["sex"] = le_sex.fit_transform(X["sex"])
+
+le_county = LabelEncoder()
+X["county"] = le_county.fit_transform(X["county"])
+
+le_crime = LabelEncoder()
+y = le_crime.fit_transform(y)
+
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+
+clf = RandomForestClassifier(n_estimators=200, random_state=42)
+clf.fit(X_train, y_train)
+
+
+def predict_crime(age, sex, county):
+    #Predict crime based on age, sex and county
+    sex_encoded = le_sex.transform([sex])[0]
+    county_encoded = le_county.transform([county])[0]
+
+    features = pd.DataFrame([{
+        "age": age,
+        "sex": sex_encoded,
+        "county": county_encoded
+    }])
+
+    pred = clf.predict(features)
+    pred_proba = clf.predict_proba(features)
+
+    predicted_crime = le_crime.inverse_transform(pred)[0]
+
+    proba_dict = {
+        le_crime.classes_[i]: round(prob * 100, 2)
+        for i, prob in enumerate(pred_proba[0])
+        if prob > 0
+    }
+
+    proba_sorted = dict(sorted(proba_dict.items(), key=lambda item: item[1], reverse=True)[:4])
+    return predicted_crime, proba_sorted
+
+
+
+# FastAPI Endpoints
+class PredictRequest(BaseModel):
+    age: int
+    sex: str  # "M" or "F"
+    county: str
+
+
+@app.get("/search")
+def search(location: str, is_minor: Optional[bool] = False, include_juvenile: Optional[bool] = False):
+    florida_counties = set(contact_df['county_name'].dropna().unique())
+    city, county = get_city_and_county_from_input(location, florida_cities, florida_counties)
+
+    search_location = county if county else (city if city else "")
+    if not search_location:
+        return {"error": "Location not found"}
+
+    results = contact_search_engine(contact_df, juvenile_df, search_location, None, include_juvenile, is_minor)
+    return results.to_dict(orient="records")
+
+
+@app.post("/predict")
+def predict(data: PredictRequest):
+    predicted, probabilities = predict_crime(data.age, data.sex, data.county)
+    return {"predicted": predicted, "probabilities": probabilities}
+
+
+
+# Run locally with Uvicorn: uvicorn main:app --reload
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(app, host="0.0.0.0", port=8000)
