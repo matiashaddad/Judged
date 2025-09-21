@@ -2,13 +2,13 @@ import { useTranslation } from "react-i18next"
 
 import judgedLogo from '../../assets/images/judged-logo.svg'
 
-// TODO: replace Logo with correct footer img and remove translate style from image
+// TODO: replace Logo with correct footer img and remove margin style from image
 export const Footer = () => {
     const { t } = useTranslation()
 
     return (
         <footer className="flex flex-col text-center p-4 items-center gap-4 bg-off-white">
-            <img src={judgedLogo} alt="Judged icon" className="w-40 translate-x-1" />
+            <img src={judgedLogo} alt="Judged icon" className="w-40 ml-2" />
             <nav>
                 <menu>
                     <li>

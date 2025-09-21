@@ -11,6 +11,88 @@
                 "start": "Let's Get Started",
                 "help": "How Does This Site Work?"
             }
+        },
+        "helpRequestPage": {
+            "title": "Let Us Help You",
+            "subtitle": "Please tell us about who was arrested.",
+            "description": "We tailor our information to fit your needs and tell you how to find help in your area.",
+            "inputs": {
+                "location": {
+                    "title": "Where did the arrest take place?",
+                    "placeholder": "City"
+                },
+                "age": {
+                    "title": "Is the person arrested older than 18?",
+                    "yes": "Yes",
+                    "no": "No",
+                    "maybe": "I don't know"
+                }
+            },
+            "buttons": {
+                "submit": "Submit"
+            },
+            "popup": {
+                "title": "Confirm Before Submitting",
+                "description": "We will use your answers to provide accurate legal information:",
+                "location": "Arrest Location: {{location}}",
+                "age": "Over 18:  {{isAdult}}",
+                "question": "Are these correct?",
+                "buttons": {
+                    "confirm": "Confirm & Submit",
+                    "edit": "Edit"
+                }
+            }
+        },
+        "procedurePage": {
+            "title": "Legal Procedure Overview",
+            "description": "This overview supports you to help your loved one:",
+            "summary": "{{legalStatus}} arrested in {{city}}, {{state}}",
+            "instructions": "Click a step box to understand the crucial information throughout legal process.",
+            "legalStatus": {
+				"adult": "Adult",
+				"minor": "Minor",
+				"unknown": "Person"
+            },
+            "procedures": {
+				"description": "Find the crucial information on {{procedure}} and share information to help your loved one step by step:",
+				"arrestAndBail": {
+					"title": "Arrest & Bail",
+					"stepNumber": "01"
+            	},
+				"firstCourtAppearance":  {
+					"title": "First Court Appearance",
+					"stepNumber": "02"
+            	},
+				"prepareForTrial":  {
+					"title": "Prepare for Trial",
+					"stepNumber": "03"
+            	}
+            },
+            "topics": {
+            	"title": "Topics",
+				"search": "Type one key word or your question here",
+				"start": {
+					"title": "Start With This",
+					"description": "The most important steps to take right away to help your family member."
+            	},
+				"nextSteps":  {
+					"title": "Do This Next",
+					"description": "Important actions or information to follow soon after the first steps"
+            	},
+				"goodToKnow":  {
+					"title": "Good To Know",
+					"description": "Background details that can make things easier, but aren't urgent."
+            	},
+				"faq":  {
+					"title": "Frequently Asked",
+					"description": "Answers to questions many people have in this situation."
+            	}
+            },
+            "extraPages": {
+                "contactDirectory": "Your Contact Directory",
+                "rights": "Your Rights",
+                "lawyerSearch": "Finding a Lawyer"
+            }
         }
     },
     "components": {
