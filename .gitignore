@@ -1,3 +1,20 @@
+# Entorno virtual
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Modelos y binarios
+*.pkl
+
+# Archivos de sistema
+.DS_Store
+
+# Archivos de datos grandes (opcional)
+data/*.csv
+data/*.json
+
 # Ignorar archivos del sistema
 .DS_Store
 
