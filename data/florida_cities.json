@@ -1,0 +1,1727 @@
+[
+  {
+    "city": "Alachua",
+    "county": "Alachua",
+    "county_fips": "12001"
+  },
+  {
+    "city": "Archer",
+    "county": "Alachua",
+    "county_fips": "12001"
+  },
+  {
+    "city": "Gainesville",
+    "county": "Alachua",
+    "county_fips": "12001"
+  },
+  {
+    "city": "High Springs",
+    "county": "Alachua",
+    "county_fips": "12001"
+  },
+  {
+    "city": "LaCrosse",
+    "county": "Alachua",
+    "county_fips": "12001"
+  },
+  {
+    "city": "Micanopy",
+    "county": "Alachua",
+    "county_fips": "12001"
+  },
+  {
+    "city": "Newberry",
+    "county": "Alachua",
+    "county_fips": "12001"
+  },
+  {
+    "city": "Waldo",
+    "county": "Alachua",
+    "county_fips": "12001"
+  },
+  {
+    "city": "Glen St. Mary",
+    "county": "Baker",
+    "county_fips": null
+  },
+  {
+    "city": "Macclenny",
+    "county": "Baker",
+    "county_fips": null
+  },
+  {
+    "city": "Callaway",
+    "county": "Bay",
+    "county_fips": null
+  },
+  {
+    "city": "Lynn Haven",
+    "county": "Bay",
+    "county_fips": null
+  },
+  {
+    "city": "Mexico Beach",
+    "county": "Bay",
+    "county_fips": null
+  },
+  {
+    "city": "Panama City",
+    "county": "Bay",
+    "county_fips": null
+  },
+  {
+    "city": "Parker",
+    "county": "Bay",
+    "county_fips": null
+  },
+  {
+    "city": "Springfield",
+    "county": "Bay",
+    "county_fips": null
+  },
+  {
+    "city": "Brooker",
+    "county": "Bradford",
+    "county_fips": null
+  },
+  {
+    "city": "Starke",
+    "county": "Bradford",
+    "county_fips": null
+  },
+  {
+    "city": "Cape Canaveral",
+    "county": "Brevard",
+    "county_fips": null
+  },
+  {
+    "city": "Cocoa",
+    "county": "Brevard",
+    "county_fips": null
+  },
+  {
+    "city": "Cocoa Beach",
+    "county": "Brevard",
+    "county_fips": null
+  },
+  {
+    "city": "Indian Harbour Beach",
+    "county": "Brevard",
+    "county_fips": null
+  },
+  {
+    "city": "Malabar",
+    "county": "Brevard",
+    "county_fips": null
+  },
+  {
+    "city": "Melbourne",
+    "county": "Brevard",
+    "county_fips": null
+  },
+  {
+    "city": "Palm Bay",
+    "county": "Brevard",
+    "county_fips": null
+  },
+  {
+    "city": "Rockledge",
+    "county": "Brevard",
+    "county_fips": null
+  },
+  {
+    "city": "Satellite Beach",
+    "county": "Brevard",
+    "county_fips": null
+  },
+  {
+    "city": "Titusville",
+    "county": "Brevard",
+    "county_fips": null
+  },
+  {
+    "city": "West Melbourne",
+    "county": "Brevard",
+    "county_fips": null
+  },
+  {
+    "city": "Coral Springs",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Dania Beach",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Deerfield Beach",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Fort Lauderdale",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Hallandale Beach",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Hollywood",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Lauderdale Lakes",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Lauderhill",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Lighthouse Point",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Margate",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Miramar",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "North Lauderdale",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Oakland Park",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Pembroke Pines",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Plantation",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Pompano Beach",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Sunrise",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Tamarac",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "West Park",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Weston",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Wilton Manors",
+    "county": "Broward",
+    "county_fips": null
+  },
+  {
+    "city": "Blountstown",
+    "county": "Calhoun",
+    "county_fips": null
+  },
+  {
+    "city": "Punta Gorda",
+    "county": "Charlotte",
+    "county_fips": null
+  },
+  {
+    "city": "Port Charlotte",
+    "county": "Charlotte",
+    "county_fips": null
+  },
+  {
+    "city": "Crystal River",
+    "county": "Citrus",
+    "county_fips": null
+  },
+  {
+    "city": "Inverness",
+    "county": "Citrus",
+    "county_fips": null
+  },
+  {
+    "city": "Green Cove Springs",
+    "county": "Clay",
+    "county_fips": null
+  },
+  {
+    "city": "Keystone Heights",
+    "county": "Clay",
+    "county_fips": null
+  },
+  {
+    "city": "Orange Park",
+    "county": "Clay",
+    "county_fips": null
+  },
+  {
+    "city": "Penney Farms",
+    "county": "Clay",
+    "county_fips": null
+  },
+  {
+    "city": "Everglades City",
+    "county": "Collier",
+    "county_fips": null
+  },
+  {
+    "city": "Marco Island",
+    "county": "Collier",
+    "county_fips": null
+  },
+  {
+    "city": "Naples",
+    "county": "Collier",
+    "county_fips": null
+  },
+  {
+    "city": "Fort White",
+    "county": "Columbia",
+    "county_fips": null
+  },
+  {
+    "city": "Lake City",
+    "county": "Columbia",
+    "county_fips": null
+  },
+  {
+    "city": "Arcadia",
+    "county": "DeSoto",
+    "county_fips": null
+  },
+  {
+    "city": "Cross City",
+    "county": "Dixie",
+    "county_fips": null
+  },
+  {
+    "city": "Atlantic Beach",
+    "county": "Duval",
+    "county_fips": null
+  },
+  {
+    "city": "Baldwin",
+    "county": "Duval",
+    "county_fips": null
+  },
+  {
+    "city": "Jacksonville",
+    "county": "Duval",
+    "county_fips": null
+  },
+  {
+    "city": "Jacksonville Beach",
+    "county": "Duval",
+    "county_fips": null
+  },
+  {
+    "city": "Neptune Beach",
+    "county": "Duval",
+    "county_fips": null
+  },
+  {
+    "city": "Cantonment",
+    "county": "Escambia",
+    "county_fips": null
+  },
+  {
+    "city": "Century",
+    "county": "Escambia",
+    "county_fips": null
+  },
+  {
+    "city": "Pensacola",
+    "county": "Escambia",
+    "county_fips": null
+  },
+  {
+    "city": "Bunnell",
+    "county": "Flagler",
+    "county_fips": null
+  },
+  {
+    "city": "Flagler Beach",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Palm Coast",
+    "county": "Flagler",
+    "county_fips": null
+  },
+  {
+    "city": "Apalachicola",
+    "county": "Franklin",
+    "county_fips": null
+  },
+  {
+    "city": "Carrabelle",
+    "county": "Franklin",
+    "county_fips": null
+  },
+  {
+    "city": "Chattahoochee",
+    "county": "Gadsden",
+    "county_fips": null
+  },
+  {
+    "city": "Gretna",
+    "county": "Gadsden",
+    "county_fips": null
+  },
+  {
+    "city": "Havana",
+    "county": "Gadsden",
+    "county_fips": null
+  },
+  {
+    "city": "Quincy",
+    "county": "Gadsden",
+    "county_fips": null
+  },
+  {
+    "city": "Trenton",
+    "county": "Gilchrist",
+    "county_fips": null
+  },
+  {
+    "city": "Moore Haven",
+    "county": "Glades",
+    "county_fips": null
+  },
+  {
+    "city": "Port St. Joe",
+    "county": "Gulf",
+    "county_fips": null
+  },
+  {
+    "city": "Wewahitchka",
+    "county": "Gulf",
+    "county_fips": null
+  },
+  {
+    "city": "Jasper",
+    "county": "Hamilton",
+    "county_fips": null
+  },
+  {
+    "city": "White Springs",
+    "county": "Hamilton",
+    "county_fips": null
+  },
+  {
+    "city": "Bowling Green",
+    "county": "Hardee",
+    "county_fips": null
+  },
+  {
+    "city": "Wauchula",
+    "county": "Hardee",
+    "county_fips": null
+  },
+  {
+    "city": "Clewiston",
+    "county": "Hendry",
+    "county_fips": null
+  },
+  {
+    "city": "LaBelle",
+    "county": "Hendry",
+    "county_fips": null
+  },
+  {
+    "city": "Brooksville",
+    "county": "Hernando",
+    "county_fips": null
+  },
+  {
+    "city": "Weeki Wachee",
+    "county": "Hernando",
+    "county_fips": null
+  },
+  {
+    "city": "Avon Park",
+    "county": "Highlands",
+    "county_fips": null
+  },
+  {
+    "city": "Lake Placid",
+    "county": "Highlands",
+    "county_fips": null
+  },
+  {
+    "city": "Sebring",
+    "county": "Highlands",
+    "county_fips": null
+  },
+  {
+    "city": "Plant City",
+    "county": "Hillsborough",
+    "county_fips": null
+  },
+  {
+    "city": "Tampa",
+    "county": "Hillsborough",
+    "county_fips": null
+  },
+  {
+    "city": "Temple Terrace",
+    "county": "Hillsborough",
+    "county_fips": null
+  },
+  {
+    "city": "Bonifay",
+    "county": "Holmes",
+    "county_fips": null
+  },
+  {
+    "city": "Esto",
+    "county": "Holmes",
+    "county_fips": null
+  },
+  {
+    "city": "Fellsmere",
+    "county": "Indian River",
+    "county_fips": null
+  },
+  {
+    "city": "Sebastian",
+    "county": "Indian River",
+    "county_fips": null
+  },
+  {
+    "city": "Vero Beach",
+    "county": "Indian River",
+    "county_fips": null
+  },
+  {
+    "city": "Graceville",
+    "county": "Jackson",
+    "county_fips": null
+  },
+  {
+    "city": "Marianna",
+    "county": "Jackson",
+    "county_fips": null
+  },
+  {
+    "city": "Malone",
+    "county": "Jackson",
+    "county_fips": null
+  },
+  {
+    "city": "Sneads",
+    "county": "Jackson",
+    "county_fips": null
+  },
+  {
+    "city": "Lloyd",
+    "county": "Jefferson",
+    "county_fips": null
+  },
+  {
+    "city": "Monticello",
+    "county": "Jefferson",
+    "county_fips": null
+  },
+  {
+    "city": "Mayo",
+    "county": "Lafayette",
+    "county_fips": null
+  },
+  {
+    "city": "Astatula",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Clermont",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Eustis",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Fruitland Park",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Groveland",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Howey-in-the-Hills",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Lady Lake",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Leesburg",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Mascotte",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Minneola",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Mount Dora",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Tavares",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Umatilla",
+    "county": "Lake",
+    "county_fips": null
+  },
+  {
+    "city": "Bonita Springs",
+    "county": "Lee",
+    "county_fips": null
+  },
+  {
+    "city": "Cape Coral",
+    "county": "Lee",
+    "county_fips": null
+  },
+  {
+    "city": "Estero",
+    "county": "Lee",
+    "county_fips": null
+  },
+  {
+    "city": "Fort Myers",
+    "county": "Lee",
+    "county_fips": null
+  },
+  {
+    "city": "Fort Myers Beach",
+    "county": "Lee",
+    "county_fips": null
+  },
+  {
+    "city": "Sanibel",
+    "county": "Lee",
+    "county_fips": null
+  },
+  {
+    "city": "Tallahassee",
+    "county": "Leon",
+    "county_fips": null
+  },
+  {
+    "city": "Bronson",
+    "county": "Levy",
+    "county_fips": null
+  },
+  {
+    "city": "Cedar Key",
+    "county": "Levy",
+    "county_fips": null
+  },
+  {
+    "city": "Chiefland",
+    "county": "Levy",
+    "county_fips": null
+  },
+  {
+    "city": "Fanning Springs",
+    "county": "Levy",
+    "county_fips": null
+  },
+  {
+    "city": "Williston",
+    "county": "Levy",
+    "county_fips": null
+  },
+  {
+    "city": "Bristol",
+    "county": "Liberty",
+    "county_fips": null
+  },
+  {
+    "city": "Madison",
+    "county": "Madison",
+    "county_fips": "12079"
+  },
+  {
+    "city": "Anna Maria",
+    "county": "Manatee",
+    "county_fips": null
+  },
+  {
+    "city": "Bradenton",
+    "county": "Manatee",
+    "county_fips": null
+  },
+  {
+    "city": "Holmes Beach",
+    "county": "Manatee",
+    "county_fips": null
+  },
+  {
+    "city": "Longboat Key",
+    "county": "Sarasota",
+    "county_fips": null
+  },
+  {
+    "city": "Palmetto",
+    "county": "Manatee",
+    "county_fips": null
+  },
+  {
+    "city": "Belleview",
+    "county": "Marion",
+    "county_fips": null
+  },
+  {
+    "city": "Dunnellon",
+    "county": "Marion",
+    "county_fips": null
+  },
+  {
+    "city": "Ocala",
+    "county": "Marion",
+    "county_fips": null
+  },
+  {
+    "city": "Jupiter Island",
+    "county": "Martin",
+    "county_fips": null
+  },
+  {
+    "city": "Ocean Breeze",
+    "county": "Martin",
+    "county_fips": null
+  },
+  {
+    "city": "Sewall's Point",
+    "county": "Martin",
+    "county_fips": null
+  },
+  {
+    "city": "Stuart",
+    "county": "Martin",
+    "county_fips": null
+  },
+  {
+    "city": "Aventura",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Bal Harbour",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Bay Harbor Islands",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Biscayne Park",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Coral Gables",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Cutler Bay",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Doral",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "El Portal",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Florida City",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Golden Beach",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Hialeah",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Hialeah Gardens",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Homestead",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Indian Creek",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Key Biscayne",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Medley",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Miami Beach",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Miami Gardens",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Miami Shores",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Miami Springs",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "North Bay Village",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "North Miami",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "North Miami Beach",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Opa-locka",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Pinecrest",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "South Miami",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Sunny Isles Beach",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Surfside",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Sweetwater",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Virginia Gardens",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "West Miami",
+    "county": "Miami-Dade",
+    "county_fips": null
+  },
+  {
+    "city": "Islamorada",
+    "county": "Monroe",
+    "county_fips": null
+  },
+  {
+    "city": "Key Colony Beach",
+    "county": "Monroe",
+    "county_fips": null
+  },
+  {
+    "city": "Key West",
+    "county": "Monroe",
+    "county_fips": null
+  },
+  {
+    "city": "Layton",
+    "county": "Monroe",
+    "county_fips": null
+  },
+  {
+    "city": "Marathon",
+    "county": "Monroe",
+    "county_fips": null
+  },
+  {
+    "city": "Callahan",
+    "county": "Nassau",
+    "county_fips": null
+  },
+  {
+    "city": "Fernandina Beach",
+    "county": "Nassau",
+    "county_fips": null
+  },
+  {
+    "city": "Hilliard",
+    "county": "Nassau",
+    "county_fips": null
+  },
+  {
+    "city": "Cinco Bayou",
+    "county": "Okaloosa",
+    "county_fips": null
+  },
+  {
+    "city": "Crestview",
+    "county": "Okaloosa",
+    "county_fips": null
+  },
+  {
+    "city": "Destin",
+    "county": "Okaloosa",
+    "county_fips": null
+  },
+  {
+    "city": "Fort Walton Beach",
+    "county": "Okaloosa",
+    "county_fips": null
+  },
+  {
+    "city": "Laurel Hill",
+    "county": "Okaloosa",
+    "county_fips": null
+  },
+  {
+    "city": "Mary Esther",
+    "county": "Okaloosa",
+    "county_fips": null
+  },
+  {
+    "city": "Niceville",
+    "county": "Okaloosa",
+    "county_fips": null
+  },
+  {
+    "city": "Shalimar",
+    "county": "Okaloosa",
+    "county_fips": null
+  },
+  {
+    "city": "Okeechobee",
+    "county": "Okeechobee",
+    "county_fips": "12093"
+  },
+  {
+    "city": "Apopka",
+    "county": "Orange",
+    "county_fips": null
+  },
+  {
+    "city": "Bay Lake",
+    "county": "Orange",
+    "county_fips": null
+  },
+  {
+    "city": "Belle Isle",
+    "county": "Orange",
+    "county_fips": null
+  },
+  {
+    "city": "Eatonville",
+    "county": "Orange",
+    "county_fips": null
+  },
+  {
+    "city": "Edgewood",
+    "county": "Orange",
+    "county_fips": null
+  },
+  {
+    "city": "Lake Buena Vista",
+    "county": "Orange",
+    "county_fips": null
+  },
+  {
+    "city": "Maitland",
+    "county": "Orange",
+    "county_fips": null
+  },
+  {
+    "city": "Ocoee",
+    "county": "Orange",
+    "county_fips": null
+  },
+  {
+    "city": "Orlando",
+    "county": "Orange",
+    "county_fips": null
+  },
+  {
+    "city": "Winter Garden",
+    "county": "Orange",
+    "county_fips": null
+  },
+  {
+    "city": "Winter Park",
+    "county": "Orange",
+    "county_fips": null
+  },
+  {
+    "city": "Kissimmee",
+    "county": "Osceola",
+    "county_fips": null
+  },
+  {
+    "city": "St. Cloud",
+    "county": "Osceola",
+    "county_fips": null
+  },
+  {
+    "city": "Atlantis",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Belle Glade",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Boca Raton",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Boynton Beach",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Briny Breezes",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Delray Beach",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Glen Ridge",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Greenacres",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Gulf Stream",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Haverhill",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Highland Beach",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Juno Beach",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Jupiter",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Lake Clarke Shores",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Lake Worth",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Lantana",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Manalapan",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "North Palm Beach",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Ocean Ridge",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Pahokee",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Palm Beach",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Palm Beach Gardens",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Palm Beach Shores",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Palm Springs",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Riviera Beach",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Royal Palm Beach",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "South Bay",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "South Palm Beach",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Tequesta",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Wellington",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "West Palm Beach",
+    "county": "Palm Beach",
+    "county_fips": null
+  },
+  {
+    "city": "Dade City",
+    "county": "Pasco",
+    "county_fips": null
+  },
+  {
+    "city": "New Port Richey",
+    "county": "Pasco",
+    "county_fips": null
+  },
+  {
+    "city": "Port Richey",
+    "county": "Pasco",
+    "county_fips": null
+  },
+  {
+    "city": "San Antonio",
+    "county": "Pasco",
+    "county_fips": null
+  },
+  {
+    "city": "St. Leo",
+    "county": "Pasco",
+    "county_fips": null
+  },
+  {
+    "city": "Zephyrhills",
+    "county": "Pasco",
+    "county_fips": null
+  },
+  {
+    "city": "Belleair",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Belleair Beach",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Belleair Bluffs",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Belleair Shore",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Clearwater",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Dunedin",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Gulfport",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Indian Rocks Beach",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Kenneth City",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Largo",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Madeira Beach",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "North Redington Beach",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Oldsmar",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Pinellas Park",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Redington Beach",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Redington Shores",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Safety Harbor",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Seminole",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "South Pasadena",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "St. Pete Beach",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "St. Petersburg",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Tarpon Springs",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Treasure Island",
+    "county": "Pinellas",
+    "county_fips": null
+  },
+  {
+    "city": "Auburndale",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Bartow",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Davenport",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Dundee",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Eagle Lake",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Fort Meade",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Frostproof",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Haines City",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Highland Park",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Hillcrest Heights",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Lake Alfred",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Lake Hamilton",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Lake Wales",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Lakeland",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Mulberry",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Polk City",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Winter Haven",
+    "county": "Polk",
+    "county_fips": null
+  },
+  {
+    "city": "Crescent City",
+    "county": "Putnam",
+    "county_fips": null
+  },
+  {
+    "city": "Palatka",
+    "county": "Putnam",
+    "county_fips": null
+  },
+  {
+    "city": "Pomona Park",
+    "county": "Putnam",
+    "county_fips": null
+  },
+  {
+    "city": "Welaka",
+    "county": "Putnam",
+    "county_fips": null
+  },
+  {
+    "city": "Gulf Breeze",
+    "county": "Santa Rosa",
+    "county_fips": null
+  },
+  {
+    "city": "Jay",
+    "county": "Santa Rosa",
+    "county_fips": null
+  },
+  {
+    "city": "Milton",
+    "county": "Santa Rosa",
+    "county_fips": null
+  },
+  {
+    "city": "North Port",
+    "county": "Sarasota",
+    "county_fips": null
+  },
+  {
+    "city": "Sarasota",
+    "county": "Sarasota",
+    "county_fips": null
+  },
+  {
+    "city": "Venice",
+    "county": "Sarasota",
+    "county_fips": null
+  },
+  {
+    "city": "Altamonte Springs",
+    "county": "Seminole",
+    "county_fips": null
+  },
+  {
+    "city": "Casselberry",
+    "county": "Seminole",
+    "county_fips": null
+  },
+  {
+    "city": "Lake Mary",
+    "county": "Seminole",
+    "county_fips": null
+  },
+  {
+    "city": "Longwood",
+    "county": "Seminole",
+    "county_fips": null
+  },
+  {
+    "city": "Oviedo",
+    "county": "Seminole",
+    "county_fips": null
+  },
+  {
+    "city": "Sanford",
+    "county": "Seminole",
+    "county_fips": null
+  },
+  {
+    "city": "Winter Springs",
+    "county": "Seminole",
+    "county_fips": null
+  },
+  {
+    "city": "Hastings",
+    "county": "St. Johns",
+    "county_fips": null
+  },
+  {
+    "city": "St. Augustine",
+    "county": "St. Johns",
+    "county_fips": null
+  },
+  {
+    "city": "St. Augustine Beach",
+    "county": "St. Johns",
+    "county_fips": null
+  },
+  {
+    "city": "Fort Pierce",
+    "county": "St. Lucie",
+    "county_fips": null
+  },
+  {
+    "city": "Port St. Lucie",
+    "county": "St. Lucie",
+    "county_fips": null
+  },
+  {
+    "city": "St. Lucie Village",
+    "county": "St. Lucie",
+    "county_fips": null
+  },
+  {
+    "city": "Bushnell",
+    "county": "Sumter",
+    "county_fips": null
+  },
+  {
+    "city": "Center Hill",
+    "county": "Sumter",
+    "county_fips": null
+  },
+  {
+    "city": "Coleman",
+    "county": "Sumter",
+    "county_fips": null
+  },
+  {
+    "city": "Webster",
+    "county": "Sumter",
+    "county_fips": null
+  },
+  {
+    "city": "Wildwood",
+    "county": "Sumter",
+    "county_fips": null
+  },
+  {
+    "city": "Branford",
+    "county": "Suwannee",
+    "county_fips": null
+  },
+  {
+    "city": "Live Oak",
+    "county": "Suwannee",
+    "county_fips": null
+  },
+  {
+    "city": "Perry",
+    "county": "Taylor",
+    "county_fips": null
+  },
+  {
+    "city": "Steinhatchee",
+    "county": "Taylor",
+    "county_fips": null
+  },
+  {
+    "city": "Lake Butler",
+    "county": "Union",
+    "county_fips": null
+  },
+  {
+    "city": "Raiford",
+    "county": "Union",
+    "county_fips": null
+  },
+  {
+    "city": "Daytona Beach",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Daytona Beach Shores",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "DeLand",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Edgewater",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Holly Hill",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Lake Helen",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "New Smyrna Beach",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Oak Hill",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Ormond Beach",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Osteen",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Pierson",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Ponce Inlet",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Port Orange",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "South Daytona",
+    "county": "Volusia",
+    "county_fips": null
+  },
+  {
+    "city": "Crawfordville",
+    "county": "Wakulla",
+    "county_fips": null
+  },
+  {
+    "city": "DeFuniak Springs",
+    "county": "Walton",
+    "county_fips": null
+  },
+  {
+    "city": "Freeport",
+    "county": "Walton",
+    "county_fips": null
+  },
+  {
+    "city": "Paxton",
+    "county": "Walton",
+    "county_fips": null
+  },
+  {
+    "city": "Chipley",
+    "county": "Washington",
+    "county_fips": null
+  },
+  {
+    "city": "Vernon",
+    "county": "Washington",
+    "county_fips": null
+  }
+]
