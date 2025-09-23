@@ -21,7 +21,7 @@ npm run dev
 To see resources:
 Go to directory 'ux'
 
-## :nach_rechts_zeigen: Usage (Landing Page)
+## 👉 Usage (Landing Page)
 Goal: Give users an immediate way to find essential legal and contact information.
 Features:
 Headline: “A loved one has been arrested in Florida — where do I start?”
