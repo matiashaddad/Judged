@@ -220,7 +220,7 @@ Continue learning data science and machine learning through additional projects,
 
 ## Individual Contributions
 
-### David Bienvenue - UX Design Lead
+### David Bienvenue - UX Design
 - Conducted [preliminary research to identify unique value proposition](https://github.com/TechLabs-Berlin/SS25-Judged/tree/main/ux/ux_a_researching_users/preliminary%20research)
 - Managed [content organization and information architecture decisions](https://github.com/TechLabs-Berlin/SS25-Judged/blob/main/master/Judged%20Master%20Queries%20System%20Overview%20and%20Explainer_README.md)
 - Developed design system standards
