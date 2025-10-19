@@ -1,12 +1,20 @@
-
 import { useState } from "react"
 import { useTranslation } from "react-i18next"
 import classNames from "classnames"
 
 import { Text } from "../Text/Text"
 
-export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"], label, text, data, onClickHandler, onBlurHandler, onKeyupHandler }) => {
-	const { t } = useTranslation()
+export const Input = ({
+    type = ["text", "radio", "search"],
+    size = ["sm", "md"],
+    label,
+    text,
+    data,
+    onClickHandler,
+    onBlurHandler,
+    onKeyupHandler
+}) => {
+    const { t } = useTranslation()
     const [autoComplete, setAutoComplete] = useState([])
     const name = String(label).replaceAll(" ", "-") + "-" + String(type)
     const [open, setOpen] = useState(false)
@@ -52,16 +60,13 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
                     name={name}
                     value={value}
                     onClick={() => {
-                        setOpen(!open);
+                        setOpen(!open)
                         setSelectedLabel(value)
-						onClickHandler(value)
+                        onClickHandler(value)
                     }}
                     className="hidden"
                 />
-                <label
-                    htmlFor={value}
-                    className="flex-1 cursor-pointer"
-                >
+                <label htmlFor={value} className="flex-1 cursor-pointer">
                     {renderText(value)}
                 </label>
             </div>
@@ -69,15 +74,18 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
     }
 
     const setInputValue = (value) => {
-        const inputElement = document.getElementsByName(name)
-        inputElement[0].value = value
-        setAutoComplete([])
+        const inputElement = document.getElementsByName(name)[0]
+        if (inputElement) {
+            inputElement.value = value
+            setAutoComplete([])
+            onBlurHandler({ target: { value } }) // ✅ comunica al padre
+        }
     }
 
     const onBlur = (e) => {
         setTimeout(() => {
             onBlurHandler(e)
-            setAutoComplete()
+            setAutoComplete([]) // ✅ evita warning
         }, 100)
     }
 
@@ -87,15 +95,13 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
         <>
             {String(type) !== "radio" && (
                 <div className="flex flex-col gap-2 relative">
-                    {
-                        label && (
-                            <label htmlFor={name}>
-                                <Text type="body-md" weight="bold" color="black">
-                                    {label}
-                                </Text>
-                            </label>
-                        )
-                    }
+                    {label && (
+                        <label htmlFor={name}>
+                            <Text type="body-md" weight="bold" color="black">
+                                {label}
+                            </Text>
+                        </label>
+                    )}
                     <input
                         placeholder={text}
                         name={name}
@@ -105,32 +111,32 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
                         onKeyUp={(e) => setAutoComplete(onKeyupHandler(e.target.value))}
                         onBlur={(e) => onBlur(e)}
                     />
-                    {Boolean(autoComplete?.length) &&
+                    {Boolean(autoComplete?.length) && (
                         <div className="flex flex-col absolute top-full left-5 mt-1 w-fit rounded-lg overflow-hidden border border-gray-200 bg-white shadow-lg z-50">
-                            {autoComplete.map((entry, i) => {
-                                return (
-                                    <button
-                                        key={entry + i}
-                                        onClick={(e) => {
-                                            e.preventDefault()
-                                            setInputValue(entry)
-                                        }}
-                                        className="transition-colors duration-300 w-full px-4 py-2 text-left hover:bg-twilight-purple hover:cursor-pointer group"
-                                    >
-                                        <Text type="body-md" weight="regular" color="black" hover>
-                                            {t(entry)}
-                                        </Text>
-                                    </button>
-                                )
-                            })}
+                            {autoComplete.map((entry, i) => (
+                                <button
+                                    key={entry + i}
+                                    onClick={(e) => {
+                                        e.preventDefault()
+                                        setInputValue(entry)
+                                    }}
+                                    className="transition-colors duration-300 w-full px-4 py-2 text-left hover:bg-twilight-purple hover:cursor-pointer group"
+                                >
+                                    <Text type="body-md" weight="regular" color="black" hover>
+                                        {t(entry)}
+                                    </Text>
+                                </button>
+                            ))}
                         </div>
-                    }
+                    )}
                 </div>
             )}
             {String(type) === "radio" && (
                 <div className="flex flex-col gap-2 relative">
                     {label && (
-                        <Text type="body-md" weight="bold" color="black"> {label} </Text>
+                        <Text type="body-md" weight="bold" color="black">
+                            {label}
+                        </Text>
                     )}
                     <button
                         type="button"
@@ -158,14 +164,11 @@ export const Input = ({ type = ["text", "radio", "search"], size = ["sm", "md"],
                                     if (entry === selectedLabel) return
                                     const value = String(entry).replaceAll(" ", "-")
                                     return renderRadioInput(value)
-                                })
-                            }
+                                })}
                         </fieldset>
                     )}
                 </div>
-
             )}
         </>
-
     )
 }
